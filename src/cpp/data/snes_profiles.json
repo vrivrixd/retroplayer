@@ -1,0 +1,640 @@
+{
+ "smw": {
+  "title": "Super Mario World",
+  "header": "SUPER MARIOWORLD",
+  "games": [
+   {
+    "name": "Super Mario World",
+    "base": [
+     {
+      "chain": {
+       "find": "3e0e000520cdcfbde800c58603c58703c58803c589035dafc8e8d0fbe8005dd5",
+       "offset": 458752,
+       "dest": null,
+       "size": null
+      }
+     },
+     {
+      "chain": {
+       "find": "50000080008124813f8163817e8168828382ac83c783eb8306842f853d863d86",
+       "offset": 491520,
+       "dest": null,
+       "size": null
+      }
+     }
+    ],
+    "banks": [
+     {
+      "name": "Overworld",
+      "chain": {
+       "find": "1d166013aa14181442146c14b0137213dc1330154415801390139013a013ff00",
+       "offset": 465073,
+       "dest": null,
+       "size": null
+      },
+      "songs": 9,
+      "names": {
+       "0": "Nintendo Logo",
+       "1": "Title",
+       "2": "Wandering the Plains",
+       "4": "Vanilla Dome",
+       "6": "Forest of Illusion",
+       "8": "Bowser's Castle Emerges",
+       "7": "Valley of Bowser",
+       "5": "Star Road",
+       "9": "Special World",
+       "3": "Yoshi's Island"
+      }
+     },
+     {
+      "name": "Levels",
+      "chain": {
+       "find": "fd4160131816aa18c616621ab0137217da179014de15a6159a13f21556195215",
+       "offset": 470742,
+       "dest": null,
+       "size": null
+      },
+      "songs": 29,
+      "names": {
+       "2": "Overworld",
+       "1": "Athletic",
+       "6": "Underground",
+       "3": "Swimming",
+       "7": "Haunted House",
+       "8": "Fortress",
+       "14": "P-Switch",
+       "13": "Invincible",
+       "18": "Bonus Game",
+       "20": "Bonus Game Clear",
+       "5": "Boss Battle",
+       "21": "Egg is Rescued",
+       "19": "World Clear",
+       "12": "Course Clear",
+       "17": "Fade Out!",
+       "16": "Secret Exit!",
+       "11": "Fortress Clear",
+       "9": "Player Down",
+       "10": "Game Over",
+       "22": "The Evil King Bowser",
+       "25": "Bowser's Last Attack",
+       "23": "Bowser Zoom",
+       "24": "Bowser Zoom Out",
+       "27": "Bowser Defeated",
+       "28": "Princess Peach is Rescued"
+      },
+      "variants": [
+       {
+        "name": "Yoshi",
+        "songs": [
+         2,
+         1,
+         6,
+         3
+        ],
+        "after": [
+         [
+          1,
+          2
+         ]
+        ]
+       },
+       {
+        "name": "Hurry",
+        "songs": [
+         2,
+         1,
+         6,
+         3,
+         7,
+         8,
+         18,
+         5,
+         14,
+         13
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ]
+       },
+       {
+        "name": "Hurry Yoshi",
+        "songs": [
+         2,
+         1,
+         6,
+         3
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ],
+        "after": [
+         [
+          1,
+          2
+         ]
+        ]
+       },
+       {
+        "name": "Cave",
+        "songs": [
+         14,
+         13
+        ],
+        "before": [
+         6
+        ]
+       },
+       {
+        "name": "Cave Hurry",
+        "songs": [
+         14,
+         13
+        ],
+        "before": [
+         6
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Credits",
+      "chain": {
+       "find": "c61960137813be14f2141c167813be14f2141c167813be14f2141c169e13ae13",
+       "offset": 123904,
+       "dest": null,
+       "size": null
+      },
+      "songs": 12,
+      "names": {
+       "9": "Staff Roll",
+       "10": "The Yoshis are Home",
+       "11": "Cast List"
+      }
+     }
+    ]
+   }
+  ],
+  "pattern_pointer": 64,
+  "prime": 2.5
+ },
+ "smas": {
+  "title": "Super Mario All-Stars + Super Mario World",
+  "header": "ALL_STARS + WORLD",
+  "games": [
+   {
+    "name": "Super Mario Bros.",
+    "base": [
+     {
+      "block": {
+       "find": "00fe6ab805f001fa6ab802f002fa6ab802f003ae2fb802ef04fe10b805f005a9",
+       "offset": 261124,
+       "dest": 15616,
+       "size": 156
+      }
+     },
+     {
+      "block": {
+       "find": "32657f98b2cbe5fc19324c65727f8c98a5b2bfcbd8e5f2fc0f21000520cdcfbd",
+       "offset": 261284,
+       "dest": 16104,
+       "size": 24
+      }
+     },
+     {
+      "block": {
+       "find": "20cdcfbde8005dafc8e0d0fbcd00d500023dd0fad500033dd0fabc3f110ca248",
+       "offset": 261312,
+       "dest": 1280,
+       "size": 832
+      }
+     },
+     {
+      "block": {
+       "find": "ccc803eb26f0052d3fa913aecd00c9ca03c9f103c406601c5df5ffbffdd003c4",
+       "offset": 1933312,
+       "dest": 2112,
+       "size": 7631
+      }
+     },
+     {
+      "chain": {
+       "find": "7000003c00401b4036405140364051406c404d4168418842a342be42a342be42",
+       "offset": 360448,
+       "dest": null,
+       "size": null
+      }
+     }
+    ],
+    "banks": [
+     {
+      "name": "Super Mario Bros.",
+      "chain": {
+       "find": "613700c0ace12ac05fc892e542e88bcc8bcc12cf4ddd09ded4de7fe0b7d032d2",
+       "offset": 1015808,
+       "dest": null,
+       "size": null
+      },
+      "songs": 21,
+      "names": {
+       "20": "Title",
+       "2": "Overworld",
+       "12": "Course Clear",
+       "19": "Going Underground",
+       "6": "Underworld",
+       "8": "Castle",
+       "4": "King Bowser",
+       "3": "Swimming",
+       "5": "Last Battle",
+       "11": "World Clear",
+       "14": "Ending",
+       "1": "Bonus",
+       "0": "Time Up Warning",
+       "9": "Player Down",
+       "10": "Game Over",
+       "21": "Lost Levels Title",
+       "16": "Lost Levels Ending",
+       "242": "Wind"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Super Mario Bros. 2",
+    "base": [
+     {
+      "block": {
+       "find": "00fe6ab805f001fa6ab802f002fa6ab802f003ae2fb802ef04fe10b805f005a9",
+       "offset": 261124,
+       "dest": 15616,
+       "size": 156
+      }
+     },
+     {
+      "block": {
+       "find": "32657f98b2cbe5fc19324c65727f8c98a5b2bfcbd8e5f2fc0f21000520cdcfbd",
+       "offset": 261284,
+       "dest": 16104,
+       "size": 24
+      }
+     },
+     {
+      "block": {
+       "find": "20cdcfbde8005dafc8e0d0fbcd00d500023dd0fad500033dd0fabc3f110ca248",
+       "offset": 261312,
+       "dest": 1280,
+       "size": 832
+      }
+     },
+     {
+      "block": {
+       "find": "ccc803eb26f0052d3fa913aecd00c9ca03c9f103c406601c5df5ffbffdd003c4",
+       "offset": 1933312,
+       "dest": 2112,
+       "size": 7631
+      }
+     },
+     {
+      "chain": {
+       "find": "7000003c00401b4036405140364051406c404d4168418842a342be42a342be42",
+       "offset": 360448,
+       "dest": null,
+       "size": null
+      }
+     }
+    ],
+    "banks": [
+     {
+      "name": "Super Mario Bros. 2",
+      "chain": {
+       "find": "ce2c00c03fcc3fcc3fcca3d49adbf5d8b5e235da5dcad9ca0ec2a2c153eb01c3",
+       "offset": 1032192,
+       "dest": null,
+       "size": null
+      },
+      "songs": 19,
+      "names": {
+       "17": "Title",
+       "4": "Player Select",
+       "1": "Overworld",
+       "6": "Underworld",
+       "5": "Subspace",
+       "12": "Power Up Fanfare",
+       "8": "Birdo",
+       "16": "Victory",
+       "11": "World Clear",
+       "18": "Bonus Game",
+       "7": "Wart",
+       "14": "Ending",
+       "19": "Warp",
+       "9": "Player Down",
+       "10": "Game Over"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Super Mario Bros. 3",
+    "base": [
+     {
+      "block": {
+       "find": "00fe6ab805f001fa6ab802f002fa6ab802f003ae2fb802ef04fe10b805f005a9",
+       "offset": 261124,
+       "dest": 15616,
+       "size": 156
+      }
+     },
+     {
+      "block": {
+       "find": "32657f98b2cbe5fc19324c65727f8c98a5b2bfcbd8e5f2fc0f21000520cdcfbd",
+       "offset": 261284,
+       "dest": 16104,
+       "size": 24
+      }
+     },
+     {
+      "block": {
+       "find": "20cdcfbde8005dafc8e0d0fbcd00d500023dd0fad500033dd0fabc3f110ca248",
+       "offset": 261312,
+       "dest": 1280,
+       "size": 832
+      }
+     },
+     {
+      "block": {
+       "find": "ccc803eb26f0052d3fa913aecd00c9ca03c9f103c406601c5df5ffbffdd003c4",
+       "offset": 1933312,
+       "dest": 2112,
+       "size": 7631
+      }
+     },
+     {
+      "chain": {
+       "find": "7000003c00401b4036405140364051406c404d4168418842a342be42a342be42",
+       "offset": 360448,
+       "dest": null,
+       "size": null
+      }
+     }
+    ],
+    "banks": [
+     {
+      "name": "Super Mario Bros. 3 (maps)",
+      "chain": {
+       "find": "f61c00c0cfc036c8f8ca03cc37cefdcf20c0b1d2bdd3fcd4c6d552d7c3d842d9",
+       "offset": 245760,
+       "dest": null,
+       "size": null
+      },
+      "songs": 16,
+      "names": {
+       "2": "Grass Land",
+       "3": "Desert Land",
+       "4": "Ocean Land",
+       "5": "Giant Land",
+       "6": "Sky Land",
+       "8": "Ice Land",
+       "9": "Pipe Land",
+       "10": "Dark Land",
+       "11": "Warp Zone",
+       "14": "Music Box",
+       "16": "In the Clouds",
+       "1": "Ending",
+       "12": "Toad's House",
+       "13": "Bonus Game",
+       "7": "Bonus Win"
+      }
+     },
+     {
+      "name": "Super Mario Bros. 3 (levels)",
+      "chain": {
+       "find": "6d3400c024c2c5c600cc54dee8ce7ed375c105d6b7d788d805d9bcd94ada28e8",
+       "offset": 393216,
+       "dest": null,
+       "size": null
+      },
+      "songs": 24,
+      "names": {
+       "13": "Invincible",
+       "21": "Title",
+       "2": "Overworld",
+       "1": "Athletic",
+       "3": "Swimming",
+       "17": "Enemy Battle",
+       "8": "Fortress",
+       "15": "King's Chamber",
+       "16": "Airship",
+       "18": "Boss Battle",
+       "11": "Fireworks",
+       "19": "World Clear",
+       "24": "Princess' Message",
+       "23": "Message From Bowser",
+       "5": "The Evil King Bowser",
+       "14": "Defeat of Bowser",
+       "240": "Chamber Open",
+       "22": "Battle Mode",
+       "9": "Player Down",
+       "10": "Game Over",
+       "0": "Extra Life"
+      }
+     }
+    ]
+   },
+   {
+    "name": "Super Mario World",
+    "base": [
+     {
+      "chain": {
+       "find": "260e000520cdcfbde800c58603c58703c58803c589035dafc8e8d0fbe8005dd5",
+       "offset": 2555904,
+       "dest": null,
+       "size": null
+      }
+     },
+     {
+      "chain": {
+       "find": "50000080008124813f8163817e8168828382ac83c783eb8306842f853d863d86",
+       "offset": 2588672,
+       "dest": null,
+       "size": null
+      }
+     }
+    ],
+    "banks": [
+     {
+      "name": "Overworld",
+      "chain": {
+       "find": "1d166013aa14181442146c14b0137213dc1330154415801390139013a013ff00",
+       "offset": 2562281,
+       "dest": null,
+       "size": null
+      },
+      "songs": 9,
+      "names": {
+       "0": "Nintendo Logo",
+       "1": "Title",
+       "2": "Wandering the Plains",
+       "4": "Vanilla Dome",
+       "6": "Forest of Illusion",
+       "8": "Bowser's Castle Emerges",
+       "7": "Valley of Bowser",
+       "5": "Star Road",
+       "9": "Special World",
+       "3": "Yoshi's Island"
+      }
+     },
+     {
+      "name": "Levels",
+      "chain": {
+       "find": "fd4160131816aa18c616621ab0137217da179014de15a6159a13f21556195215",
+       "offset": 2567950,
+       "dest": null,
+       "size": null
+      },
+      "songs": 29,
+      "names": {
+       "2": "Overworld",
+       "1": "Athletic",
+       "6": "Underground",
+       "3": "Swimming",
+       "7": "Haunted House",
+       "8": "Fortress",
+       "14": "P-Switch",
+       "13": "Invincible",
+       "18": "Bonus Game",
+       "20": "Bonus Game Clear",
+       "5": "Boss Battle",
+       "21": "Egg is Rescued",
+       "19": "World Clear",
+       "12": "Course Clear",
+       "17": "Fade Out!",
+       "16": "Secret Exit!",
+       "11": "Fortress Clear",
+       "9": "Player Down",
+       "10": "Game Over",
+       "22": "The Evil King Bowser",
+       "25": "Bowser's Last Attack",
+       "23": "Bowser Zoom",
+       "24": "Bowser Zoom Out",
+       "27": "Bowser Defeated",
+       "28": "Princess Peach is Rescued"
+      },
+      "variants": [
+       {
+        "name": "Yoshi",
+        "songs": [
+         2,
+         1,
+         6,
+         3
+        ],
+        "after": [
+         [
+          1,
+          2
+         ]
+        ]
+       },
+       {
+        "name": "Hurry",
+        "songs": [
+         2,
+         1,
+         6,
+         3,
+         7,
+         8,
+         18,
+         5,
+         14,
+         13
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ]
+       },
+       {
+        "name": "Hurry Yoshi",
+        "songs": [
+         2,
+         1,
+         6,
+         3
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ],
+        "after": [
+         [
+          1,
+          2
+         ]
+        ]
+       },
+       {
+        "name": "Cave",
+        "songs": [
+         14,
+         13
+        ],
+        "before": [
+         6
+        ]
+       },
+       {
+        "name": "Cave Hurry",
+        "songs": [
+         14,
+         13
+        ],
+        "before": [
+         6
+        ],
+        "first": [
+         [
+          0,
+          255
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "name": "Credits",
+      "chain": {
+       "find": "c61960137813be14f2141c167813be14f2141c167813be14f2141c169e13ae13",
+       "offset": 1696768,
+       "dest": null,
+       "size": null
+      },
+      "songs": 12,
+      "names": {
+       "9": "Staff Roll",
+       "10": "The Yoshis are Home",
+       "11": "Cast List"
+      }
+     }
+    ]
+   }
+  ],
+  "pattern_pointer": 64,
+  "prime": 2.5
+ }
+}

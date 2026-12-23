@@ -1,0 +1,13 @@
+// The data files built into the program (read with resource() in core/soundset.cpp).
+GB_NAMES_JSON RCDATA "gb_names.json"
+GC_NAMES_JSON RCDATA "gc_names.json"
+MD_NAMES_JSON RCDATA "md_names.json"
+MP2K_NAMES_JSON RCDATA "mp2k_names.json"
+N64_NAMES_JSON RCDATA "n64_names.json"
+NES_NAMES_JSON RCDATA "nes_names.json"
+NES_PROFILES_JSON RCDATA "nes_profiles.json"
+ROM_NAMES_JSON RCDATA "rom_names.json"
+SAMPLE_NAMES_JSON RCDATA "sample_names.json"
+SMS_NAMES_JSON RCDATA "sms_names.json"
+SNES_NAMES_JSON RCDATA "snes_names.json"
+SNES_PROFILES_JSON RCDATA "snes_profiles.json"

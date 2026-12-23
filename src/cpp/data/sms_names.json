@@ -1,0 +1,36 @@
+{
+ "6b9677e4a9abb37765d6db4658f4324251807e07": {
+  "title": "Sonic the Hedgehog (Master System)",
+  "source": "music: the Sonic1-Z80-ASM disassembly (SOUND/music.asm) and Zophar's VGM set; effects: named by the game objects that play them (SONIC1-SMS-OZ80 disassembly), the rest by number",
+  "music": {
+   "00": "Green Hill Zone",
+   "01": "Bridge Zone",
+   "02": "Jungle Zone",
+   "03": "Labyrinth Zone",
+   "04": "Scrap Brain Zone",
+   "05": "Sky Base Zone",
+   "06": "Title Screen",
+   "07": "Act Start (map screen)",
+   "08": "Invincible",
+   "09": "Act Complete",
+   "0A": "Death",
+   "0B": "Boss",
+   "0E": "Ending",
+   "10": "Bonus Zone (special stage)",
+   "13": "All Emeralds",
+   "14": "Chaos Emerald"
+  },
+  "sfx": {
+   "01": "Explosion",
+   "02": "Ring",
+   "07": "Bumper",
+   "09": "Extra Life",
+   "0A": "Badnik Shot",
+   "13": "Electricity",
+   "18": "Fireball",
+   "1C": "Cannon",
+   "1D": "Spear",
+   "20": "Bridge"
+  }
+ }
+}

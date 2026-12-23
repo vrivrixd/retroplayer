@@ -1,0 +1,6039 @@
+{
+"gen1": {
+"red": {
+"headers": {
+"02": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Get Item 1",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Pokedex Rating",
+"148": "Get Key Item",
+"151": "Poisoned",
+"152": "Trade Machine",
+"153": "Turn On PC",
+"154": "Turn Off PC",
+"155": "Enter PC",
+"156": "Shrink",
+"157": "Switch",
+"158": "Healing Machine",
+"159": "Teleport Exit 1",
+"160": "Teleport Enter 1",
+"161": "Teleport Exit 2",
+"162": "Ledge",
+"163": "Teleport Enter 2",
+"164": "Fly",
+"165": "Denied",
+"167": "Arrow Tiles",
+"168": "Push Boulder",
+"169": "SS Anne Horn",
+"171": "Withdraw Deposit",
+"172": "Cut",
+"173": "Go Inside",
+"174": "Swap",
+"176": "59",
+"178": "Purchase",
+"180": "Collision",
+"181": "Go Outside",
+"182": "Save",
+"184": "Pokeflute",
+"185": "Safari Zone PA",
+"186": "Pallet Town",
+"189": "Pokecenter",
+"192": "Gym",
+"195": "Cities 1",
+"199": "Cities 2",
+"202": "Celadon",
+"205": "Cinnabar",
+"208": "Vermilion",
+"212": "Lavender",
+"216": "SSAnne",
+"219": "Meet Prof Oak",
+"222": "Meet Rival",
+"225": "Museum Guy",
+"229": "Safari Zone",
+"232": "Pkmn Healed",
+"235": "Routes 1",
+"239": "Routes 2",
+"243": "Routes 3",
+"247": "Routes 4",
+"251": "Indigo Plateau"
+},
+"08": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Level Up",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Ball Toss",
+"147": "Ball Poof",
+"149": "Faint Thud",
+"151": "Run",
+"152": "Dex Page Added",
+"154": "Caught Mon",
+"157": "Peck",
+"158": "Faint Fall",
+"159": "Battle 09",
+"160": "Pound",
+"161": "Battle 0B",
+"162": "Battle 0C",
+"163": "Battle 0D",
+"164": "Battle 0E",
+"165": "Battle 0F",
+"166": "Damage",
+"167": "Not Very Effective",
+"168": "Battle 12",
+"169": "Battle 13",
+"170": "Battle 14",
+"171": "Vine Whip",
+"172": "Battle 16",
+"173": "Battle 17",
+"174": "Battle 18",
+"175": "Battle 19",
+"176": "Super Effective",
+"177": "Battle 1B",
+"178": "Battle 1C",
+"179": "Doubleslap",
+"180": "Battle 1E",
+"182": "Horn Drill",
+"183": "Battle 20",
+"184": "Battle 21",
+"185": "Battle 22",
+"186": "Battle 23",
+"187": "Battle 24",
+"189": "Battle 25",
+"190": "Battle 26",
+"191": "Battle 27",
+"194": "Battle 28",
+"197": "Battle 29",
+"199": "Battle 2A",
+"202": "Battle 2B",
+"204": "Battle 2C",
+"207": "Psybeam",
+"210": "Battle 2E",
+"213": "Battle 2F",
+"216": "Psychic M",
+"219": "Battle 31",
+"221": "Battle 32",
+"223": "Battle 33",
+"225": "Battle 34",
+"228": "Battle 35",
+"230": "Battle 36",
+"233": "Trainer Appeared",
+"234": "Gym Leader Battle",
+"237": "Trainer Battle",
+"240": "Wild Battle",
+"243": "Final Battle",
+"246": "Defeated Trainer",
+"249": "Defeated Wild Mon",
+"252": "Defeated Gym Leader"
+},
+"1f": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Get Item 1",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Pokedex Rating",
+"148": "Get Key Item",
+"151": "Poisoned",
+"152": "Trade Machine",
+"153": "Turn On PC",
+"154": "Turn Off PC",
+"155": "Enter PC",
+"156": "Shrink",
+"157": "Switch",
+"158": "Healing Machine",
+"159": "Teleport Exit 1",
+"160": "Teleport Enter 1",
+"161": "Teleport Exit 2",
+"162": "Ledge",
+"163": "Teleport Enter 2",
+"164": "Fly",
+"165": "Denied",
+"167": "Arrow Tiles",
+"168": "Push Boulder",
+"169": "SS Anne Horn",
+"171": "Withdraw Deposit",
+"172": "Cut",
+"173": "Go Inside",
+"174": "Swap",
+"176": "59",
+"178": "Purchase",
+"180": "Collision",
+"181": "Go Outside",
+"182": "Save",
+"184": "Intro Lunge",
+"185": "Intro Hip",
+"186": "Intro Hop",
+"187": "Intro Raise",
+"188": "Intro Crash",
+"189": "Intro Whoosh",
+"190": "Slots Stop Wheel",
+"191": "Slots Reward",
+"192": "Slots New Spin",
+"194": "Shooting Star",
+"195": "Title Screen",
+"199": "Credits",
+"202": "Hall Of Fame",
+"205": "Oaks Lab",
+"208": "Jigglypuff Song",
+"210": "Bike Riding",
+"214": "Surfing",
+"217": "Game Corner",
+"220": "Intro Battle",
+"224": "Dungeon 1",
+"228": "Dungeon 2",
+"232": "Dungeon 3",
+"236": "Cinnabar Mansion",
+"240": "Pokemon Tower",
+"243": "Silph Co",
+"246": "Meet Evil Trainer",
+"249": "Meet Female Trainer",
+"252": "Meet Male Trainer"
+}
+},
+"mons": [
+"Rhydon",
+"Kangaskhan",
+"Nidoran♂",
+"Clefairy",
+"Spearow",
+"Voltorb",
+"Nidoking",
+"Slowbro",
+"Ivysaur",
+"Exeggutor",
+"Lickitung",
+"Exeggcute",
+"Grimer",
+"Gengar",
+"Nidoran♀",
+"Nidoqueen",
+"Cubone",
+"Rhyhorn",
+"Lapras",
+"Arcanine",
+"Mew",
+"Gyarados",
+"Shellder",
+"Tentacool",
+"Gastly",
+"Scyther",
+"Staryu",
+"Blastoise",
+"Pinsir",
+"Tangela",
+"Missingno.",
+"Missingno.",
+"Growlithe",
+"Onix",
+"Fearow",
+"Pidgey",
+"Slowpoke",
+"Kadabra",
+"Graveler",
+"Chansey",
+"Machoke",
+"Mr.Mime",
+"Hitmonlee",
+"Hitmonchan",
+"Arbok",
+"Parasect",
+"Psyduck",
+"Drowzee",
+"Golem",
+"Missingno.",
+"Magmar",
+"Missingno.",
+"Electabuzz",
+"Magneton",
+"Koffing",
+"Missingno.",
+"Mankey",
+"Seel",
+"Diglett",
+"Tauros",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Farfetch'D",
+"Venonat",
+"Dragonite",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Doduo",
+"Poliwag",
+"Jynx",
+"Moltres",
+"Articuno",
+"Zapdos",
+"Ditto",
+"Meowth",
+"Krabby",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Vulpix",
+"Ninetales",
+"Pikachu",
+"Raichu",
+"Missingno.",
+"Missingno.",
+"Dratini",
+"Dragonair",
+"Kabuto",
+"Kabutops",
+"Horsea",
+"Seadra",
+"Missingno.",
+"Missingno.",
+"Sandshrew",
+"Sandslash",
+"Omanyte",
+"Omastar",
+"Jigglypuff",
+"Wigglytuff",
+"Eevee",
+"Flareon",
+"Jolteon",
+"Vaporeon",
+"Machop",
+"Zubat",
+"Ekans",
+"Paras",
+"Poliwhirl",
+"Poliwrath",
+"Weedle",
+"Kakuna",
+"Beedrill",
+"Missingno.",
+"Dodrio",
+"Primeape",
+"Dugtrio",
+"Venomoth",
+"Dewgong",
+"Missingno.",
+"Missingno.",
+"Caterpie",
+"Metapod",
+"Butterfree",
+"Machamp",
+"Missingno.",
+"Golduck",
+"Hypno",
+"Golbat",
+"Mewtwo",
+"Snorlax",
+"Magikarp",
+"Missingno.",
+"Missingno.",
+"Muk",
+"Missingno.",
+"Kingler",
+"Cloyster",
+"Missingno.",
+"Electrode",
+"Clefable",
+"Weezing",
+"Persian",
+"Marowak",
+"Missingno.",
+"Haunter",
+"Abra",
+"Alakazam",
+"Pidgeotto",
+"Pidgeot",
+"Starmie",
+"Bulbasaur",
+"Venusaur",
+"Tentacruel",
+"Missingno.",
+"Goldeen",
+"Seaking",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Ponyta",
+"Rapidash",
+"Rattata",
+"Raticate",
+"Nidorino",
+"Nidorina",
+"Geodude",
+"Porygon",
+"Aerodactyl",
+"Missingno.",
+"Magnemite",
+"Missingno.",
+"Missingno.",
+"Charmander",
+"Squirtle",
+"Charmeleon",
+"Wartortle",
+"Charizard",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Oddish",
+"Gloom",
+"Vileplume",
+"Bellsprout",
+"Weepinbell",
+"Victreebel"
+]
+},
+"yellow": {
+"headers": {
+"02": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Get Item 1",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Pokedex Rating",
+"148": "Get Key Item",
+"151": "Poisoned",
+"152": "Trade Machine",
+"153": "Turn On PC",
+"154": "Turn Off PC",
+"155": "Enter PC",
+"156": "Shrink",
+"157": "Switch",
+"158": "Healing Machine",
+"159": "Teleport Exit 1",
+"160": "Teleport Enter 1",
+"161": "Teleport Exit 2",
+"162": "Ledge",
+"163": "Teleport Enter 2",
+"164": "Fly",
+"165": "Denied",
+"167": "Arrow Tiles",
+"168": "Push Boulder",
+"169": "SS Anne Horn",
+"171": "Withdraw Deposit",
+"172": "Cut",
+"173": "Go Inside",
+"174": "Swap",
+"176": "59",
+"178": "Purchase",
+"180": "Collision",
+"181": "Go Outside",
+"182": "Save",
+"184": "Pokeflute",
+"185": "Safari Zone PA",
+"186": "Pallet Town",
+"189": "Pokecenter",
+"192": "Gym",
+"195": "Cities 1",
+"199": "Cities 2",
+"202": "Celadon",
+"205": "Cinnabar",
+"208": "Vermilion",
+"212": "Lavender",
+"216": "SSAnne",
+"219": "Meet Prof Oak",
+"222": "Meet Rival",
+"225": "Museum Guy",
+"229": "Safari Zone",
+"232": "Pkmn Healed",
+"235": "Routes 1",
+"239": "Routes 2",
+"243": "Routes 3",
+"247": "Routes 4",
+"251": "Indigo Plateau"
+},
+"08": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Level Up",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Ball Toss",
+"147": "Ball Poof",
+"149": "Faint Thud",
+"151": "Run",
+"152": "Dex Page Added",
+"154": "Caught Mon",
+"157": "Peck",
+"158": "Faint Fall",
+"159": "Battle 09",
+"160": "Pound",
+"161": "Battle 0B",
+"162": "Battle 0C",
+"163": "Battle 0D",
+"164": "Battle 0E",
+"165": "Battle 0F",
+"166": "Damage",
+"167": "Not Very Effective",
+"168": "Battle 12",
+"169": "Battle 13",
+"170": "Battle 14",
+"171": "Vine Whip",
+"172": "Battle 16",
+"173": "Battle 17",
+"174": "Battle 18",
+"175": "Battle 19",
+"176": "Super Effective",
+"177": "Battle 1B",
+"178": "Battle 1C",
+"179": "Doubleslap",
+"180": "Battle 1E",
+"182": "Horn Drill",
+"183": "Battle 20",
+"184": "Battle 21",
+"185": "Battle 22",
+"186": "Battle 23",
+"187": "Battle 24",
+"189": "Battle 25",
+"190": "Battle 26",
+"191": "Battle 27",
+"194": "Battle 28",
+"197": "Battle 29",
+"199": "Battle 2A",
+"202": "Battle 2B",
+"204": "Battle 2C",
+"207": "Psybeam",
+"210": "Battle 2E",
+"213": "Battle 2F",
+"216": "Psychic M",
+"219": "Battle 31",
+"221": "Battle 32",
+"223": "Battle 33",
+"225": "Battle 34",
+"228": "Battle 35",
+"230": "Battle 36",
+"233": "Trainer Appeared",
+"234": "Gym Leader Battle",
+"237": "Trainer Battle",
+"240": "Wild Battle",
+"243": "Final Battle",
+"246": "Defeated Trainer",
+"249": "Defeated Wild Mon",
+"252": "Defeated Gym Leader"
+},
+"1f": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Get Item 1",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Pokedex Rating",
+"148": "Get Key Item",
+"151": "Poisoned",
+"152": "Trade Machine",
+"153": "Turn On PC",
+"154": "Turn Off PC",
+"155": "Enter PC",
+"156": "Shrink",
+"157": "Switch",
+"158": "Healing Machine",
+"159": "Teleport Exit 1",
+"160": "Teleport Enter 1",
+"161": "Teleport Exit 2",
+"162": "Ledge",
+"163": "Teleport Enter 2",
+"164": "Fly",
+"165": "Denied",
+"167": "Arrow Tiles",
+"168": "Push Boulder",
+"169": "SS Anne Horn",
+"171": "Withdraw Deposit",
+"172": "Cut",
+"173": "Go Inside",
+"174": "Swap",
+"176": "59",
+"178": "Purchase",
+"180": "Collision",
+"181": "Go Outside",
+"182": "Save",
+"184": "Intro Lunge",
+"185": "Intro Hip",
+"186": "Intro Hop",
+"187": "Intro Raise",
+"188": "Intro Crash",
+"189": "Intro Whoosh",
+"190": "Slots Stop Wheel",
+"191": "Slots Reward",
+"192": "Slots New Spin",
+"194": "Shooting Star",
+"195": "Title Screen",
+"199": "Credits",
+"202": "Hall Of Fame",
+"205": "Oaks Lab",
+"208": "Jigglypuff Song",
+"210": "Bike Riding",
+"214": "Surfing",
+"217": "Game Corner",
+"220": "Yellow Intro",
+"223": "Dungeon 1",
+"227": "Dungeon 2",
+"231": "Dungeon 3",
+"235": "Cinnabar Mansion",
+"239": "Pokemon Tower",
+"242": "Silph Co",
+"245": "Meet Evil Trainer",
+"248": "Meet Female Trainer",
+"251": "Meet Male Trainer"
+},
+"20": {
+"1": "Noise Instrument 01",
+"2": "Noise Instrument 02",
+"3": "Noise Instrument 03",
+"4": "Noise Instrument 04",
+"5": "Noise Instrument 05",
+"6": "Noise Instrument 06",
+"7": "Noise Instrument 07",
+"8": "Noise Instrument 08",
+"9": "Noise Instrument 09",
+"10": "Noise Instrument 10",
+"11": "Noise Instrument 11",
+"12": "Noise Instrument 12",
+"13": "Noise Instrument 13",
+"14": "Noise Instrument 14",
+"15": "Noise Instrument 15",
+"16": "Noise Instrument 16",
+"17": "Noise Instrument 17",
+"18": "Noise Instrument 18",
+"19": "Noise Instrument 19",
+"20": "Cry 00",
+"23": "Cry 01",
+"26": "Cry 02",
+"29": "Cry 03",
+"32": "Cry 04",
+"35": "Cry 05",
+"38": "Cry 06",
+"41": "Cry 07",
+"44": "Cry 08",
+"47": "Cry 09",
+"50": "Cry 0A",
+"53": "Cry 0B",
+"56": "Cry 0C",
+"59": "Cry 0D",
+"62": "Cry 0E",
+"65": "Cry 0F",
+"68": "Cry 10",
+"71": "Cry 11",
+"74": "Cry 12",
+"77": "Cry 13",
+"80": "Cry 14",
+"83": "Cry 15",
+"86": "Cry 16",
+"89": "Cry 17",
+"92": "Cry 18",
+"95": "Cry 19",
+"98": "Cry 1A",
+"101": "Cry 1B",
+"104": "Cry 1C",
+"107": "Cry 1D",
+"110": "Cry 1E",
+"113": "Cry 1F",
+"116": "Cry 20",
+"119": "Cry 21",
+"122": "Cry 22",
+"125": "Cry 23",
+"128": "Cry 24",
+"131": "Cry 25",
+"134": "Get Item 1",
+"137": "Get Item 2",
+"140": "Tink",
+"141": "Heal HP",
+"142": "Heal Ailment",
+"143": "Start Menu",
+"144": "Press AB",
+"145": "Surfing Jump",
+"146": "Surfing Flip",
+"147": "Surfing Crash",
+"148": "Unknown 802cc",
+"149": "Surfing Land",
+"150": "Get Item 2 4",
+"153": "Surfing Pikachu",
+"156": "Meet Jessie James",
+"159": "Yellow Unused Song",
+"163": "GBPrinter"
+}
+},
+"mons": [
+"Rhydon",
+"Kangaskhan",
+"Nidoran♂",
+"Clefairy",
+"Spearow",
+"Voltorb",
+"Nidoking",
+"Slowbro",
+"Ivysaur",
+"Exeggutor",
+"Lickitung",
+"Exeggcute",
+"Grimer",
+"Gengar",
+"Nidoran♀",
+"Nidoqueen",
+"Cubone",
+"Rhyhorn",
+"Lapras",
+"Arcanine",
+"Mew",
+"Gyarados",
+"Shellder",
+"Tentacool",
+"Gastly",
+"Scyther",
+"Staryu",
+"Blastoise",
+"Pinsir",
+"Tangela",
+"Missingno.",
+"Missingno.",
+"Growlithe",
+"Onix",
+"Fearow",
+"Pidgey",
+"Slowpoke",
+"Kadabra",
+"Graveler",
+"Chansey",
+"Machoke",
+"Mr.Mime",
+"Hitmonlee",
+"Hitmonchan",
+"Arbok",
+"Parasect",
+"Psyduck",
+"Drowzee",
+"Golem",
+"Missingno.",
+"Magmar",
+"Missingno.",
+"Electabuzz",
+"Magneton",
+"Koffing",
+"Missingno.",
+"Mankey",
+"Seel",
+"Diglett",
+"Tauros",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Farfetch'D",
+"Venonat",
+"Dragonite",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Doduo",
+"Poliwag",
+"Jynx",
+"Moltres",
+"Articuno",
+"Zapdos",
+"Ditto",
+"Meowth",
+"Krabby",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Vulpix",
+"Ninetales",
+"Pikachu",
+"Raichu",
+"Missingno.",
+"Missingno.",
+"Dratini",
+"Dragonair",
+"Kabuto",
+"Kabutops",
+"Horsea",
+"Seadra",
+"Missingno.",
+"Missingno.",
+"Sandshrew",
+"Sandslash",
+"Omanyte",
+"Omastar",
+"Jigglypuff",
+"Wigglytuff",
+"Eevee",
+"Flareon",
+"Jolteon",
+"Vaporeon",
+"Machop",
+"Zubat",
+"Ekans",
+"Paras",
+"Poliwhirl",
+"Poliwrath",
+"Weedle",
+"Kakuna",
+"Beedrill",
+"Missingno.",
+"Dodrio",
+"Primeape",
+"Dugtrio",
+"Venomoth",
+"Dewgong",
+"Missingno.",
+"Missingno.",
+"Caterpie",
+"Metapod",
+"Butterfree",
+"Machamp",
+"Missingno.",
+"Golduck",
+"Hypno",
+"Golbat",
+"Mewtwo",
+"Snorlax",
+"Magikarp",
+"Missingno.",
+"Missingno.",
+"Muk",
+"Missingno.",
+"Kingler",
+"Cloyster",
+"Missingno.",
+"Electrode",
+"Clefable",
+"Weezing",
+"Persian",
+"Marowak",
+"Missingno.",
+"Haunter",
+"Abra",
+"Alakazam",
+"Pidgeotto",
+"Pidgeot",
+"Starmie",
+"Bulbasaur",
+"Venusaur",
+"Tentacruel",
+"Missingno.",
+"Goldeen",
+"Seaking",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Ponyta",
+"Rapidash",
+"Rattata",
+"Raticate",
+"Nidorino",
+"Nidorina",
+"Geodude",
+"Porygon",
+"Aerodactyl",
+"Missingno.",
+"Magnemite",
+"Missingno.",
+"Missingno.",
+"Charmander",
+"Squirtle",
+"Charmeleon",
+"Wartortle",
+"Charizard",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Missingno.",
+"Oddish",
+"Gloom",
+"Vileplume",
+"Bellsprout",
+"Weepinbell",
+"Victreebel"
+]
+}
+},
+"gen2": {
+"music": [
+"None",
+"Title",
+"Route 1",
+"Route 3",
+"Route 12",
+"Magnet Train",
+"Kanto Gym Leader Battle",
+"Kanto Trainer Battle",
+"Kanto Wild Battle",
+"Pokemon Center",
+"Hiker Encounter",
+"Lass Encounter",
+"Officer Encounter",
+"Heal",
+"Lavender Town",
+"Route 2",
+"Mt Moon",
+"Show Me Around",
+"Game Corner",
+"Bicycle",
+"Hall Of Fame",
+"Viridian City",
+"Celadon City",
+"Trainer Victory",
+"Wild Victory",
+"Gym Victory",
+"Mt Moon Square",
+"Gym",
+"Pallet Town",
+"Pokemon Talk",
+"Prof Oak",
+"Rival Encounter",
+"Rival After",
+"Surf",
+"Evolution",
+"National Park",
+"Credits",
+"Azalea Town",
+"Cherrygrove City",
+"Kimono Encounter",
+"Union Cave",
+"Johto Wild Battle",
+"Johto Trainer Battle",
+"Route 30",
+"Ecruteak City",
+"Violet City",
+"Johto Gym Leader Battle",
+"Champion Battle",
+"Rival Battle",
+"Rocket Battle",
+"Prof Elm",
+"Dark Cave",
+"Route 29",
+"Route 36",
+"Ss Aqua",
+"Youngster Encounter",
+"Beauty Encounter",
+"Rocket Encounter",
+"Pokemaniac Encounter",
+"Sage Encounter",
+"New Bark Town",
+"Goldenrod City",
+"Vermilion City",
+"Pokemon Channel",
+"Poke Flute Channel",
+"Tin Tower",
+"Sprout Tower",
+"Burned Tower",
+"Lighthouse",
+"Lake Of Rage",
+"Indigo Plateau",
+"Route 37",
+"Rocket Hideout",
+"Dragons Den",
+"Johto Wild Battle Night",
+"Ruins Of Alph Radio",
+"Capture",
+"Route 26",
+"Mom",
+"Victory Road",
+"Pokemon Lullaby",
+"Pokemon March",
+"Gs Opening",
+"Gs Opening 2",
+"Main Menu",
+"Ruins Of Alph Interior",
+"Rocket Overture",
+"Dancing Hall",
+"Bug Catching Contest Ranking",
+"Bug Catching Contest",
+"Lake Of Rage Rocket Radio",
+"Printer",
+"Post Credits",
+"Clair",
+"Mobile Adapter Menu",
+"Mobile Adapter",
+"Buenas Password",
+"Mysticalman Encounter",
+"Crystal Opening",
+"Battle Tower Theme",
+"Suicune Battle",
+"Battle Tower Lobby",
+"Mobile Center"
+],
+"sfx": [
+"Dex Fanfare 50 79",
+"Item",
+"Caught Mon",
+"Pokeballs Placed On Table",
+"Potion",
+"Full Heal",
+"Menu",
+"Read Text",
+"Read Text 2",
+"Dex Fanfare 20 49",
+"Dex Fanfare 80 109",
+"Poison",
+"Got Safari Balls",
+"Boot Pc",
+"Shut Down Pc",
+"Choose Pc Option",
+"Escape Rope",
+"Push Button",
+"Second Part Of Itemfinder",
+"Warp To",
+"Warp From",
+"Change Dex Mode",
+"Jump Over Ledge",
+"Grass Rustle",
+"Fly",
+"Wrong",
+"Squeak",
+"Strength",
+"Boat",
+"Wall Open",
+"Place Puzzle Piece Down",
+"Enter Door",
+"Switch Pokemon",
+"Tally",
+"Transaction",
+"Exit Building",
+"Bump",
+"Save",
+"Pokeflute",
+"Elevator End",
+"Throw Ball",
+"Ball Poof",
+"Faint",
+"Run",
+"Slot Machine Start",
+"Fanfare",
+"Peck",
+"Kinesis",
+"Lick",
+"Pound",
+"Move Puzzle Piece",
+"Comet Punch",
+"Mega Punch",
+"Scratch",
+"Vicegrip",
+"Razor Wind",
+"Cut",
+"Wing Attack",
+"Whirlwind",
+"Bind",
+"Vine Whip",
+"Double Kick",
+"Mega Kick",
+"Headbutt",
+"Horn Attack",
+"Tackle",
+"Poison Sting",
+"Powder",
+"Doubleslap",
+"Bite",
+"Jump Kick",
+"Stomp",
+"Tail Whip",
+"Karate Chop",
+"Submission",
+"Water Gun",
+"Swords Dance",
+"Thunder",
+"Supersonic",
+"Leer",
+"Ember",
+"Bubblebeam",
+"Hydro Pump",
+"Surf",
+"Psybeam",
+"Charge",
+"Thundershock",
+"Psychic",
+"Screech",
+"Bone Club",
+"Sharpen",
+"Egg Bomb",
+"Sing",
+"Hyper Beam",
+"Shine",
+"Unknown 5F",
+"Unknown 60",
+"Unknown 61",
+"Switch Pockets",
+"Unknown 63",
+"Burn",
+"Title Screen Entrance",
+"Unknown 66",
+"Get Coin From Slots",
+"Pay Day",
+"Metronome",
+"Call",
+"Hang Up",
+"No Signal",
+"Sandstorm",
+"Elevator",
+"Protect",
+"Sketch",
+"Rain Dance",
+"Aeroblast",
+"Spark",
+"Curse",
+"Rage",
+"Thief",
+"Thief 2",
+"Spider Web",
+"Mind Reader",
+"Nightmare",
+"Snore",
+"Sweet Kiss",
+"Sweet Kiss 2",
+"Belly Drum",
+"Toxic",
+"Sludge Bomb",
+"Foresight",
+"Spite",
+"Outrage",
+"Perish Song",
+"Giga Drain",
+"Attract",
+"Kinesis 2",
+"Zap Cannon",
+"Mean Look",
+"Heal Bell",
+"Return",
+"Exp Bar",
+"Milk Drink",
+"Present",
+"Morning Sun",
+"Level Up",
+"Key Item",
+"Fanfare 2",
+"Register Phone Number",
+"3Rd Place",
+"Get Egg Unused",
+"Get Egg",
+"Move Deleted",
+"2Nd Place",
+"1St Place",
+"Choose A Card",
+"Get Tm",
+"Get Badge",
+"Quit Slots",
+"Egg Crack",
+"Dex Fanfare Less Than 20",
+"Dex Fanfare 140 169",
+"Dex Fanfare 170 199",
+"Dex Fanfare 200 229",
+"Dex Fanfare 230 Plus",
+"Evolved",
+"Master Ball",
+"Egg Hatch",
+"Gs Intro Charizard Fireball",
+"Gs Intro Pokemon Appears",
+"Flash",
+"Game Freak Logo Gs",
+"Not Very Effective",
+"Damage",
+"Super Effective",
+"Ball Bounce",
+"Moonlight",
+"Encore",
+"Beat Up",
+"Baton Pass",
+"Ball Wobble",
+"Sweet Scent",
+"Sweet Scent 2",
+"Hit End Of Exp Bar",
+"Give Trademon",
+"Get Trademon",
+"Train Arrived",
+"Stop Slot",
+"2 Boops",
+"Glass Ting",
+"Glass Ting 2",
+"Intro Unown 1",
+"Intro Unown 2",
+"Intro Unown 3",
+"Ditto Pop Up",
+"Ditto Transform",
+"Intro Suicune 1",
+"Intro Pichu",
+"Intro Suicune 2",
+"Intro Suicune 3",
+"Ditto Bounce",
+"Intro Suicune 4",
+"Game Freak Presents",
+"Tingle",
+"Intro Whoosh",
+"Two Pc Beeps",
+"4 Note Ditty",
+"Twinkle"
+],
+"mons": [
+"Bulbasaur",
+"Ivysaur",
+"Venusaur",
+"Charmander",
+"Charmeleon",
+"Charizard",
+"Squirtle",
+"Wartortle",
+"Blastoise",
+"Caterpie",
+"Metapod",
+"Butterfree",
+"Weedle",
+"Kakuna",
+"Beedrill",
+"Pidgey",
+"Pidgeotto",
+"Pidgeot",
+"Rattata",
+"Raticate",
+"Spearow",
+"Fearow",
+"Ekans",
+"Arbok",
+"Pikachu",
+"Raichu",
+"Sandshrew",
+"Sandslash",
+"Nidoran♀",
+"Nidorina",
+"Nidoqueen",
+"Nidoran♂",
+"Nidorino",
+"Nidoking",
+"Clefairy",
+"Clefable",
+"Vulpix",
+"Ninetales",
+"Jigglypuff",
+"Wigglytuff",
+"Zubat",
+"Golbat",
+"Oddish",
+"Gloom",
+"Vileplume",
+"Paras",
+"Parasect",
+"Venonat",
+"Venomoth",
+"Diglett",
+"Dugtrio",
+"Meowth",
+"Persian",
+"Psyduck",
+"Golduck",
+"Mankey",
+"Primeape",
+"Growlithe",
+"Arcanine",
+"Poliwag",
+"Poliwhirl",
+"Poliwrath",
+"Abra",
+"Kadabra",
+"Alakazam",
+"Machop",
+"Machoke",
+"Machamp",
+"Bellsprout",
+"Weepinbell",
+"Victreebel",
+"Tentacool",
+"Tentacruel",
+"Geodude",
+"Graveler",
+"Golem",
+"Ponyta",
+"Rapidash",
+"Slowpoke",
+"Slowbro",
+"Magnemite",
+"Magneton",
+"Farfetch'D",
+"Doduo",
+"Dodrio",
+"Seel",
+"Dewgong",
+"Grimer",
+"Muk",
+"Shellder",
+"Cloyster",
+"Gastly",
+"Haunter",
+"Gengar",
+"Onix",
+"Drowzee",
+"Hypno",
+"Krabby",
+"Kingler",
+"Voltorb",
+"Electrode",
+"Exeggcute",
+"Exeggutor",
+"Cubone",
+"Marowak",
+"Hitmonlee",
+"Hitmonchan",
+"Lickitung",
+"Koffing",
+"Weezing",
+"Rhyhorn",
+"Rhydon",
+"Chansey",
+"Tangela",
+"Kangaskhan",
+"Horsea",
+"Seadra",
+"Goldeen",
+"Seaking",
+"Staryu",
+"Starmie",
+"Mr.Mime",
+"Scyther",
+"Jynx",
+"Electabuzz",
+"Magmar",
+"Pinsir",
+"Tauros",
+"Magikarp",
+"Gyarados",
+"Lapras",
+"Ditto",
+"Eevee",
+"Vaporeon",
+"Jolteon",
+"Flareon",
+"Porygon",
+"Omanyte",
+"Omastar",
+"Kabuto",
+"Kabutops",
+"Aerodactyl",
+"Snorlax",
+"Articuno",
+"Zapdos",
+"Moltres",
+"Dratini",
+"Dragonair",
+"Dragonite",
+"Mewtwo",
+"Mew",
+"Chikorita",
+"Bayleef",
+"Meganium",
+"Cyndaquil",
+"Quilava",
+"Typhlosion",
+"Totodile",
+"Croconaw",
+"Feraligatr",
+"Sentret",
+"Furret",
+"Hoothoot",
+"Noctowl",
+"Ledyba",
+"Ledian",
+"Spinarak",
+"Ariados",
+"Crobat",
+"Chinchou",
+"Lanturn",
+"Pichu",
+"Cleffa",
+"Igglybuff",
+"Togepi",
+"Togetic",
+"Natu",
+"Xatu",
+"Mareep",
+"Flaaffy",
+"Ampharos",
+"Bellossom",
+"Marill",
+"Azumarill",
+"Sudowoodo",
+"Politoed",
+"Hoppip",
+"Skiploom",
+"Jumpluff",
+"Aipom",
+"Sunkern",
+"Sunflora",
+"Yanma",
+"Wooper",
+"Quagsire",
+"Espeon",
+"Umbreon",
+"Murkrow",
+"Slowking",
+"Misdreavus",
+"Unown",
+"Wobbuffet",
+"Girafarig",
+"Pineco",
+"Forretress",
+"Dunsparce",
+"Gligar",
+"Steelix",
+"Snubbull",
+"Granbull",
+"Qwilfish",
+"Scizor",
+"Shuckle",
+"Heracross",
+"Sneasel",
+"Teddiursa",
+"Ursaring",
+"Slugma",
+"Magcargo",
+"Swinub",
+"Piloswine",
+"Corsola",
+"Remoraid",
+"Octillery",
+"Delibird",
+"Mantine",
+"Skarmory",
+"Houndour",
+"Houndoom",
+"Kingdra",
+"Phanpy",
+"Donphan",
+"Porygon2",
+"Stantler",
+"Smeargle",
+"Tyrogue",
+"Hitmontop",
+"Smoochum",
+"Elekid",
+"Magby",
+"Miltank",
+"Blissey",
+"Raikou",
+"Entei",
+"Suicune",
+"Larvitar",
+"Pupitar",
+"Tyranitar",
+"Lugia",
+"Ho-Oh",
+"Celebi",
+"?????",
+"Egg",
+"?????",
+"?????",
+"?????"
+]
+},
+"fingerprints": {
+"gen1": {
+"channels": {
+"a2abda1cf59e": [
+"Noise Instrument 01"
+],
+"b1895fd0d7f9": [
+"Noise Instrument 02"
+],
+"6ac610f11ec3": [
+"Noise Instrument 03"
+],
+"d9b75fce1fd2": [
+"Noise Instrument 04"
+],
+"729d4e2c2739": [
+"Noise Instrument 05"
+],
+"d2e5b2f067ec": [
+"Noise Instrument 06"
+],
+"c41af567c983": [
+"Noise Instrument 07"
+],
+"8f4acfad9b44": [
+"Noise Instrument 08"
+],
+"7f39be612c73": [
+"Noise Instrument 09"
+],
+"5abb191b0e61": [
+"Noise Instrument 10"
+],
+"24e28a002979": [
+"Noise Instrument 11"
+],
+"e2a3b89f3c1e": [
+"Noise Instrument 12"
+],
+"1e2d902fc937": [
+"Noise Instrument 13"
+],
+"bceda2622bbc": [
+"Noise Instrument 14"
+],
+"bb29c13ceb7f": [
+"Noise Instrument 15"
+],
+"291861651b4f": [
+"Noise Instrument 16"
+],
+"577c46e1fe61": [
+"Noise Instrument 17"
+],
+"095005af3ca8": [
+"Noise Instrument 18"
+],
+"2848db9f0fe2": [
+"Noise Instrument 19"
+],
+"527525ed2147": [
+"Cry 00"
+],
+"4e204816bc7d": [
+"Cry 00"
+],
+"45d13c2f7c15": [
+"Cry 00"
+],
+"1c44c471dbd2": [
+"Cry 01"
+],
+"ac620342b7ba": [
+"Cry 01"
+],
+"72641493fd43": [
+"Cry 01"
+],
+"7c191ff64d04": [
+"Cry 02"
+],
+"781402b6570a": [
+"Cry 02"
+],
+"c26f6e4ce9af": [
+"Cry 02"
+],
+"aafd388ef8a2": [
+"Cry 03"
+],
+"b530581193ad": [
+"Cry 03"
+],
+"8ed068a6d5d1": [
+"Cry 03"
+],
+"69d1ac068166": [
+"Cry 04"
+],
+"6fb9f930d704": [
+"Cry 04"
+],
+"b02b8320bdcc": [
+"Cry 04"
+],
+"7c660e40d65e": [
+"Cry 05"
+],
+"02d4174c7d2c": [
+"Cry 05"
+],
+"0cd570b5e934": [
+"Cry 05"
+],
+"965e2728942a": [
+"Cry 06"
+],
+"1c5f5fad6f2e": [
+"Cry 06"
+],
+"b16ac19bae9e": [
+"Cry 06"
+],
+"186d40ea047d": [
+"Cry 07"
+],
+"214df7bb7428": [
+"Cry 07"
+],
+"c3f707331ac4": [
+"Cry 07"
+],
+"98e4a8add1f3": [
+"Cry 08"
+],
+"4a7a2e5441da": [
+"Cry 08"
+],
+"8a92172b3f09": [
+"Cry 08"
+],
+"8e49d9f09127": [
+"Cry 09"
+],
+"393c83cc29eb": [
+"Cry 09"
+],
+"a64824352799": [
+"Cry 09"
+],
+"986245fc1336": [
+"Cry 0A"
+],
+"086da6ae8e84": [
+"Cry 0A"
+],
+"6a7e7c39cc46": [
+"Cry 0A"
+],
+"802185d6b78d": [
+"Cry 0B"
+],
+"a5e2f075bc92": [
+"Cry 0B"
+],
+"7aba91e1cfa7": [
+"Cry 0B"
+],
+"a0341232c1fc": [
+"Cry 0C"
+],
+"cdc7a7f36983": [
+"Cry 0C"
+],
+"f488da8c3652": [
+"Cry 0C"
+],
+"41edfb9ca491": [
+"Cry 0D"
+],
+"84d2c5d84081": [
+"Cry 0D"
+],
+"d587d201f7e3": [
+"Cry 0D"
+],
+"665a8368fbb2": [
+"Cry 0E"
+],
+"c45a5aacd813": [
+"Cry 0E"
+],
+"384779ea81c7": [
+"Cry 0E"
+],
+"cc02ccba2ce7": [
+"Cry 0F"
+],
+"14b0e81a882e": [
+"Cry 0F"
+],
+"4fa139f7b5e8": [
+"Cry 0F"
+],
+"91ef4cf42829": [
+"Cry 10"
+],
+"c6d88e524cfb": [
+"Cry 10"
+],
+"f70ca05f79ed": [
+"Cry 10"
+],
+"a1f9a8cdfabf": [
+"Cry 11"
+],
+"20fbd00932ec": [
+"Cry 11"
+],
+"ea4882703857": [
+"Cry 11"
+],
+"1da3825f285f": [
+"Cry 12"
+],
+"1932e2e0f4ce": [
+"Cry 12"
+],
+"87d4783fcd7a": [
+"Cry 12"
+],
+"569bc1bffb51": [
+"Cry 13"
+],
+"f612dbc0d24f": [
+"Cry 13"
+],
+"88d5b13a26a6": [
+"Cry 13"
+],
+"ba70bf6d3823": [
+"Cry 14"
+],
+"9d7bc07cbf98": [
+"Cry 14"
+],
+"74d32aec67c8": [
+"Cry 14"
+],
+"63265d47ce72": [
+"Cry 15"
+],
+"0be75254c62f": [
+"Cry 15"
+],
+"122d36daae47": [
+"Cry 15"
+],
+"c942e36a6b2c": [
+"Cry 16"
+],
+"c97611f95421": [
+"Cry 16"
+],
+"8927967f843d": [
+"Cry 16"
+],
+"a314facd83b6": [
+"Cry 17"
+],
+"6767bf463b44": [
+"Cry 17"
+],
+"c7bfec9a6506": [
+"Cry 17"
+],
+"39040d1b5bfb": [
+"Cry 18"
+],
+"bfe7dd46345d": [
+"Cry 18"
+],
+"23c2da3f3567": [
+"Cry 18"
+],
+"27923aa35282": [
+"Cry 19"
+],
+"112cd8764075": [
+"Cry 19"
+],
+"8ae96f4d708e": [
+"Cry 19"
+],
+"5b4c3b463a5c": [
+"Cry 1A"
+],
+"81d317958849": [
+"Cry 1A"
+],
+"2c8f726340e8": [
+"Cry 1A"
+],
+"1ba167b49390": [
+"Cry 1B"
+],
+"6466e388434a": [
+"Cry 1B"
+],
+"4b6a65be3a83": [
+"Cry 1B"
+],
+"3ade211fdd43": [
+"Cry 1C"
+],
+"e64009d99263": [
+"Cry 1C"
+],
+"a79cf2dcb3e6": [
+"Cry 1C"
+],
+"042fbd359d83": [
+"Cry 1D"
+],
+"dc84daa1eea2": [
+"Cry 1D"
+],
+"0b0c5f37594e": [
+"Cry 1D"
+],
+"3406ab00dbb9": [
+"Cry 1E"
+],
+"844d0c250f97": [
+"Cry 1E"
+],
+"deaad23099ec": [
+"Cry 1E"
+],
+"6eca76279874": [
+"Cry 1F"
+],
+"94fc8752bff0": [
+"Cry 1F"
+],
+"209bec42140d": [
+"Cry 1F"
+],
+"577e2129a16d": [
+"Cry 20"
+],
+"fdd96f9e58d0": [
+"Cry 20"
+],
+"1421fb36eb78": [
+"Cry 20"
+],
+"c00897427d1c": [
+"Cry 21"
+],
+"4f0088b35eca": [
+"Cry 21"
+],
+"085c01dab055": [
+"Cry 21"
+],
+"0cd686f419bc": [
+"Cry 22"
+],
+"60ba5afff131": [
+"Cry 22"
+],
+"1ef8d3be67ca": [
+"Cry 22"
+],
+"1898414eaeb0": [
+"Cry 23"
+],
+"354cb640b623": [
+"Cry 23"
+],
+"a816682c1eca": [
+"Cry 23"
+],
+"338a7a6a48a4": [
+"Cry 24"
+],
+"e7a3f1043b03": [
+"Cry 24"
+],
+"b6f06350fc88": [
+"Cry 24"
+],
+"abba31e8edff": [
+"Cry 25"
+],
+"52bfb54e4f11": [
+"Cry 25"
+],
+"491e4be1c616": [
+"Cry 25"
+],
+"ee0aa3b4b115": [
+"Get Item 1"
+],
+"f729c82fec60": [
+"Get Item 1"
+],
+"926e6d7fe88f": [
+"Get Item 1"
+],
+"0cc97e47fee7": [
+"Get Item 2",
+"Get Item 2 4"
+],
+"5c3e709fb8d1": [
+"Get Item 2",
+"Get Item 2 4"
+],
+"fd93f9721cc6": [
+"Get Item 2"
+],
+"00c2931a9953": [
+"Tink"
+],
+"a28762b43dd5": [
+"Heal HP"
+],
+"39083f9919f1": [
+"Heal Ailment"
+],
+"ac7e08a8aaec": [
+"Start Menu"
+],
+"72c7c385b8da": [
+"Press AB"
+],
+"95e02e01a0a9": [
+"Pokedex Rating"
+],
+"78bcef4f57a0": [
+"Pokedex Rating"
+],
+"8ae2670ce199": [
+"Pokedex Rating"
+],
+"7353409f1a6b": [
+"Get Key Item"
+],
+"086388f5aa3a": [
+"Get Key Item"
+],
+"341cc51e5501": [
+"Get Key Item"
+],
+"41511b5b84c4": [
+"Poisoned"
+],
+"8379b2fb72ec": [
+"Trade Machine"
+],
+"480094559974": [
+"Turn On PC"
+],
+"2aa8645c344b": [
+"Turn Off PC"
+],
+"ce3f873e1b07": [
+"Enter PC"
+],
+"068b32cdc9d9": [
+"Shrink"
+],
+"fee6ee5aec89": [
+"Switch"
+],
+"a6e55ae08cff": [
+"Healing Machine"
+],
+"5e553a53cfb1": [
+"Teleport Exit 1"
+],
+"f9e6aaed927e": [
+"Teleport Enter 1"
+],
+"f46dcf2ad72e": [
+"Teleport Exit 2"
+],
+"e43d3c7d2e7f": [
+"Ledge"
+],
+"f6fbb14b138c": [
+"Teleport Enter 2"
+],
+"acc168637cfa": [
+"Fly"
+],
+"ef58bf643265": [
+"Denied"
+],
+"0165d66bf3fa": [
+"Denied"
+],
+"ada248f59448": [
+"Arrow Tiles"
+],
+"1fe89e8f2b40": [
+"Push Boulder"
+],
+"663ff5932460": [
+"SS Anne Horn"
+],
+"e56b701b2942": [
+"SS Anne Horn"
+],
+"416bab4eccef": [
+"Withdraw Deposit"
+],
+"a2ededa6a654": [
+"Cut"
+],
+"82b0e53a3352": [
+"Go Inside"
+],
+"854bd6297bfc": [
+"Swap"
+],
+"87836c462a4d": [
+"Swap"
+],
+"f01ddd98c369": [
+"59"
+],
+"c57ae1dfd0a0": [
+"59"
+],
+"7babff40022a": [
+"Purchase"
+],
+"7a9ea526e91e": [
+"Purchase"
+],
+"63c20c745457": [
+"Collision"
+],
+"4d196d6b848b": [
+"Go Outside"
+],
+"ceb7862356f9": [
+"Save"
+],
+"2f2d08a49403": [
+"Save"
+],
+"10edcb01209a": [
+"Pokeflute"
+],
+"08f9fd7e6ef5": [
+"Safari Zone PA"
+],
+"b945bf6c513a": [
+"Pallet Town"
+],
+"97bbf85d7533": [
+"Pallet Town"
+],
+"240559c36b28": [
+"Pallet Town"
+],
+"ccbbd082fffc": [
+"Pokecenter"
+],
+"2b0d57bb86b2": [
+"Pokecenter"
+],
+"67de9365ce93": [
+"Pokecenter"
+],
+"b129c8a92e9b": [
+"Gym"
+],
+"0710529a27cf": [
+"Gym"
+],
+"727e282c2b4d": [
+"Gym"
+],
+"573961a8846e": [
+"Cities 1"
+],
+"b0e24a20df7f": [
+"Cities 1"
+],
+"f1d975c67bf3": [
+"Cities 1"
+],
+"c34d52d9247f": [
+"Cities 1"
+],
+"71d179ed84b9": [
+"Cities 2"
+],
+"0c80ee204102": [
+"Cities 2"
+],
+"339fa20882d4": [
+"Cities 2"
+],
+"a2e024f3b109": [
+"Celadon"
+],
+"201039012293": [
+"Celadon"
+],
+"403436577af2": [
+"Celadon"
+],
+"cbd04f02962e": [
+"Cinnabar"
+],
+"67d164feef06": [
+"Cinnabar"
+],
+"91e958fe029f": [
+"Cinnabar"
+],
+"4b8f3d67ea81": [
+"Vermilion"
+],
+"96a41999d210": [
+"Vermilion"
+],
+"cd86e35ebd9c": [
+"Vermilion"
+],
+"0618354661e1": [
+"Vermilion"
+],
+"861555613f7f": [
+"Lavender"
+],
+"4bb6e211c3f2": [
+"Lavender"
+],
+"50fa0be42c83": [
+"Lavender"
+],
+"cf66a147d644": [
+"Lavender"
+],
+"07bd6aab75b8": [
+"SSAnne"
+],
+"56a720ddbe8d": [
+"SSAnne"
+],
+"833b992d7a37": [
+"SSAnne"
+],
+"33ac1b3d10ff": [
+"Meet Prof Oak"
+],
+"bfc04f854185": [
+"Meet Prof Oak"
+],
+"6eb2220e8bb1": [
+"Meet Prof Oak"
+],
+"34372270067d": [
+"Meet Rival"
+],
+"a20dbe60d65a": [
+"Meet Rival"
+],
+"fcfed0cdad1f": [
+"Meet Rival"
+],
+"da324d94e895": [
+"Museum Guy"
+],
+"47e58057f1c2": [
+"Museum Guy"
+],
+"bc29ed319e09": [
+"Museum Guy"
+],
+"cf5b470cc06a": [
+"Museum Guy"
+],
+"24c6bae7bb43": [
+"Safari Zone"
+],
+"8580263156b4": [
+"Safari Zone"
+],
+"773fd82866e6": [
+"Safari Zone"
+],
+"749279a59fa6": [
+"Pkmn Healed"
+],
+"c3144de18247": [
+"Pkmn Healed"
+],
+"02fb91f788a1": [
+"Pkmn Healed"
+],
+"049c1ab230b2": [
+"Routes 1"
+],
+"68bc452c8f99": [
+"Routes 1"
+],
+"7b205c465a8a": [
+"Routes 1"
+],
+"79dba28837ae": [
+"Routes 1"
+],
+"d508bfe0f333": [
+"Routes 2"
+],
+"3a4f3df8975c": [
+"Routes 2"
+],
+"22ef03fd46f0": [
+"Routes 2"
+],
+"33642a0d5437": [
+"Routes 2"
+],
+"7924556e16ef": [
+"Routes 3"
+],
+"6c70fdfe7e68": [
+"Routes 3"
+],
+"9bae964f3632": [
+"Routes 3"
+],
+"9aa48088ad4d": [
+"Routes 3"
+],
+"13305f22a49d": [
+"Routes 4"
+],
+"be86651e307f": [
+"Routes 4"
+],
+"3476e36d9593": [
+"Routes 4"
+],
+"30a0c94608f4": [
+"Routes 4"
+],
+"c0949fbfff68": [
+"Indigo Plateau"
+],
+"3b252e13c9d9": [
+"Indigo Plateau"
+],
+"9857ff8d7dbe": [
+"Indigo Plateau"
+],
+"35689a4e005f": [
+"Indigo Plateau"
+],
+"1fccb2456a7d": [
+"Level Up"
+],
+"c6b56650c0e9": [
+"Level Up"
+],
+"4f10b854bda7": [
+"Level Up"
+],
+"f330c48d407e": [
+"Ball Toss"
+],
+"bdb3df6cdc5f": [
+"Ball Toss"
+],
+"bec78fa61fc0": [
+"Ball Poof"
+],
+"dcc939a72813": [
+"Ball Poof"
+],
+"70706f9e60e3": [
+"Faint Thud"
+],
+"698dd0a54fec": [
+"Faint Thud"
+],
+"8c8d26fdc7a7": [
+"Run"
+],
+"afd569765404": [
+"Dex Page Added"
+],
+"02c198016ef7": [
+"Dex Page Added"
+],
+"1eaf32c83ca4": [
+"Caught Mon"
+],
+"47667e10a909": [
+"Caught Mon"
+],
+"89196a529015": [
+"Caught Mon"
+],
+"bafef63938ae": [
+"Peck"
+],
+"98a4f33d4fd9": [
+"Faint Fall"
+],
+"44863d263b79": [
+"Battle 09"
+],
+"46968fb5a321": [
+"Pound"
+],
+"24acc2700156": [
+"Battle 0B"
+],
+"ccce43c436eb": [
+"Battle 0C"
+],
+"8f21f64da5e3": [
+"Battle 0D"
+],
+"9ed7cf2781e6": [
+"Battle 0E"
+],
+"0e37835e6991": [
+"Battle 0F"
+],
+"f93f68b717d1": [
+"Damage"
+],
+"27f3bb06920e": [
+"Not Very Effective"
+],
+"22f6b28e26f2": [
+"Battle 12"
+],
+"5a11c42e899e": [
+"Battle 13"
+],
+"45b6c14d08ab": [
+"Battle 14"
+],
+"6476e2311276": [
+"Vine Whip"
+],
+"bc14b6ba4822": [
+"Battle 16"
+],
+"9a5c3b44d439": [
+"Battle 17"
+],
+"b52ed81a8ce9": [
+"Battle 18"
+],
+"1fb389a18381": [
+"Battle 19"
+],
+"31b2a037763d": [
+"Super Effective"
+],
+"1358075f0734": [
+"Battle 1B"
+],
+"ecf15dd11e21": [
+"Battle 1C"
+],
+"384dd4e6513e": [
+"Doubleslap"
+],
+"c147e6b1563d": [
+"Battle 1E"
+],
+"f6500b9561f6": [
+"Battle 1E"
+],
+"8d587f443b00": [
+"Horn Drill"
+],
+"0e1378cfaa59": [
+"Battle 20"
+],
+"ac10d422b573": [
+"Battle 21"
+],
+"94d97d5f17be": [
+"Battle 22"
+],
+"4acb5e4ebf4e": [
+"Battle 23"
+],
+"7f6a1da98072": [
+"Battle 24"
+],
+"32b60efa1372": [
+"Battle 24"
+],
+"e6f2a432395d": [
+"Battle 25"
+],
+"5b14a530a0b6": [
+"Battle 26"
+],
+"031ee72a0e81": [
+"Battle 27"
+],
+"2982bf1859c8": [
+"Battle 27"
+],
+"1d79fddf631b": [
+"Battle 27"
+],
+"c52b2631321e": [
+"Battle 28"
+],
+"3764959daded": [
+"Battle 28"
+],
+"91cf4b573727": [
+"Battle 28"
+],
+"f0ba056f2151": [
+"Battle 29"
+],
+"39963bfea938": [
+"Battle 29"
+],
+"1688cb212a8d": [
+"Battle 2A"
+],
+"2309ce3dad4f": [
+"Battle 2A"
+],
+"8d9f58050697": [
+"Battle 2A"
+],
+"c12e71739c2b": [
+"Battle 2B"
+],
+"ad966a3c55f9": [
+"Battle 2B"
+],
+"7753d005116a": [
+"Battle 2C"
+],
+"5d9911d9d412": [
+"Battle 2C"
+],
+"149e7795f561": [
+"Battle 2C"
+],
+"956050bc5ff6": [
+"Psybeam"
+],
+"7033e2723a99": [
+"Psybeam"
+],
+"364d36b08d7a": [
+"Psybeam"
+],
+"89118523a3c8": [
+"Battle 2E"
+],
+"7e8c07c507e8": [
+"Battle 2E"
+],
+"ca998d4d00e3": [
+"Battle 2E"
+],
+"b2ca83ee7b1f": [
+"Battle 2F"
+],
+"d1fe15404c2f": [
+"Battle 2F"
+],
+"7da964fece95": [
+"Battle 2F"
+],
+"c256e7f123e9": [
+"Psychic M"
+],
+"d84e10cff0cb": [
+"Psychic M"
+],
+"d91e97ce9d8a": [
+"Psychic M"
+],
+"0365386494ef": [
+"Battle 31"
+],
+"6d4e8c8edb02": [
+"Battle 31"
+],
+"bc25d64bf0f4": [
+"Battle 32"
+],
+"ff501e9f26b1": [
+"Battle 32"
+],
+"5378c434b6ef": [
+"Battle 33"
+],
+"aee860f1c03b": [
+"Battle 33"
+],
+"17ba8c48e801": [
+"Battle 34"
+],
+"21ebddd3ec2b": [
+"Battle 34"
+],
+"47639444fc6b": [
+"Battle 34"
+],
+"c1766395296c": [
+"Battle 35"
+],
+"4f50590caa81": [
+"Battle 35"
+],
+"4c46641c4975": [
+"Battle 36"
+],
+"63403477c9ff": [
+"Battle 36"
+],
+"0032179814c2": [
+"Battle 36"
+],
+"9e8946e9b526": [
+"Trainer Appeared"
+],
+"1e38982a1e2b": [
+"Gym Leader Battle"
+],
+"c9125f40b4c9": [
+"Gym Leader Battle"
+],
+"50cf3d4835e6": [
+"Gym Leader Battle"
+],
+"73a05c9a86c4": [
+"Trainer Battle"
+],
+"f6bd597dc276": [
+"Trainer Battle"
+],
+"32245ef2c3af": [
+"Trainer Battle"
+],
+"a81bc7bd9b6b": [
+"Wild Battle"
+],
+"6beecefc43a6": [
+"Wild Battle"
+],
+"ac97a0fd0118": [
+"Wild Battle"
+],
+"516fb88bbd29": [
+"Final Battle"
+],
+"1b0c66e484b3": [
+"Final Battle"
+],
+"a1453587f108": [
+"Final Battle"
+],
+"1ad6a5f9e61e": [
+"Defeated Trainer"
+],
+"2512b4e66487": [
+"Defeated Trainer"
+],
+"b95c85858b97": [
+"Defeated Trainer"
+],
+"06ca0bcc9a2f": [
+"Defeated Wild Mon"
+],
+"f492ee22f237": [
+"Defeated Wild Mon"
+],
+"7a6918f90d25": [
+"Defeated Wild Mon"
+],
+"12cb6a4c04c8": [
+"Defeated Gym Leader"
+],
+"ed44a5ff9116": [
+"Defeated Gym Leader"
+],
+"d92ac8cbae95": [
+"Defeated Gym Leader"
+],
+"63829808593d": [
+"Intro Lunge"
+],
+"1bc80b84515d": [
+"Intro Hip"
+],
+"ef9cb0509b0d": [
+"Intro Hop"
+],
+"2de2d52ac0c2": [
+"Intro Raise"
+],
+"1f20bd6f1ba2": [
+"Intro Crash"
+],
+"74455d62124c": [
+"Intro Whoosh"
+],
+"a533f5b7c978": [
+"Slots Stop Wheel"
+],
+"8a189f4d56fd": [
+"Slots Reward"
+],
+"d9b2b17275d1": [
+"Slots New Spin"
+],
+"3125c70fd926": [
+"Slots New Spin"
+],
+"2039b0b3c479": [
+"Shooting Star"
+],
+"377a6d42638c": [
+"Title Screen"
+],
+"951cd9d12b96": [
+"Title Screen"
+],
+"a8d5da7755f5": [
+"Title Screen"
+],
+"730ef02f10c5": [
+"Title Screen"
+],
+"5f1282a6f207": [
+"Credits"
+],
+"75ef6e5deb56": [
+"Credits"
+],
+"5b7c27aba1f6": [
+"Credits"
+],
+"d94d23206a4b": [
+"Hall Of Fame"
+],
+"b7e86b3b0324": [
+"Hall Of Fame"
+],
+"341915c78aff": [
+"Hall Of Fame"
+],
+"c07f9b256b6c": [
+"Oaks Lab"
+],
+"c460c3acaac3": [
+"Oaks Lab"
+],
+"90d57365dfae": [
+"Oaks Lab"
+],
+"f6f4ef121e5e": [
+"Jigglypuff Song"
+],
+"88adae84f62d": [
+"Jigglypuff Song"
+],
+"190a8bfbd36b": [
+"Bike Riding"
+],
+"32dcf6b1efbe": [
+"Bike Riding"
+],
+"e29aaf0c9750": [
+"Bike Riding"
+],
+"531d8b4a79c9": [
+"Bike Riding"
+],
+"08f5b1ca9c70": [
+"Surfing"
+],
+"a1c15d9fc86a": [
+"Surfing"
+],
+"5d88636436a4": [
+"Surfing"
+],
+"554f67cc119c": [
+"Game Corner"
+],
+"ae6adf376af5": [
+"Game Corner"
+],
+"466f10c71408": [
+"Game Corner"
+],
+"d54582900b20": [
+"Intro Battle"
+],
+"075e85eeaa56": [
+"Intro Battle"
+],
+"ff374d304136": [
+"Intro Battle"
+],
+"62420824f471": [
+"Intro Battle"
+],
+"52372886f676": [
+"Dungeon 1"
+],
+"fa71a80cdc97": [
+"Dungeon 1"
+],
+"18acd9ef92af": [
+"Dungeon 1"
+],
+"8afc37c3defa": [
+"Dungeon 1"
+],
+"299d89ada558": [
+"Dungeon 2"
+],
+"e498c1295b46": [
+"Dungeon 2"
+],
+"1485c52a5829": [
+"Dungeon 2"
+],
+"75262f504862": [
+"Dungeon 2"
+],
+"0cb4350a9b6b": [
+"Dungeon 3"
+],
+"34e6a4b441c3": [
+"Dungeon 3"
+],
+"032e8a3a2a52": [
+"Dungeon 3"
+],
+"e80c8bc548f0": [
+"Dungeon 3"
+],
+"67e1b43fee2c": [
+"Cinnabar Mansion"
+],
+"717affa9cc5d": [
+"Cinnabar Mansion"
+],
+"f32d457b0276": [
+"Cinnabar Mansion"
+],
+"4703caf68023": [
+"Cinnabar Mansion"
+],
+"e92ec64c669c": [
+"Pokemon Tower"
+],
+"f8c6dbcfcc14": [
+"Pokemon Tower"
+],
+"f33226db803e": [
+"Pokemon Tower"
+],
+"79658d13359c": [
+"Silph Co"
+],
+"de115a3e5573": [
+"Silph Co"
+],
+"b0bc3357d18e": [
+"Silph Co"
+],
+"a944a5311580": [
+"Meet Evil Trainer"
+],
+"ee4d0f1328a1": [
+"Meet Evil Trainer"
+],
+"701678951a13": [
+"Meet Evil Trainer"
+],
+"3f773c01be34": [
+"Meet Female Trainer"
+],
+"5171ca796c90": [
+"Meet Female Trainer"
+],
+"9accec27cec7": [
+"Meet Female Trainer"
+],
+"50e7af413169": [
+"Meet Male Trainer"
+],
+"fa6e0e32bbba": [
+"Meet Male Trainer"
+],
+"8b762c0a1d7a": [
+"Meet Male Trainer"
+],
+"f531e58755cb": [
+"Yellow Intro"
+],
+"6ef9409047f9": [
+"Yellow Intro"
+],
+"db9bbfe8a1f9": [
+"Yellow Intro"
+],
+"489d7248de78": [
+"Surfing Jump"
+],
+"f025101b1a46": [
+"Surfing Flip"
+],
+"42596f25f457": [
+"Surfing Crash"
+],
+"14dbf9c3c35f": [
+"Unknown 802cc"
+],
+"b76e3eef7dba": [
+"Surfing Land"
+],
+"4b8ed419b791": [
+"Get Item 2 4"
+],
+"84aab51b3d01": [
+"Surfing Pikachu"
+],
+"4ce8a7c8e03c": [
+"Surfing Pikachu"
+],
+"10c9d80a76ed": [
+"Surfing Pikachu"
+],
+"ab017414de8a": [
+"Meet Jessie James"
+],
+"c2df7d4ff206": [
+"Meet Jessie James"
+],
+"b01ba6fd20c1": [
+"Meet Jessie James"
+],
+"89e561db72b3": [
+"Yellow Unused Song"
+],
+"7ab760e4bf6d": [
+"Yellow Unused Song"
+],
+"46578de8a511": [
+"Yellow Unused Song"
+],
+"966118d1ba29": [
+"Yellow Unused Song"
+],
+"f906102d1995": [
+"GBPrinter"
+]
+},
+"sizes": {
+"Noise Instrument 01": 1,
+"Noise Instrument 02": 1,
+"Noise Instrument 03": 1,
+"Noise Instrument 04": 1,
+"Noise Instrument 05": 1,
+"Noise Instrument 06": 1,
+"Noise Instrument 07": 1,
+"Noise Instrument 08": 1,
+"Noise Instrument 09": 1,
+"Noise Instrument 10": 1,
+"Noise Instrument 11": 1,
+"Noise Instrument 12": 1,
+"Noise Instrument 13": 1,
+"Noise Instrument 14": 1,
+"Noise Instrument 15": 1,
+"Noise Instrument 16": 1,
+"Noise Instrument 17": 1,
+"Noise Instrument 18": 1,
+"Noise Instrument 19": 1,
+"Cry 00": 3,
+"Cry 01": 3,
+"Cry 02": 3,
+"Cry 03": 3,
+"Cry 04": 3,
+"Cry 05": 3,
+"Cry 06": 3,
+"Cry 07": 3,
+"Cry 08": 3,
+"Cry 09": 3,
+"Cry 0A": 3,
+"Cry 0B": 3,
+"Cry 0C": 3,
+"Cry 0D": 3,
+"Cry 0E": 3,
+"Cry 0F": 3,
+"Cry 10": 3,
+"Cry 11": 3,
+"Cry 12": 3,
+"Cry 13": 3,
+"Cry 14": 3,
+"Cry 15": 3,
+"Cry 16": 3,
+"Cry 17": 3,
+"Cry 18": 3,
+"Cry 19": 3,
+"Cry 1A": 3,
+"Cry 1B": 3,
+"Cry 1C": 3,
+"Cry 1D": 3,
+"Cry 1E": 3,
+"Cry 1F": 3,
+"Cry 20": 3,
+"Cry 21": 3,
+"Cry 22": 3,
+"Cry 23": 3,
+"Cry 24": 3,
+"Cry 25": 3,
+"Get Item 1": 3,
+"Get Item 2": 3,
+"Tink": 1,
+"Heal HP": 1,
+"Heal Ailment": 1,
+"Start Menu": 1,
+"Press AB": 1,
+"Pokedex Rating": 3,
+"Get Key Item": 3,
+"Poisoned": 1,
+"Trade Machine": 1,
+"Turn On PC": 1,
+"Turn Off PC": 1,
+"Enter PC": 1,
+"Shrink": 1,
+"Switch": 1,
+"Healing Machine": 1,
+"Teleport Exit 1": 1,
+"Teleport Enter 1": 1,
+"Teleport Exit 2": 1,
+"Ledge": 1,
+"Teleport Enter 2": 1,
+"Fly": 1,
+"Denied": 2,
+"Arrow Tiles": 1,
+"Push Boulder": 1,
+"SS Anne Horn": 2,
+"Withdraw Deposit": 1,
+"Cut": 1,
+"Go Inside": 1,
+"Swap": 2,
+"59": 2,
+"Purchase": 2,
+"Collision": 1,
+"Go Outside": 1,
+"Save": 2,
+"Pokeflute": 1,
+"Safari Zone PA": 1,
+"Pallet Town": 3,
+"Pokecenter": 3,
+"Gym": 3,
+"Cities 1": 4,
+"Cities 2": 3,
+"Celadon": 3,
+"Cinnabar": 3,
+"Vermilion": 4,
+"Lavender": 4,
+"SSAnne": 3,
+"Meet Prof Oak": 3,
+"Meet Rival": 3,
+"Museum Guy": 4,
+"Safari Zone": 3,
+"Pkmn Healed": 3,
+"Routes 1": 4,
+"Routes 2": 4,
+"Routes 3": 4,
+"Routes 4": 4,
+"Indigo Plateau": 4,
+"Level Up": 3,
+"Ball Toss": 2,
+"Ball Poof": 2,
+"Faint Thud": 2,
+"Run": 1,
+"Dex Page Added": 2,
+"Caught Mon": 3,
+"Peck": 1,
+"Faint Fall": 1,
+"Battle 09": 1,
+"Pound": 1,
+"Battle 0B": 1,
+"Battle 0C": 1,
+"Battle 0D": 1,
+"Battle 0E": 1,
+"Battle 0F": 1,
+"Damage": 1,
+"Not Very Effective": 1,
+"Battle 12": 1,
+"Battle 13": 1,
+"Battle 14": 1,
+"Vine Whip": 1,
+"Battle 16": 1,
+"Battle 17": 1,
+"Battle 18": 1,
+"Battle 19": 1,
+"Super Effective": 1,
+"Battle 1B": 1,
+"Battle 1C": 1,
+"Doubleslap": 1,
+"Battle 1E": 2,
+"Horn Drill": 1,
+"Battle 20": 1,
+"Battle 21": 1,
+"Battle 22": 1,
+"Battle 23": 1,
+"Battle 24": 2,
+"Battle 25": 1,
+"Battle 26": 1,
+"Battle 27": 3,
+"Battle 28": 3,
+"Battle 29": 2,
+"Battle 2A": 3,
+"Battle 2B": 2,
+"Battle 2C": 3,
+"Psybeam": 3,
+"Battle 2E": 3,
+"Battle 2F": 3,
+"Psychic M": 3,
+"Battle 31": 2,
+"Battle 32": 2,
+"Battle 33": 2,
+"Battle 34": 3,
+"Battle 35": 2,
+"Battle 36": 3,
+"Trainer Appeared": 1,
+"Gym Leader Battle": 3,
+"Trainer Battle": 3,
+"Wild Battle": 3,
+"Final Battle": 3,
+"Defeated Trainer": 3,
+"Defeated Wild Mon": 3,
+"Defeated Gym Leader": 3,
+"Intro Lunge": 1,
+"Intro Hip": 1,
+"Intro Hop": 1,
+"Intro Raise": 1,
+"Intro Crash": 1,
+"Intro Whoosh": 1,
+"Slots Stop Wheel": 1,
+"Slots Reward": 1,
+"Slots New Spin": 2,
+"Shooting Star": 1,
+"Title Screen": 4,
+"Credits": 3,
+"Hall Of Fame": 3,
+"Oaks Lab": 3,
+"Jigglypuff Song": 2,
+"Bike Riding": 4,
+"Surfing": 3,
+"Game Corner": 3,
+"Intro Battle": 4,
+"Dungeon 1": 4,
+"Dungeon 2": 4,
+"Dungeon 3": 4,
+"Cinnabar Mansion": 4,
+"Pokemon Tower": 3,
+"Silph Co": 3,
+"Meet Evil Trainer": 3,
+"Meet Female Trainer": 3,
+"Meet Male Trainer": 3,
+"Yellow Intro": 3,
+"Surfing Jump": 1,
+"Surfing Flip": 1,
+"Surfing Crash": 1,
+"Unknown 802cc": 1,
+"Surfing Land": 1,
+"Get Item 2 4": 3,
+"Surfing Pikachu": 3,
+"Meet Jessie James": 3,
+"Yellow Unused Song": 4,
+"GBPrinter": 1
+}
+},
+"gen2": {
+"channels": {
+"11a212fe5a4d": [
+"Title"
+],
+"18c2c8d912f3": [
+"Title"
+],
+"51e849b261e0": [
+"Title"
+],
+"3f8832519632": [
+"Title"
+],
+"8b333d70987e": [
+"Route 1"
+],
+"8028b5290a4b": [
+"Route 1"
+],
+"51737e8fc54f": [
+"Route 1"
+],
+"a834c465a67b": [
+"Route 3"
+],
+"888873539ef1": [
+"Route 3"
+],
+"40843f910203": [
+"Route 3"
+],
+"0a9ca3ef21af": [
+"Route 3"
+],
+"2cc9a26f2e5e": [
+"Route 12"
+],
+"0d47fc2e94b1": [
+"Route 12"
+],
+"0c8ba6888375": [
+"Route 12"
+],
+"d301c2aaa659": [
+"Route 12"
+],
+"3353d0e9b06d": [
+"Magnet Train"
+],
+"d7b1ae47143e": [
+"Magnet Train"
+],
+"a46ed3450594": [
+"Magnet Train"
+],
+"ee09c82b74b3": [
+"Magnet Train"
+],
+"55e05b3fbac6": [
+"Kanto Gym Leader Battle"
+],
+"15fa70afcc91": [
+"Kanto Gym Leader Battle"
+],
+"7131d7d99cab": [
+"Kanto Gym Leader Battle"
+],
+"5b1a11fb4f29": [
+"Kanto Trainer Battle"
+],
+"85ff91056709": [
+"Kanto Trainer Battle"
+],
+"5f7c321a265b": [
+"Kanto Trainer Battle"
+],
+"9b4d38f93461": [
+"Kanto Wild Battle"
+],
+"be36f76a6fbc": [
+"Kanto Wild Battle"
+],
+"90bc083c91be": [
+"Kanto Wild Battle"
+],
+"a344e4efaccc": [
+"Pokemon Center"
+],
+"0b8db6f97515": [
+"Pokemon Center"
+],
+"4ef981fe09e1": [
+"Pokemon Center"
+],
+"50487364b6d5": [
+"Pokemon Center"
+],
+"53890297ab05": [
+"Hiker Encounter"
+],
+"e8dacd487ddd": [
+"Hiker Encounter"
+],
+"d552499e4517": [
+"Hiker Encounter"
+],
+"eac92c65c3df": [
+"Hiker Encounter"
+],
+"aa0625b889b6": [
+"Lass Encounter"
+],
+"065d74da1550": [
+"Lass Encounter"
+],
+"00a50791ffbf": [
+"Lass Encounter"
+],
+"44fafda62b39": [
+"Lass Encounter"
+],
+"27d3f640e960": [
+"Officer Encounter"
+],
+"4b9c7c0d58da": [
+"Officer Encounter"
+],
+"386d85598f53": [
+"Officer Encounter"
+],
+"aa00efd3df13": [
+"Heal"
+],
+"872cd00d3a57": [
+"Heal"
+],
+"65d3c2ef4f37": [
+"Heal"
+],
+"4d7ad6786e28": [
+"Lavender Town"
+],
+"fbcf7414a857": [
+"Lavender Town"
+],
+"0199ec080e84": [
+"Lavender Town"
+],
+"7b7246f2817f": [
+"Route 2"
+],
+"f0a7320b309f": [
+"Route 2"
+],
+"2130c77fdd2b": [
+"Route 2"
+],
+"daae3da5a737": [
+"Route 2"
+],
+"d4812bca8b19": [
+"Mt Moon"
+],
+"3c68f47227b2": [
+"Mt Moon"
+],
+"283f92db0f74": [
+"Mt Moon"
+],
+"7fb478d76391": [
+"Mt Moon"
+],
+"8003dd47ec4a": [
+"Show Me Around"
+],
+"9f3c7b25ce42": [
+"Show Me Around"
+],
+"ce7948be6737": [
+"Show Me Around"
+],
+"775cd2071008": [
+"Show Me Around"
+],
+"f4abdb5cac1d": [
+"Game Corner"
+],
+"5376415ee12c": [
+"Game Corner"
+],
+"d312c0ad21fa": [
+"Game Corner"
+],
+"fe7645fe8fdb": [
+"Game Corner"
+],
+"a1009b4c2865": [
+"Bicycle"
+],
+"b540ab9f87a8": [
+"Bicycle"
+],
+"20175162cb7e": [
+"Bicycle"
+],
+"72c557cea5d1": [
+"Bicycle"
+],
+"5e34ef78c02c": [
+"Hall Of Fame"
+],
+"cbf31f5f19c7": [
+"Hall Of Fame"
+],
+"b94b4dec2cf7": [
+"Hall Of Fame"
+],
+"9c649351b3ce": [
+"Hall Of Fame"
+],
+"399243e5ec7e": [
+"Viridian City"
+],
+"b16a5559a765": [
+"Viridian City"
+],
+"0cf93ca18e32": [
+"Viridian City"
+],
+"a28f6d9988a1": [
+"Viridian City",
+"Route 30"
+],
+"6c2d93ea2317": [
+"Celadon City"
+],
+"25ef0cdab71a": [
+"Celadon City"
+],
+"cf122be1df7b": [
+"Celadon City"
+],
+"26da0848cd19": [
+"Trainer Victory"
+],
+"0fcf5632c9f0": [
+"Trainer Victory"
+],
+"e365d1ff2abf": [
+"Trainer Victory"
+],
+"bc166c383735": [
+"Wild Victory"
+],
+"dbd9e6b48805": [
+"Wild Victory"
+],
+"93e852a77fe8": [
+"Wild Victory"
+],
+"ad392a21a1f5": [
+"Gym Victory"
+],
+"a3109a44af95": [
+"Gym Victory"
+],
+"fe4d82c82794": [
+"Gym Victory"
+],
+"dca24c878880": [
+"Gym Victory"
+],
+"c984cad236b5": [
+"Mt Moon Square"
+],
+"43584f9f7726": [
+"Mt Moon Square"
+],
+"9272e90c4da6": [
+"Gym"
+],
+"0164326efc2a": [
+"Gym"
+],
+"79eee1aa9de9": [
+"Gym"
+],
+"a40529ebf28d": [
+"Gym"
+],
+"38d4adaa90de": [
+"Pallet Town"
+],
+"698230d8edd3": [
+"Pallet Town"
+],
+"44fc496a2d05": [
+"Pallet Town"
+],
+"fe155963fc70": [
+"Pokemon Talk"
+],
+"bbb6f39bc9a9": [
+"Pokemon Talk"
+],
+"ee925a85c41b": [
+"Pokemon Talk"
+],
+"68d10c1c4141": [
+"Prof Oak"
+],
+"27fd582ed5b8": [
+"Prof Oak"
+],
+"ff14679e2389": [
+"Prof Oak"
+],
+"92b907c09e26": [
+"Rival Encounter"
+],
+"ec367b5ef328": [
+"Rival Encounter"
+],
+"6ad6a241daeb": [
+"Rival Encounter"
+],
+"e2e7b6cf8b68": [
+"Rival Encounter"
+],
+"9c3b23e40771": [
+"Rival After"
+],
+"dc592530ce8b": [
+"Rival After"
+],
+"3d412bb5c392": [
+"Rival After"
+],
+"18f965319070": [
+"Rival After"
+],
+"1a2146f7b985": [
+"Surf"
+],
+"8431740e93e0": [
+"Surf"
+],
+"0ab315c1963c": [
+"Surf"
+],
+"82be4f3d8d28": [
+"Evolution"
+],
+"e7c497f3aca3": [
+"Evolution"
+],
+"fd73660c0159": [
+"Evolution"
+],
+"021c61f61995": [
+"Evolution"
+],
+"09aef93c2ea8": [
+"National Park"
+],
+"e8e5ba732a49": [
+"National Park"
+],
+"4f4d85f28035": [
+"National Park"
+],
+"56eb1495a121": [
+"National Park"
+],
+"540cb4f6742f": [
+"Credits"
+],
+"332086c64ba5": [
+"Credits"
+],
+"c08b84351506": [
+"Credits"
+],
+"a4bb068ca363": [
+"Credits"
+],
+"a87b3286d429": [
+"Azalea Town"
+],
+"70eca471cd64": [
+"Azalea Town"
+],
+"77e9c334ff7c": [
+"Azalea Town"
+],
+"e482310d7a90": [
+"Azalea Town"
+],
+"4b957ad000ec": [
+"Cherrygrove City"
+],
+"ac3a96f731c6": [
+"Cherrygrove City"
+],
+"9a497c13cd0e": [
+"Cherrygrove City"
+],
+"cdb255d3d41e": [
+"Cherrygrove City"
+],
+"4c6b95116244": [
+"Kimono Encounter"
+],
+"44a83e80c287": [
+"Kimono Encounter"
+],
+"0457750468de": [
+"Kimono Encounter"
+],
+"08326adc7342": [
+"Union Cave"
+],
+"275c8c23cedd": [
+"Union Cave"
+],
+"e25e37c2aae3": [
+"Union Cave"
+],
+"0e5973c7843b": [
+"Union Cave"
+],
+"e45800565f10": [
+"Johto Wild Battle"
+],
+"a13c54dfe9d9": [
+"Johto Wild Battle"
+],
+"ceb9cb142e3e": [
+"Johto Wild Battle"
+],
+"7a9d1c68de4e": [
+"Johto Trainer Battle"
+],
+"3de56757611a": [
+"Johto Trainer Battle"
+],
+"7ec7f4c7085c": [
+"Johto Trainer Battle"
+],
+"7d483fb22e70": [
+"Route 30"
+],
+"55a5cb72ce0e": [
+"Route 30"
+],
+"7b17fbfe45a9": [
+"Route 30"
+],
+"de744e06f74b": [
+"Ecruteak City"
+],
+"af4e718e8f0c": [
+"Ecruteak City"
+],
+"fe7cda258b01": [
+"Ecruteak City"
+],
+"eea32bea3aef": [
+"Violet City"
+],
+"a2a3fecf2dd2": [
+"Violet City"
+],
+"064f95ce68b1": [
+"Violet City"
+],
+"ed136f9c028b": [
+"Violet City"
+],
+"77ae5716b89b": [
+"Johto Gym Leader Battle"
+],
+"5a5d8c1858b1": [
+"Johto Gym Leader Battle"
+],
+"5940437f05f1": [
+"Johto Gym Leader Battle"
+],
+"ef3d8a508387": [
+"Champion Battle"
+],
+"8ecf1651e15a": [
+"Champion Battle"
+],
+"a9c7be7c1237": [
+"Champion Battle"
+],
+"10fd54129906": [
+"Rival Battle"
+],
+"ba16529dd623": [
+"Rival Battle"
+],
+"3227c714d9f7": [
+"Rival Battle"
+],
+"de06258b6b34": [
+"Rocket Battle"
+],
+"1a6110479922": [
+"Rocket Battle"
+],
+"fab57cf0068c": [
+"Rocket Battle"
+],
+"aa9e4004f3f1": [
+"Prof Elm"
+],
+"baa2bdca65da": [
+"Prof Elm"
+],
+"4e0ab7e4f4ce": [
+"Prof Elm"
+],
+"501292d51fa6": [
+"Prof Elm"
+],
+"5541e8a56bbf": [
+"Dark Cave"
+],
+"cda8d608a7ce": [
+"Dark Cave"
+],
+"3af761d71446": [
+"Dark Cave"
+],
+"32ec89f39e6f": [
+"Dark Cave"
+],
+"b1a6c2046b66": [
+"Route 29"
+],
+"197e3868e8f4": [
+"Route 29"
+],
+"6f982a7f34ff": [
+"Route 29"
+],
+"91d9bf970ef0": [
+"Route 29"
+],
+"929d98cb880e": [
+"Route 36"
+],
+"fd7ca6ba95f8": [
+"Route 36"
+],
+"3b71c039c0b8": [
+"Route 36"
+],
+"2e29cd02bd01": [
+"Route 36"
+],
+"6908e9943aaf": [
+"Ss Aqua"
+],
+"c7042cce2a38": [
+"Ss Aqua"
+],
+"ca262a24558e": [
+"Ss Aqua"
+],
+"27babb56b254": [
+"Ss Aqua"
+],
+"9f1512ccf3bc": [
+"Youngster Encounter"
+],
+"d20fceceb3b8": [
+"Youngster Encounter"
+],
+"06191e7fa688": [
+"Youngster Encounter"
+],
+"e65736d7eabe": [
+"Beauty Encounter"
+],
+"451042c72a96": [
+"Beauty Encounter"
+],
+"26219c2351d6": [
+"Beauty Encounter"
+],
+"e46a1e548348": [
+"Beauty Encounter"
+],
+"5d524c8d5c72": [
+"Rocket Encounter"
+],
+"77606be62a95": [
+"Rocket Encounter"
+],
+"59c30c74b544": [
+"Rocket Encounter"
+],
+"c999d9dd14d6": [
+"Rocket Encounter",
+"Rocket Overture"
+],
+"7d5adda37a54": [
+"Pokemaniac Encounter"
+],
+"5a7982d89eb4": [
+"Pokemaniac Encounter"
+],
+"b93f8c7a351f": [
+"Pokemaniac Encounter"
+],
+"191eab81f1d0": [
+"Sage Encounter"
+],
+"b8d6cbd97ca3": [
+"Sage Encounter"
+],
+"b49e4ba0acd9": [
+"New Bark Town"
+],
+"1e311a15145e": [
+"New Bark Town"
+],
+"2e451fd8b734": [
+"New Bark Town"
+],
+"81f6530cefb2": [
+"Goldenrod City"
+],
+"bcbe07be8b0d": [
+"Goldenrod City"
+],
+"03a32cf06bd5": [
+"Goldenrod City"
+],
+"7dd86be0bf0c": [
+"Goldenrod City"
+],
+"c2fd189d8ae2": [
+"Vermilion City"
+],
+"33f41ed82077": [
+"Vermilion City"
+],
+"ae05592f57be": [
+"Vermilion City"
+],
+"b23adec34928": [
+"Pokemon Channel"
+],
+"6439823f1d9e": [
+"Pokemon Channel"
+],
+"333e345203a4": [
+"Pokemon Channel"
+],
+"5bf0a22b3b1d": [
+"Pokemon Channel"
+],
+"90acad739c6a": [
+"Poke Flute Channel"
+],
+"2de233705925": [
+"Poke Flute Channel"
+],
+"09c5e1470a52": [
+"Poke Flute Channel"
+],
+"5466e73c648c": [
+"Tin Tower"
+],
+"1a8bbdd28a12": [
+"Tin Tower"
+],
+"eeb817c991dd": [
+"Tin Tower"
+],
+"6035c2d6b3e1": [
+"Tin Tower"
+],
+"48950711d8bc": [
+"Sprout Tower"
+],
+"f20cea96c29c": [
+"Sprout Tower"
+],
+"884e7ab9ab51": [
+"Sprout Tower"
+],
+"2fcd11b060ff": [
+"Sprout Tower"
+],
+"f9a78c9f87c4": [
+"Burned Tower"
+],
+"9a9042cae6d0": [
+"Burned Tower"
+],
+"590e3dde4c5f": [
+"Burned Tower"
+],
+"3873492e5de1": [
+"Burned Tower"
+],
+"eba755999e36": [
+"Lighthouse"
+],
+"2310f194d788": [
+"Lighthouse"
+],
+"10c2fbfae2b7": [
+"Lighthouse"
+],
+"9d227547a478": [
+"Lighthouse"
+],
+"57ea71184ad2": [
+"Lake Of Rage"
+],
+"4ce54294dd90": [
+"Lake Of Rage"
+],
+"b6daf561a761": [
+"Lake Of Rage"
+],
+"3aed60b88a80": [
+"Lake Of Rage"
+],
+"ca814ab602d7": [
+"Indigo Plateau"
+],
+"d3f1d4ae8bca": [
+"Indigo Plateau"
+],
+"204562e81d1b": [
+"Indigo Plateau"
+],
+"0fdae3845610": [
+"Indigo Plateau"
+],
+"aaeb1464a4ec": [
+"Route 37"
+],
+"bb906d99c3d9": [
+"Route 37"
+],
+"364244dcd817": [
+"Route 37"
+],
+"4984b3916515": [
+"Route 37"
+],
+"47bb270b6c28": [
+"Rocket Hideout"
+],
+"b71161bdcef6": [
+"Rocket Hideout"
+],
+"365c8ae3e266": [
+"Rocket Hideout"
+],
+"5a4e0b438408": [
+"Rocket Hideout"
+],
+"40a3eebe988e": [
+"Dragons Den"
+],
+"ce20bb8cebd6": [
+"Dragons Den"
+],
+"60176a5a4c17": [
+"Dragons Den"
+],
+"853211db4d50": [
+"Dragons Den"
+],
+"96b8fbbb60f4": [
+"Johto Wild Battle Night"
+],
+"1b7ef3b8af81": [
+"Johto Wild Battle Night"
+],
+"f27ca4304db1": [
+"Johto Wild Battle Night"
+],
+"f3fc40d39cfd": [
+"Ruins Of Alph Radio"
+],
+"d49935144b3f": [
+"Ruins Of Alph Radio"
+],
+"6cd521c5db71": [
+"Ruins Of Alph Radio"
+],
+"acb8147dac32": [
+"Capture"
+],
+"e10c28eea6a1": [
+"Capture"
+],
+"e713b9380a74": [
+"Capture"
+],
+"e3170de4281f": [
+"Route 26"
+],
+"c9fe7ca4b252": [
+"Route 26"
+],
+"2147469cf4bd": [
+"Route 26"
+],
+"98f499b2f896": [
+"Route 26"
+],
+"5f74d1d90435": [
+"Mom"
+],
+"9e85a0c86f5f": [
+"Mom"
+],
+"b3f6dd526c93": [
+"Mom"
+],
+"fd3044138649": [
+"Victory Road"
+],
+"af6a3cc6f62c": [
+"Victory Road"
+],
+"798078041598": [
+"Victory Road"
+],
+"60b440ea794a": [
+"Victory Road"
+],
+"21d662012340": [
+"Pokemon Lullaby"
+],
+"7f769b4c2645": [
+"Pokemon Lullaby"
+],
+"7250919ca0ec": [
+"Pokemon Lullaby"
+],
+"924e56814145": [
+"Pokemon March"
+],
+"3ceb56999f6c": [
+"Pokemon March"
+],
+"c2623fe4829c": [
+"Pokemon March"
+],
+"bee6e29ac525": [
+"Pokemon March"
+],
+"5b62f94ef80c": [
+"Gs Opening"
+],
+"c5c27e60a4ab": [
+"Gs Opening"
+],
+"22814b8d45fb": [
+"Gs Opening"
+],
+"03fdbd60b800": [
+"Gs Opening 2"
+],
+"d0c487a49788": [
+"Gs Opening 2"
+],
+"81cc5c391658": [
+"Gs Opening 2"
+],
+"cffe865ff28d": [
+"Gs Opening 2"
+],
+"7a3b7c863eea": [
+"Main Menu"
+],
+"b7358ad51c20": [
+"Main Menu"
+],
+"3b2bf5e6b018": [
+"Main Menu"
+],
+"740f8815ec45": [
+"Main Menu"
+],
+"fa67613a7ca8": [
+"Ruins Of Alph Interior"
+],
+"2953df15a4a7": [
+"Ruins Of Alph Interior"
+],
+"3cb0f87030ec": [
+"Ruins Of Alph Interior"
+],
+"3146ec0b7606": [
+"Rocket Overture"
+],
+"f64a982dc6c7": [
+"Rocket Overture"
+],
+"cd35ffa7df3e": [
+"Rocket Overture"
+],
+"b1c7b1f80ac1": [
+"Dancing Hall"
+],
+"cca957362622": [
+"Dancing Hall"
+],
+"f9f23f842883": [
+"Dancing Hall"
+],
+"e37898819898": [
+"Bug Catching Contest Ranking"
+],
+"68dc097a20c6": [
+"Bug Catching Contest Ranking"
+],
+"eee11d027742": [
+"Bug Catching Contest Ranking"
+],
+"b95ac13787e6": [
+"Bug Catching Contest Ranking"
+],
+"3fab0521f06b": [
+"Bug Catching Contest"
+],
+"0da191c8d7e4": [
+"Bug Catching Contest"
+],
+"76d752b9fabc": [
+"Bug Catching Contest"
+],
+"d8bf3c7ed800": [
+"Bug Catching Contest"
+],
+"e8641ba6afbb": [
+"Lake Of Rage Rocket Radio"
+],
+"50bee4810f97": [
+"Lake Of Rage Rocket Radio"
+],
+"b0690289b1fd": [
+"Lake Of Rage Rocket Radio"
+],
+"19639e6bc57d": [
+"Printer"
+],
+"2eca128085f1": [
+"Post Credits"
+],
+"93045d129251": [
+"Post Credits"
+],
+"78e0fd24cff4": [
+"Clair"
+],
+"39e41e4041d3": [
+"Clair"
+],
+"a19c631d03f6": [
+"Clair"
+],
+"74a4c7b834af": [
+"Clair"
+],
+"588d9d5d891a": [
+"Mobile Adapter Menu"
+],
+"4a8291957644": [
+"Mobile Adapter Menu"
+],
+"6eda59e6bd4a": [
+"Mobile Adapter Menu"
+],
+"ce1eb6c66313": [
+"Mobile Adapter"
+],
+"9a6dd13f0b1c": [
+"Mobile Adapter"
+],
+"2a93b9f26e2d": [
+"Mobile Adapter"
+],
+"22249c42ecd6": [
+"Mobile Adapter"
+],
+"67901c60eff2": [
+"Buenas Password"
+],
+"0affde35ea7a": [
+"Buenas Password"
+],
+"59ad566ff00b": [
+"Buenas Password"
+],
+"c99b7f3a6c8c": [
+"Buenas Password"
+],
+"519df9067cb0": [
+"Mysticalman Encounter"
+],
+"d03c17e8cb47": [
+"Mysticalman Encounter"
+],
+"71574bda7ef3": [
+"Mysticalman Encounter"
+],
+"3e33ff9f3646": [
+"Mysticalman Encounter"
+],
+"c7170b6a9b0a": [
+"Crystal Opening"
+],
+"2e18bf904575": [
+"Crystal Opening"
+],
+"4d14d1c61599": [
+"Crystal Opening"
+],
+"6de700a3f925": [
+"Crystal Opening"
+],
+"994dc61ea578": [
+"Battle Tower Theme"
+],
+"cc36fca0d7dd": [
+"Battle Tower Theme"
+],
+"ad7c872f0129": [
+"Battle Tower Theme"
+],
+"b33aa8364c4a": [
+"Battle Tower Theme"
+],
+"808c8bed409b": [
+"Suicune Battle"
+],
+"84df1e83b441": [
+"Suicune Battle"
+],
+"d315350c7d69": [
+"Suicune Battle"
+],
+"f83214cf1d43": [
+"Battle Tower Lobby"
+],
+"033156114582": [
+"Battle Tower Lobby"
+],
+"a2d91790a55b": [
+"Battle Tower Lobby"
+],
+"1325d2a48790": [
+"Battle Tower Lobby"
+],
+"df4ce58169bf": [
+"Mobile Center"
+],
+"bb80ca98756a": [
+"Mobile Center"
+],
+"88213e6f9efe": [
+"Mobile Center"
+],
+"a7e58ae6b975": [
+"Mobile Center"
+],
+"45d4fb7cd401": [
+"Dex Fanfare 50 79",
+"Level Up"
+],
+"3703ee149f9b": [
+"Dex Fanfare 50 79",
+"Level Up"
+],
+"7f5cadf3d2f2": [
+"Dex Fanfare 50 79",
+"Level Up"
+],
+"474ff549c0f0": [
+"Dex Fanfare 50 79",
+"Level Up"
+],
+"c79fe07f5983": [
+"Item"
+],
+"06d5746ad21a": [
+"Item"
+],
+"23f638b21660": [
+"Item"
+],
+"9bc2309e60aa": [
+"Item"
+],
+"436acbda95bc": [
+"Caught Mon"
+],
+"9d48adbc6b63": [
+"Caught Mon"
+],
+"b2aac1e35e27": [
+"Caught Mon"
+],
+"cd682a396d23": [
+"Caught Mon"
+],
+"e492c8d7f012": [
+"Pokeballs Placed On Table"
+],
+"614d5b977692": [
+"Potion"
+],
+"655d1cb0e7b5": [
+"Full Heal"
+],
+"df182163b4c8": [
+"Menu"
+],
+"3476a8137e8b": [
+"Read Text",
+"Read Text 2"
+],
+"0751ebd4f36e": [
+"Dex Fanfare 20 49"
+],
+"fe496a8b3b47": [
+"Dex Fanfare 20 49"
+],
+"66a271dc2818": [
+"Dex Fanfare 20 49"
+],
+"f37b17c8d9ed": [
+"Dex Fanfare 20 49"
+],
+"c692dd78c217": [
+"Dex Fanfare 80 109"
+],
+"e573254a53f4": [
+"Dex Fanfare 80 109"
+],
+"4e9feae38e40": [
+"Dex Fanfare 80 109"
+],
+"36eba2f07ba9": [
+"Dex Fanfare 80 109"
+],
+"62d65af00397": [
+"Poison"
+],
+"a3e34d6e2ba7": [
+"Got Safari Balls"
+],
+"cd81612573df": [
+"Boot Pc"
+],
+"3a68d3c7f6a7": [
+"Shut Down Pc"
+],
+"806304709147": [
+"Choose Pc Option"
+],
+"8bcc219e6d1b": [
+"Escape Rope"
+],
+"0aa6f114d85e": [
+"Push Button"
+],
+"6fecfb5f18ee": [
+"Second Part Of Itemfinder"
+],
+"7a0d477ea3ab": [
+"Warp To"
+],
+"fca8806da1d6": [
+"Warp From"
+],
+"cc4d50dcdf64": [
+"Change Dex Mode"
+],
+"63fd6c3b2836": [
+"Jump Over Ledge"
+],
+"238b19c316bb": [
+"Grass Rustle"
+],
+"fd6c8f472d90": [
+"Fly"
+],
+"8f1251be8db2": [
+"Wrong"
+],
+"86f5c8dc08cf": [
+"Wrong"
+],
+"326049bd97c2": [
+"Squeak"
+],
+"630fbd2c367d": [
+"Strength"
+],
+"c42f9232261f": [
+"Boat"
+],
+"636fbb11d8f3": [
+"Boat"
+],
+"11a3f4600129": [
+"Wall Open"
+],
+"4d92544422d1": [
+"Place Puzzle Piece Down"
+],
+"846e71e806fc": [
+"Enter Door"
+],
+"d524c73fe7f6": [
+"Switch Pokemon"
+],
+"b7e8bd134a46": [
+"Switch Pokemon"
+],
+"822e38cd348e": [
+"Tally"
+],
+"50f27ffdd854": [
+"Tally"
+],
+"d2ae740c8a35": [
+"Transaction"
+],
+"75620e790d68": [
+"Transaction"
+],
+"47d424f95997": [
+"Exit Building"
+],
+"be8953ba36fa": [
+"Bump"
+],
+"a77453758015": [
+"Save"
+],
+"704991a8bf62": [
+"Save"
+],
+"a8cee3b37aee": [
+"Pokeflute"
+],
+"2add03d997a2": [
+"Elevator End"
+],
+"4bcbd5de2914": [
+"Throw Ball"
+],
+"9fc9cabdb6ae": [
+"Throw Ball"
+],
+"a4ab6ace1e64": [
+"Ball Poof"
+],
+"f6cc499fa4aa": [
+"Ball Poof"
+],
+"ebbd1c0575a4": [
+"Faint"
+],
+"025091b99961": [
+"Faint"
+],
+"9e7b0940d003": [
+"Run"
+],
+"aecdb5d5e63f": [
+"Slot Machine Start"
+],
+"69e20b0284ee": [
+"Slot Machine Start"
+],
+"3cff40cd8ebc": [
+"Fanfare"
+],
+"213d40b0c763": [
+"Fanfare"
+],
+"5f19c04e9e8d": [
+"Fanfare"
+],
+"fb90d0480aed": [
+"Peck"
+],
+"61087b3efaa7": [
+"Kinesis"
+],
+"cbd194476615": [
+"Lick"
+],
+"9f3e3d3228f7": [
+"Pound"
+],
+"9f8cb7dc0cbc": [
+"Move Puzzle Piece"
+],
+"d09b88ad6dfb": [
+"Comet Punch"
+],
+"13fd1aae9ef4": [
+"Mega Punch"
+],
+"3f2b13b8673e": [
+"Scratch"
+],
+"a74d069e3942": [
+"Vicegrip"
+],
+"b815a8541acb": [
+"Razor Wind"
+],
+"ba758c104ea7": [
+"Cut"
+],
+"2dbcd412661a": [
+"Wing Attack"
+],
+"350d50bb2a4c": [
+"Whirlwind"
+],
+"1c5bc7ff51c8": [
+"Bind"
+],
+"e9bd5e17dfc4": [
+"Vine Whip"
+],
+"be344bee34d2": [
+"Double Kick"
+],
+"316b5cd7e60d": [
+"Mega Kick"
+],
+"2298af519fed": [
+"Headbutt"
+],
+"0de79dee2c42": [
+"Horn Attack"
+],
+"f95c6f88c582": [
+"Tackle"
+],
+"825358ed297b": [
+"Poison Sting"
+],
+"79fe1ec4d6cf": [
+"Powder"
+],
+"6d80ef608231": [
+"Doubleslap"
+],
+"2a35f59e32db": [
+"Bite"
+],
+"56c5c8bf8ac1": [
+"Bite"
+],
+"d8d9a4fefd28": [
+"Jump Kick"
+],
+"42957ccc037b": [
+"Stomp"
+],
+"de93b5712f41": [
+"Tail Whip"
+],
+"3314bf976607": [
+"Karate Chop"
+],
+"d9b9111251f9": [
+"Submission"
+],
+"09364560bc80": [
+"Water Gun"
+],
+"23eb1cf1daa5": [
+"Water Gun"
+],
+"1b1e797f6bab": [
+"Swords Dance"
+],
+"d56ba3cd9c36": [
+"Thunder"
+],
+"3adbbde1a800": [
+"Supersonic"
+],
+"465f0440200a": [
+"Supersonic"
+],
+"71dc788a5cc6": [
+"Supersonic"
+],
+"1097f3990c19": [
+"Leer"
+],
+"57c363d7b1be": [
+"Leer"
+],
+"ca2b1f87ddc3": [
+"Leer"
+],
+"9bd26807de58": [
+"Ember"
+],
+"6171462c574a": [
+"Ember"
+],
+"f1730cfe320a": [
+"Bubblebeam"
+],
+"4a2fca3c55e5": [
+"Bubblebeam"
+],
+"4384d734294c": [
+"Bubblebeam"
+],
+"71a2b243b938": [
+"Hydro Pump"
+],
+"b8aff0e4fe91": [
+"Hydro Pump"
+],
+"22690e0b1109": [
+"Psybeam"
+],
+"2702b8a9089e": [
+"Psybeam"
+],
+"83971ba5ad2b": [
+"Psybeam"
+],
+"a1d79c9e882f": [
+"Charge"
+],
+"47378c30070b": [
+"Charge"
+],
+"8fad66c5e525": [
+"Charge"
+],
+"e4474bad08b1": [
+"Thundershock"
+],
+"7e8580b433f1": [
+"Thundershock"
+],
+"8d47997d712e": [
+"Thundershock"
+],
+"649149662c8a": [
+"Psychic"
+],
+"22274df55fff": [
+"Psychic"
+],
+"9759cf594380": [
+"Psychic"
+],
+"adedecdcfab3": [
+"Screech"
+],
+"90169259f850": [
+"Screech"
+],
+"ce7011c8ba6b": [
+"Bone Club"
+],
+"40a6b7ade438": [
+"Bone Club"
+],
+"a43efb300e17": [
+"Sharpen"
+],
+"d2aeba30c74b": [
+"Sharpen"
+],
+"55ed342ae7b6": [
+"Egg Bomb"
+],
+"ce07c9750742": [
+"Egg Bomb"
+],
+"eeaf9918958c": [
+"Egg Bomb"
+],
+"0bbd0798c559": [
+"Sing"
+],
+"321cb225df33": [
+"Sing"
+],
+"ca6db59135ee": [
+"Hyper Beam"
+],
+"6507328640cc": [
+"Hyper Beam"
+],
+"b3b38f485c07": [
+"Hyper Beam"
+],
+"670529a13715": [
+"Shine"
+],
+"2a1e8db3c81c": [
+"Unknown 5F"
+],
+"e5173f06ee76": [
+"Unknown 5F"
+],
+"b59a9bca8bbd": [
+"Unknown 5F",
+"Sandstorm"
+],
+"0471c85f31a2": [
+"Unknown 60"
+],
+"2c548b382611": [
+"Unknown 61"
+],
+"6138c00d457a": [
+"Switch Pockets"
+],
+"5ff53652e918": [
+"Unknown 63"
+],
+"147f2a12cd83": [
+"Burn"
+],
+"322a8a475e93": [
+"Title Screen Entrance"
+],
+"5d73bfa8a620": [
+"Unknown 66"
+],
+"9578661fe248": [
+"Get Coin From Slots"
+],
+"e6b69f59ffc7": [
+"Pay Day"
+],
+"c90128725e9d": [
+"Pay Day"
+],
+"7f0ddf3c5dcf": [
+"Metronome"
+],
+"23acfc5c0b38": [
+"Call"
+],
+"d309154d7043": [
+"Hang Up"
+],
+"afbb839d77e5": [
+"No Signal"
+],
+"d21e452f6923": [
+"Elevator"
+],
+"7974725083b8": [
+"Elevator"
+],
+"0de46509ffa4": [
+"Elevator"
+],
+"5c50e94abfa1": [
+"Elevator"
+],
+"36c8be851762": [
+"Protect"
+],
+"e18daf9685ce": [
+"Protect"
+],
+"354cae248f9b": [
+"Sketch"
+],
+"4cfe6b6f412f": [
+"Rain Dance"
+],
+"38b5bfcd2c9b": [
+"Aeroblast"
+],
+"8ce8b2002bf1": [
+"Aeroblast"
+],
+"6b0af637a762": [
+"Spark"
+],
+"8d3b1eaa75b3": [
+"Curse"
+],
+"be69ba9fb17f": [
+"Curse"
+],
+"b8af7dde9514": [
+"Rage"
+],
+"3efc2e01e0ac": [
+"Rage"
+],
+"8f4a34e3f152": [
+"Thief"
+],
+"15013b3ca4e0": [
+"Thief 2"
+],
+"d04dfab0a2e2": [
+"Spider Web"
+],
+"0a6fdf77bcbc": [
+"Spider Web"
+],
+"6d0ef16ab2de": [
+"Mind Reader"
+],
+"a7b78d515658": [
+"Mind Reader"
+],
+"1dbbb56eb064": [
+"Nightmare"
+],
+"59fed2e03e3b": [
+"Snore"
+],
+"37109c965634": [
+"Sweet Kiss"
+],
+"0f2cfda5e33f": [
+"Sweet Kiss 2"
+],
+"334685333157": [
+"Belly Drum"
+],
+"9e9b185ebcce": [
+"Belly Drum"
+],
+"3a14da48f0e2": [
+"Toxic"
+],
+"ab89d63fe9f8": [
+"Sludge Bomb"
+],
+"c35211838b1f": [
+"Sludge Bomb"
+],
+"0d44040be0c0": [
+"Foresight"
+],
+"a681a2be0e15": [
+"Spite"
+],
+"5c9cbf680288": [
+"Outrage"
+],
+"6a8472ce761f": [
+"Perish Song"
+],
+"cf5ecde08361": [
+"Perish Song"
+],
+"329ce66a14ef": [
+"Giga Drain"
+],
+"e9c4f800f444": [
+"Giga Drain"
+],
+"b36d90aa795c": [
+"Attract"
+],
+"851e2c4fd62f": [
+"Kinesis 2"
+],
+"13205260b794": [
+"Zap Cannon"
+],
+"19e3418493c4": [
+"Mean Look"
+],
+"59c7ba07548b": [
+"Heal Bell"
+],
+"c31dd6e99f34": [
+"Return"
+],
+"03500cc062b0": [
+"Exp Bar"
+],
+"eeb65f8d1065": [
+"Milk Drink"
+],
+"346c86688c8a": [
+"Present"
+],
+"2d5af478a525": [
+"Morning Sun"
+],
+"748700a22871": [
+"Key Item"
+],
+"7c3802c9b1e4": [
+"Key Item"
+],
+"67e30c2d9c26": [
+"Key Item"
+],
+"1b70dcbb636f": [
+"Key Item"
+],
+"47d94771f2b5": [
+"Fanfare 2"
+],
+"778f1c4ebf79": [
+"Fanfare 2"
+],
+"b83dba84a25f": [
+"Fanfare 2"
+],
+"33058cc237b6": [
+"Register Phone Number"
+],
+"cd6bb2f3ed75": [
+"Register Phone Number"
+],
+"cfdb4ef122eb": [
+"Register Phone Number"
+],
+"96cd203179c2": [
+"Register Phone Number"
+],
+"54085461397d": [
+"3Rd Place"
+],
+"a6382988120b": [
+"3Rd Place"
+],
+"0bc98bddb581": [
+"3Rd Place"
+],
+"8060409c7696": [
+"Get Egg Unused",
+"Get Egg"
+],
+"8ae94cb3a096": [
+"Get Egg Unused",
+"Get Egg"
+],
+"a1f2fd817c9b": [
+"Get Egg Unused",
+"Get Egg"
+],
+"e2392b8a1ff7": [
+"Get Egg Unused",
+"Get Egg"
+],
+"582b53c658dd": [
+"Move Deleted"
+],
+"fd363eb4f360": [
+"Move Deleted"
+],
+"8c649b018d9e": [
+"Move Deleted"
+],
+"613aaf07e0f6": [
+"Move Deleted"
+],
+"af2816395bf4": [
+"2Nd Place"
+],
+"eba98d2976a1": [
+"2Nd Place"
+],
+"16ac6cd1a19f": [
+"2Nd Place"
+],
+"3b273bdfba39": [
+"2Nd Place"
+],
+"e8a834369169": [
+"1St Place"
+],
+"ee10b10ae5a3": [
+"1St Place"
+],
+"e934a2d48f53": [
+"1St Place"
+],
+"5a7003b3c103": [
+"1St Place"
+],
+"1dbd67ddee4e": [
+"Choose A Card"
+],
+"6b5653333705": [
+"Choose A Card"
+],
+"c22a5e3d2f5b": [
+"Choose A Card"
+],
+"f428ea6d79ea": [
+"Choose A Card"
+],
+"e0972ce557f8": [
+"Get Tm"
+],
+"265b6b72f97c": [
+"Get Tm"
+],
+"1ade474f95b0": [
+"Get Tm"
+],
+"b26a35a09307": [
+"Get Tm"
+],
+"2f60e681c2a9": [
+"Get Badge"
+],
+"5791aa1ace2f": [
+"Get Badge"
+],
+"8ed18a42e02d": [
+"Get Badge"
+],
+"05dd0d3d16f2": [
+"Get Badge"
+],
+"50b2082199eb": [
+"Quit Slots"
+],
+"399882f76c83": [
+"Quit Slots"
+],
+"ba0048440928": [
+"Quit Slots"
+],
+"9156d235f744": [
+"Quit Slots"
+],
+"5badfa39ab97": [
+"Egg Crack"
+],
+"6c9124e9545e": [
+"Dex Fanfare Less Than 20"
+],
+"ee6b560d5cb8": [
+"Dex Fanfare Less Than 20"
+],
+"50951f007922": [
+"Dex Fanfare Less Than 20"
+],
+"d7861920fc78": [
+"Dex Fanfare Less Than 20"
+],
+"7be2061ef63a": [
+"Dex Fanfare 140 169"
+],
+"7fbc7d319a1e": [
+"Dex Fanfare 140 169"
+],
+"dc054f3748ac": [
+"Dex Fanfare 140 169"
+],
+"9a4e1f69f5e0": [
+"Dex Fanfare 140 169"
+],
+"6ef3878be6c1": [
+"Dex Fanfare 170 199"
+],
+"d811f619afca": [
+"Dex Fanfare 170 199"
+],
+"cd3958f695dc": [
+"Dex Fanfare 170 199"
+],
+"5f82d68d8ec0": [
+"Dex Fanfare 170 199"
+],
+"1e04bee3d063": [
+"Dex Fanfare 200 229"
+],
+"aa4232e1dee7": [
+"Dex Fanfare 200 229"
+],
+"683e0a45ff23": [
+"Dex Fanfare 200 229"
+],
+"e6448200109e": [
+"Dex Fanfare 200 229"
+],
+"c1ab704df3ed": [
+"Dex Fanfare 230 Plus"
+],
+"6be7ce03e1b6": [
+"Dex Fanfare 230 Plus"
+],
+"f9c5051436e3": [
+"Dex Fanfare 230 Plus"
+],
+"bd6a1413c7f2": [
+"Dex Fanfare 230 Plus"
+],
+"4bcdbcdc3c97": [
+"Evolved"
+],
+"aa365cb2ef78": [
+"Master Ball"
+],
+"7d17d89a5bf8": [
+"Egg Hatch"
+],
+"64b375dca274": [
+"Gs Intro Charizard Fireball"
+],
+"ae6bfcf6946c": [
+"Gs Intro Pokemon Appears"
+],
+"624062a345c0": [
+"Flash"
+],
+"be6d501c7454": [
+"Game Freak Logo Gs"
+],
+"498aac8223f1": [
+"Not Very Effective"
+],
+"cb5ab2f1b1af": [
+"Damage"
+],
+"fc0ab26fe20d": [
+"Super Effective"
+],
+"99f47451c1b9": [
+"Ball Bounce"
+],
+"1be86295559b": [
+"Ball Bounce"
+],
+"4364f6150a04": [
+"Moonlight"
+],
+"f743b78b5e98": [
+"Encore"
+],
+"0ace5d654b51": [
+"Encore"
+],
+"2caa5a6ce3b9": [
+"Beat Up"
+],
+"1ce1bda2fcac": [
+"Baton Pass"
+],
+"8322b24436dd": [
+"Baton Pass"
+],
+"c1f7d6349ba9": [
+"Ball Wobble"
+],
+"7faab25fe2a5": [
+"Sweet Scent"
+],
+"fb99fe2c7433": [
+"Sweet Scent 2"
+],
+"eea1a9156526": [
+"Sweet Scent 2"
+],
+"1104e6332d4d": [
+"Hit End Of Exp Bar"
+],
+"4593e9ae4f40": [
+"Hit End Of Exp Bar"
+],
+"6674fe4f4bf6": [
+"Give Trademon"
+],
+"f3a078422d34": [
+"Get Trademon"
+],
+"ee2afd292e2b": [
+"Train Arrived"
+],
+"381c7a182b80": [
+"Train Arrived"
+],
+"0a50464e37b0": [
+"Train Arrived"
+],
+"e42bc74d1459": [
+"Stop Slot"
+],
+"22caf7e5ff5e": [
+"2 Boops"
+],
+"7524cba9c53f": [
+"Glass Ting"
+],
+"25146e4ed694": [
+"Glass Ting 2"
+],
+"8c7e58495d80": [
+"Glass Ting 2"
+],
+"882bf824df1a": [
+"Intro Unown 1"
+],
+"c0d37eab98e6": [
+"Intro Unown 2"
+],
+"31ae7c8c75c3": [
+"Intro Unown 3"
+],
+"84c71a6577c3": [
+"Ditto Pop Up"
+],
+"d8d21f96d26f": [
+"Ditto Transform"
+],
+"e12e9e8d1266": [
+"Intro Suicune 1"
+],
+"0f38c15e067f": [
+"Intro Pichu"
+],
+"db9c80495567": [
+"Intro Suicune 2"
+],
+"d0c55e495be2": [
+"Intro Suicune 3"
+],
+"1db8eec4746a": [
+"Ditto Bounce"
+],
+"af54be35323f": [
+"Intro Suicune 4"
+],
+"bcf799f61429": [
+"Game Freak Presents"
+],
+"9fffa803ee4a": [
+"Tingle"
+],
+"1e1f1b2226ea": [
+"Intro Whoosh"
+],
+"7408b1c87a49": [
+"Two Pc Beeps"
+],
+"7493d7ff5f1c": [
+"4 Note Ditty"
+],
+"ba530965d6dd": [
+"4 Note Ditty"
+],
+"726b0ea8645a": [
+"4 Note Ditty"
+],
+"96c2f4189618": [
+"Twinkle"
+]
+},
+"sizes": {
+"Title": 4,
+"Route 1": 3,
+"Route 3": 4,
+"Route 12": 4,
+"Magnet Train": 4,
+"Kanto Gym Leader Battle": 3,
+"Kanto Trainer Battle": 3,
+"Kanto Wild Battle": 3,
+"Pokemon Center": 4,
+"Hiker Encounter": 4,
+"Lass Encounter": 4,
+"Officer Encounter": 3,
+"Heal": 3,
+"Lavender Town": 3,
+"Route 2": 4,
+"Mt Moon": 4,
+"Show Me Around": 4,
+"Game Corner": 4,
+"Bicycle": 4,
+"Hall Of Fame": 4,
+"Viridian City": 4,
+"Celadon City": 3,
+"Trainer Victory": 3,
+"Wild Victory": 3,
+"Gym Victory": 4,
+"Mt Moon Square": 2,
+"Gym": 4,
+"Pallet Town": 3,
+"Pokemon Talk": 3,
+"Prof Oak": 3,
+"Rival Encounter": 4,
+"Rival After": 4,
+"Surf": 3,
+"Evolution": 4,
+"National Park": 4,
+"Credits": 4,
+"Azalea Town": 4,
+"Cherrygrove City": 4,
+"Kimono Encounter": 3,
+"Union Cave": 4,
+"Johto Wild Battle": 3,
+"Johto Trainer Battle": 3,
+"Route 30": 4,
+"Ecruteak City": 3,
+"Violet City": 4,
+"Johto Gym Leader Battle": 3,
+"Champion Battle": 3,
+"Rival Battle": 3,
+"Rocket Battle": 3,
+"Prof Elm": 4,
+"Dark Cave": 4,
+"Route 29": 4,
+"Route 36": 4,
+"Ss Aqua": 4,
+"Youngster Encounter": 3,
+"Beauty Encounter": 4,
+"Rocket Encounter": 4,
+"Pokemaniac Encounter": 3,
+"Sage Encounter": 2,
+"New Bark Town": 3,
+"Goldenrod City": 4,
+"Vermilion City": 3,
+"Pokemon Channel": 4,
+"Poke Flute Channel": 3,
+"Tin Tower": 4,
+"Sprout Tower": 4,
+"Burned Tower": 4,
+"Lighthouse": 4,
+"Lake Of Rage": 4,
+"Indigo Plateau": 4,
+"Route 37": 4,
+"Rocket Hideout": 4,
+"Dragons Den": 4,
+"Johto Wild Battle Night": 3,
+"Ruins Of Alph Radio": 3,
+"Capture": 3,
+"Route 26": 4,
+"Mom": 3,
+"Victory Road": 4,
+"Pokemon Lullaby": 3,
+"Pokemon March": 4,
+"Gs Opening": 3,
+"Gs Opening 2": 4,
+"Main Menu": 4,
+"Ruins Of Alph Interior": 3,
+"Rocket Overture": 4,
+"Dancing Hall": 3,
+"Bug Catching Contest Ranking": 4,
+"Bug Catching Contest": 4,
+"Lake Of Rage Rocket Radio": 3,
+"Printer": 1,
+"Post Credits": 2,
+"Clair": 4,
+"Mobile Adapter Menu": 3,
+"Mobile Adapter": 4,
+"Buenas Password": 4,
+"Mysticalman Encounter": 4,
+"Crystal Opening": 4,
+"Battle Tower Theme": 4,
+"Suicune Battle": 3,
+"Battle Tower Lobby": 4,
+"Mobile Center": 4,
+"Dex Fanfare 50 79": 4,
+"Item": 4,
+"Caught Mon": 4,
+"Pokeballs Placed On Table": 1,
+"Potion": 1,
+"Full Heal": 1,
+"Menu": 1,
+"Read Text": 1,
+"Read Text 2": 1,
+"Dex Fanfare 20 49": 4,
+"Dex Fanfare 80 109": 4,
+"Poison": 1,
+"Got Safari Balls": 1,
+"Boot Pc": 1,
+"Shut Down Pc": 1,
+"Choose Pc Option": 1,
+"Escape Rope": 1,
+"Push Button": 1,
+"Second Part Of Itemfinder": 1,
+"Warp To": 1,
+"Warp From": 1,
+"Change Dex Mode": 1,
+"Jump Over Ledge": 1,
+"Grass Rustle": 1,
+"Fly": 1,
+"Wrong": 2,
+"Squeak": 1,
+"Strength": 1,
+"Boat": 2,
+"Wall Open": 1,
+"Place Puzzle Piece Down": 1,
+"Enter Door": 1,
+"Switch Pokemon": 2,
+"Tally": 2,
+"Transaction": 2,
+"Exit Building": 1,
+"Bump": 1,
+"Save": 2,
+"Pokeflute": 1,
+"Elevator End": 1,
+"Throw Ball": 2,
+"Ball Poof": 2,
+"Faint": 2,
+"Run": 1,
+"Slot Machine Start": 2,
+"Fanfare": 3,
+"Peck": 1,
+"Kinesis": 1,
+"Lick": 1,
+"Pound": 1,
+"Move Puzzle Piece": 1,
+"Comet Punch": 1,
+"Mega Punch": 1,
+"Scratch": 1,
+"Vicegrip": 1,
+"Razor Wind": 1,
+"Cut": 1,
+"Wing Attack": 1,
+"Whirlwind": 1,
+"Bind": 1,
+"Vine Whip": 1,
+"Double Kick": 1,
+"Mega Kick": 1,
+"Headbutt": 1,
+"Horn Attack": 1,
+"Tackle": 1,
+"Poison Sting": 1,
+"Powder": 1,
+"Doubleslap": 1,
+"Bite": 2,
+"Jump Kick": 1,
+"Stomp": 1,
+"Tail Whip": 1,
+"Karate Chop": 1,
+"Submission": 1,
+"Water Gun": 2,
+"Swords Dance": 1,
+"Thunder": 1,
+"Supersonic": 3,
+"Leer": 3,
+"Ember": 2,
+"Bubblebeam": 3,
+"Hydro Pump": 2,
+"Psybeam": 3,
+"Charge": 3,
+"Thundershock": 3,
+"Psychic": 3,
+"Screech": 2,
+"Bone Club": 2,
+"Sharpen": 2,
+"Egg Bomb": 3,
+"Sing": 2,
+"Hyper Beam": 3,
+"Shine": 1,
+"Unknown 5F": 3,
+"Unknown 60": 1,
+"Unknown 61": 1,
+"Switch Pockets": 1,
+"Unknown 63": 1,
+"Burn": 1,
+"Title Screen Entrance": 1,
+"Unknown 66": 1,
+"Get Coin From Slots": 1,
+"Pay Day": 2,
+"Metronome": 1,
+"Call": 1,
+"Hang Up": 1,
+"No Signal": 1,
+"Sandstorm": 1,
+"Elevator": 4,
+"Protect": 2,
+"Sketch": 1,
+"Rain Dance": 1,
+"Aeroblast": 2,
+"Spark": 1,
+"Curse": 2,
+"Rage": 2,
+"Thief": 1,
+"Thief 2": 1,
+"Spider Web": 2,
+"Mind Reader": 2,
+"Nightmare": 1,
+"Snore": 1,
+"Sweet Kiss": 1,
+"Sweet Kiss 2": 1,
+"Belly Drum": 2,
+"Toxic": 1,
+"Sludge Bomb": 2,
+"Foresight": 1,
+"Spite": 1,
+"Outrage": 1,
+"Perish Song": 2,
+"Giga Drain": 2,
+"Attract": 1,
+"Kinesis 2": 1,
+"Zap Cannon": 1,
+"Mean Look": 1,
+"Heal Bell": 1,
+"Return": 1,
+"Exp Bar": 1,
+"Milk Drink": 1,
+"Present": 1,
+"Morning Sun": 1,
+"Level Up": 4,
+"Key Item": 4,
+"Fanfare 2": 3,
+"Register Phone Number": 4,
+"3Rd Place": 3,
+"Get Egg Unused": 4,
+"Get Egg": 4,
+"Move Deleted": 4,
+"2Nd Place": 4,
+"1St Place": 4,
+"Choose A Card": 4,
+"Get Tm": 4,
+"Get Badge": 4,
+"Quit Slots": 4,
+"Egg Crack": 1,
+"Dex Fanfare Less Than 20": 4,
+"Dex Fanfare 140 169": 4,
+"Dex Fanfare 170 199": 4,
+"Dex Fanfare 200 229": 4,
+"Dex Fanfare 230 Plus": 4,
+"Evolved": 1,
+"Master Ball": 1,
+"Egg Hatch": 1,
+"Gs Intro Charizard Fireball": 1,
+"Gs Intro Pokemon Appears": 1,
+"Flash": 1,
+"Game Freak Logo Gs": 1,
+"Not Very Effective": 1,
+"Damage": 1,
+"Super Effective": 1,
+"Ball Bounce": 2,
+"Moonlight": 1,
+"Encore": 2,
+"Beat Up": 1,
+"Baton Pass": 2,
+"Ball Wobble": 1,
+"Sweet Scent": 1,
+"Sweet Scent 2": 2,
+"Hit End Of Exp Bar": 2,
+"Give Trademon": 1,
+"Get Trademon": 1,
+"Train Arrived": 3,
+"Stop Slot": 1,
+"2 Boops": 1,
+"Glass Ting": 1,
+"Glass Ting 2": 2,
+"Intro Unown 1": 1,
+"Intro Unown 2": 1,
+"Intro Unown 3": 1,
+"Ditto Pop Up": 1,
+"Ditto Transform": 1,
+"Intro Suicune 1": 1,
+"Intro Pichu": 1,
+"Intro Suicune 2": 1,
+"Intro Suicune 3": 1,
+"Ditto Bounce": 1,
+"Intro Suicune 4": 1,
+"Game Freak Presents": 1,
+"Tingle": 1,
+"Intro Whoosh": 1,
+"Two Pc Beeps": 1,
+"4 Note Ditty": 3,
+"Twinkle": 1
+}
+}
+},
+"ladx": {
+"music": {
+"1": "Title Screen",
+"2": "Minigame",
+"3": "Game Over",
+"4": "Mabe Village",
+"5": "Overworld",
+"6": "Tal Tal Range",
+"7": "Shop",
+"8": "Raft Ride Rapids",
+"9": "Mysterious Forest",
+"10": "Inside Building",
+"11": "Animal Village",
+"12": "Fairy Fountain",
+"13": "Title Screen No Intro",
+"14": "BowWow Kidnapped",
+"15": "Obtain Sword",
+"16": "Obtain Item",
+"17": "File Select",
+"18": "Egg Maze",
+"19": "Kanalet Castle",
+"20": "Tail Cave",
+"21": "Bottle Grotto",
+"22": "Key Cavern",
+"23": "Anglers Tunnel",
+"24": "After Boss",
+"25": "Boss",
+"26": "Title Cutscene",
+"27": "Obtain Instrument",
+"28": "Intro Wake Up",
+"29": "Overworld Swordless",
+"30": "Dream Shrine Sleep",
+"31": "Southern Shrine",
+"32": "Instrument Full Moon Cello",
+"33": "2D Underground",
+"34": "Owl",
+"35": "Final Boss",
+"36": "Dream Shrine Bed",
+"37": "Heart Container",
+"38": "Cave",
+"39": "Obtain Powerup",
+"40": "Instrument Conch Horn",
+"41": "Instrument Sea Lilys Bell",
+"42": "Instrument Surf Harp",
+"43": "Instrument Wind Marimba",
+"44": "Instrument Coral Triangle",
+"45": "Instrument Organ of Evening Calm",
+"46": "Instrument Thunder Drum",
+"47": "Marin Sing",
+"48": "Manbos Mambo",
+"49": "Overworld Intro",
+"50": "Mr. Write House",
+"51": "Ulrira",
+"52": "Tarin Bees",
+"53": "Mamu Frog Song",
+"54": "Monkeys Building Bridge",
+"55": "Christine House",
+"56": "Totaka Unused",
+"57": "Turtle Rock Entrance Boss",
+"58": "Fisherman Under Bridge",
+"59": "Obtain Item Unused",
+"60": "File Select Totaka",
+"61": "Ending",
+"62": "Moblin Hideout",
+"63": "Island Disappear",
+"64": "Richard House",
+"65": "Egg Ballad Default",
+"66": "Egg Ballad Bell",
+"67": "Egg Ballad Harp",
+"68": "Egg Ballad Marimba",
+"69": "Egg Ballad Triangle",
+"70": "Egg Ballad Organ",
+"71": "Egg Ballad All",
+"72": "Ghost House",
+"73": "Active Power Up",
+"74": "Learn Ballad",
+"75": "Catfishs Maw",
+"76": "Open Anglers Tunnel",
+"77": "Marin on Beach",
+"78": "Marin Beach Talk",
+"79": "Marin Unused",
+"80": "Miniboss",
+"81": "Kanalet Castle Copy",
+"82": "Tail Cave Copy",
+"83": "Dream Shrine Dream",
+"84": "Eagle Boss Transition",
+"85": "Rooster Revival",
+"86": "L2 Sword",
+"87": "Henhouse",
+"88": "Face Shrine",
+"89": "Wind Fish",
+"90": "Turtle Rock",
+"91": "Eagles Tower",
+"92": "Eagle Boss Loop",
+"93": "Final Boss Intro",
+"94": "Boss Defeat",
+"95": "Final Boss Defeat",
+"96": "File Select Zelda",
+"97": "Color Dungeon"
+},
+"jingle": {
+"1": "Treasure Found",
+"2": "Puzzle Solved",
+"3": "Enemy Hit",
+"4": "Charging Sword",
+"5": "Powder",
+"6": "Genie Appear",
+"7": "Sword Poking",
+"8": "Fall Down",
+"9": "Bump",
+"10": "Move Selection",
+"11": "Strong Bump",
+"12": "Revolving Door",
+"13": "Feather Jump",
+"14": "Water Splash",
+"15": "Swim",
+"17": "Open Inventory",
+"18": "Close Inventory",
+"19": "Validate",
+"20": "Got Heart",
+"21": "Dialog Break",
+"22": "Shield Ting",
+"23": "Got Power Up",
+"24": "Item Falling",
+"25": "New Heart",
+"26": "Fairy Heal",
+"27": "Dungeon Warp Appear",
+"28": "Dungeon Warp",
+"29": "Wrong Answer",
+"30": "Forest Lost",
+"31": "Genie Disappear",
+"32": "Bounce",
+"33": "Seagull",
+"34": "Tarin Bee Buzz",
+"35": "Dungeon Opened",
+"36": "Jump",
+"37": "Overworld Warp Hole",
+"38": "Disappear",
+"39": "Walrus",
+"40": "Stalfos Collapse",
+"41": "Slime Eel Pull",
+"42": "Dodongo Eat Bomb",
+"43": "Instrument Warp",
+"44": "Manbo Warp",
+"45": "Ghost Presence",
+"46": "Eagles Tower Rotate",
+"47": "Poof",
+"48": "Eagle Skid",
+"49": "Grim Creeper Bats",
+"50": "Hot Head Splash",
+"51": "Link Dazed",
+"52": "Instruments Appear",
+"53": "Shadow Move",
+"54": "Shadow Agahnim Defeat",
+"55": "Shadow Zol Hurt",
+"56": "Shadow Moldorm Roam",
+"57": "Ganon Trident Appear",
+"59": "Sword Beam",
+"60": "Pairodd Teleport",
+"61": "Dethi Hands",
+"62": "Urchin Push",
+"63": "Flying Tile",
+"64": "Facade Hole"
+},
+"wave": {
+"1": "Seashell",
+"2": "Lift Up",
+"3": "Link Hurt",
+"4": "Low Hearts",
+"5": "Rupee",
+"6": "Heart Picked Up",
+"7": "Boss Hurt",
+"8": "Link Dies",
+"9": "Ocarina Ballad",
+"10": "Ocarina Frog",
+"11": "Ocarina Mambo",
+"12": "Link Fall",
+"13": "Angler Dash",
+"14": "Floor Switch",
+"15": "Text Print",
+"16": "Boss Death Cry",
+"17": "Power Hit",
+"19": "Cucco Hurt",
+"20": "Monkey",
+"21": "Ocarina Nosong",
+"22": "Boss Growl",
+"23": "Wind Fish Cry",
+"24": "Chain Chomp",
+"25": "Owl Hoot",
+"26": "Rolling Spike Bar",
+"27": "Compass",
+"28": "Rover Cry",
+"30": "L2 Sword Appear",
+"31": "Wind Fish Morph",
+"32": "Flying With Spout",
+"33": "Shadow Disperse",
+"34": "Agahnim Charge",
+"35": "Shadow Change Form"
+},
+"noise": {
+"2": "Sword Swing a",
+"3": "Spin Attack",
+"4": "Door Unlocked",
+"5": "Cut Grass",
+"6": "Stairs",
+"7": "Footstep",
+"8": "Beamos Laser",
+"9": "Pot Smashed",
+"10": "Whoosh",
+"11": "Hookshot",
+"12": "Explosion",
+"13": "Magic Rod",
+"14": "Shovel Dig",
+"15": "Sea Waves",
+"16": "Door Closed",
+"17": "Rumble",
+"18": "Bursting Flame",
+"19": "Enemy Destroyed",
+"20": "Sword Swing B",
+"21": "Sword Swing C",
+"22": "Draw Shield",
+"23": "Clink",
+"24": "Sword Swing D",
+"25": "Ping",
+"26": "Boss Explosion",
+"27": "Moldorm Roam",
+"28": "Buzz Blob Electrocute",
+"29": "Open D4 D7",
+"31": "Black Hole Active",
+"32": "Trendy Crane",
+"33": "Silent",
+"34": "Evil Eagle Fly",
+"35": "Lanmola Burrow",
+"36": "Walrus Splash",
+"37": "D7 Pillar Collapse",
+"38": "Electric Beam",
+"39": "Weapon Swing",
+"40": "Genie Fireball",
+"41": "Break",
+"42": "Open Key Cavern",
+"43": "Rumble2",
+"44": "Instrument Warp",
+"45": "Boomerang",
+"46": "Open Face Shrine",
+"47": "Cueball Splash",
+"48": "Eagle Landing",
+"49": "Eagle Lift Up",
+"50": "Eagle Feathers",
+"51": "L2 Sword Sparks",
+"52": "Waterspout",
+"53": "Island Disappear",
+"54": "Agahnim Fake Ball Explode",
+"55": "Shadow Disperse",
+"56": "Agahnim Ball",
+"57": "Agahnim Fake Ball",
+"58": "Ganon Flying Trident",
+"59": "Kirby Inhale",
+"61": "Final Boss Explosion",
+"62": "Slime Eel Floor Break",
+"63": "Miniboss Flee",
+"64": "Photo"
+}
+}
+}

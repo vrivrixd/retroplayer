@@ -1,0 +1,1144 @@
+{
+ "smb1": {
+  "title": "Super Mario Bros.",
+  "engine": "ad7007d0048d154060a9ff8d1740a90f8d1540adc607d006",
+  "ram": {
+   "0770": 1
+  },
+  "songs": [
+   {
+    "name": "Running About",
+    "writes": {
+     "00FB": 1
+    }
+   },
+   {
+    "name": "Underground",
+    "writes": {
+     "00FB": 4
+    }
+   },
+   {
+    "name": "Swimming Around",
+    "writes": {
+     "00FB": 2
+    }
+   },
+   {
+    "name": "Bowser's Castle",
+    "writes": {
+     "00FB": 8
+    }
+   },
+   {
+    "name": "Invincible",
+    "writes": {
+     "00FB": 16
+    }
+   },
+   {
+    "name": "Level Complete",
+    "writes": {
+     "00FC": 32
+    }
+   },
+   {
+    "name": "Bowser's Castle Complete",
+    "writes": {
+     "00FC": 8
+    }
+   },
+   {
+    "name": "You Have Died",
+    "writes": {
+     "00FC": 1
+    }
+   },
+   {
+    "name": "Game Over",
+    "writes": {
+     "00FC": 2
+    }
+   },
+   {
+    "name": "Game Over (alternative)",
+    "writes": {
+     "00FC": 16
+    }
+   },
+   {
+    "name": "Into the Pipe",
+    "writes": {
+     "00FB": 32
+    }
+   },
+   {
+    "name": "Saved the Princess",
+    "writes": {
+     "00FC": 4
+    }
+   },
+   {
+    "name": "Running About (Hurry!)",
+    "writes": {
+     "00FB": 1
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Underground (Hurry!)",
+    "writes": {
+     "00FB": 4
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Swimming Around (Hurry!)",
+    "writes": {
+     "00FB": 2
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Bowser's Castle (Hurry!)",
+    "writes": {
+     "00FB": 8
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Invincible (Hurry!)",
+    "writes": {
+     "00FB": 16
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   },
+   {
+    "name": "Into the Pipe (Hurry!)",
+    "writes": {
+     "00FB": 32
+    },
+    "later": [
+     [
+      2,
+      {
+       "00FC": 64
+      }
+     ]
+    ]
+   }
+  ],
+  "sfx": [
+   {
+    "name": "Big Jump",
+    "writes": {
+     "00FF": 1
+    }
+   },
+   {
+    "name": "Bump",
+    "writes": {
+     "00FF": 2
+    }
+   },
+   {
+    "name": "Enemy Stomp",
+    "writes": {
+     "00FF": 4
+    }
+   },
+   {
+    "name": "Enemy Smack",
+    "writes": {
+     "00FF": 8
+    }
+   },
+   {
+    "name": "Pipe Down / Injury",
+    "writes": {
+     "00FF": 16
+    }
+   },
+   {
+    "name": "Fireball",
+    "writes": {
+     "00FF": 32
+    }
+   },
+   {
+    "name": "Flagpole",
+    "writes": {
+     "00FF": 64
+    }
+   },
+   {
+    "name": "Small Jump",
+    "writes": {
+     "00FF": 128
+    }
+   },
+   {
+    "name": "Coin",
+    "writes": {
+     "00FE": 1
+    }
+   },
+   {
+    "name": "Power-up Appears",
+    "writes": {
+     "00FE": 2
+    }
+   },
+   {
+    "name": "Vine Grows",
+    "writes": {
+     "00FE": 4
+    }
+   },
+   {
+    "name": "Fireworks",
+    "writes": {
+     "00FE": 8
+    }
+   },
+   {
+    "name": "Timer Tick",
+    "writes": {
+     "00FE": 16
+    }
+   },
+   {
+    "name": "Power-up",
+    "writes": {
+     "00FE": 32
+    }
+   },
+   {
+    "name": "1-Up",
+    "writes": {
+     "00FE": 64
+    }
+   },
+   {
+    "name": "Bowser Falls",
+    "writes": {
+     "00FE": 128
+    }
+   },
+   {
+    "name": "Brick Shatter",
+    "writes": {
+     "00FD": 1
+    }
+   },
+   {
+    "name": "Bowser Flame",
+    "writes": {
+     "00FD": 2
+    }
+   }
+  ],
+  "slots": {}
+ },
+ "smb2": {
+  "title": "Super Mario Bros. 2",
+  "engine": "a9ff8d1740ad0001c941d008a90c8d15404c208020788020",
+  "clear": [
+   "0600",
+   "06FF"
+  ],
+  "songs": [
+   {
+    "name": "Title",
+    "writes": {
+     "0600": 128
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Character Select",
+    "writes": {
+     "0600": 2
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Overworld",
+    "writes": {
+     "0600": 1
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Inside",
+    "writes": {
+     "0600": 4
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Invincible",
+    "writes": {
+     "0600": 16
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Subspace",
+    "writes": {
+     "0600": 32
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Boss",
+    "writes": {
+     "0600": 8
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Mushroom Get",
+    "writes": {
+     "0603": 1
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Crystal Get Fanfare",
+    "writes": {
+     "0603": 32
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Death",
+    "writes": {
+     "0603": 8
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Wart",
+    "writes": {
+     "0600": 64
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Boss Clear Fanfare",
+    "writes": {
+     "0603": 2
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Game Over",
+    "writes": {
+     "0603": 16
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Ending and Cast",
+    "writes": {
+     "0603": 4
+    },
+    "kind": "song"
+   },
+   {
+    "name": "1-Up",
+    "writes": {
+     "0602": 16
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Door Open / Bomb",
+    "writes": {
+     "0601": 1
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Drum Sample A",
+    "writes": {
+     "0601": 2
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Player Hurt",
+    "writes": {
+     "0601": 4
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Item Pull",
+    "writes": {
+     "0601": 8
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Boss Death",
+    "writes": {
+     "0601": 16
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Drum Sample B",
+    "writes": {
+     "0601": 32
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Boss Hurt",
+    "writes": {
+     "0601": 64
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Player Death",
+    "writes": {
+     "0601": 128
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Birdo Shot",
+    "writes": {
+     "0602": 1
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Potion / Door Bong",
+    "writes": {
+     "0602": 2
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Cherry Get",
+    "writes": {
+     "0602": 4
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Throw Item",
+    "writes": {
+     "0602": 8
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Enemy Hit",
+    "writes": {
+     "0602": 32
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Stopwatch Tick",
+    "writes": {
+     "0602": 64
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Hawk Open / Wart Barf",
+    "writes": {
+     "0602": 128
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Shrinking",
+    "writes": {
+     "0604": 8
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Growing",
+    "writes": {
+     "0604": 32
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Rocket",
+    "writes": {
+     "0605": 2
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "POW Rumble",
+    "writes": {
+     "0605": 4
+    },
+    "kind": "sfx"
+   }
+  ],
+  "sfx": [],
+  "slots": {
+   "8000": "engine",
+   "A000": "engine+1",
+   "C000": "1ea3f218d2ceddf3",
+   "E000": "last"
+  }
+ },
+ "smb3": {
+  "title": "Super Mario Bros. 3",
+  "engine": "a9ff8d1740adf704d00dade704d040aded04d07b4c78a08d",
+  "songs": [
+   {
+    "name": "World 1 (Grass Land)",
+    "writes": {
+     "04F5": 1
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 2 (Desert Land)",
+    "writes": {
+     "04F5": 2
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 3 (Water Land)",
+    "writes": {
+     "04F5": 3
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 4 (Giant Land)",
+    "writes": {
+     "04F5": 4
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 5 (Sky Land)",
+    "writes": {
+     "04F5": 5
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 6 (Ice Land)",
+    "writes": {
+     "04F5": 6
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 7 (Pipe Land)",
+    "writes": {
+     "04F5": 7
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World 8 (Dark Land)",
+    "writes": {
+     "04F5": 8
+    },
+    "banks": {
+     "C000": "ed3f6a7b0dcc2bec"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Overworld",
+    "writes": {
+     "04F5": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Athletic",
+    "writes": {
+     "04F5": 144
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Water",
+    "writes": {
+     "04F5": 48
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Underground",
+    "writes": {
+     "04F5": 32
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Coin Heaven / Warp Zone",
+    "writes": {
+     "04F5": 9
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Invincibility",
+    "writes": {
+     "04F5": 10
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Warp Whistle",
+    "writes": {
+     "04F5": 11
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Music Box",
+    "writes": {
+     "04F5": 12
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Bonus Game",
+    "writes": {
+     "04F5": 14
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Toad House",
+    "writes": {
+     "04F5": 128
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Hammer Bros. Battle",
+    "writes": {
+     "04F5": 112
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "King's Room",
+    "writes": {
+     "04F5": 13
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Airship",
+    "writes": {
+     "04F5": 96
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Boss",
+    "writes": {
+     "04F5": 80
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Fortress",
+    "writes": {
+     "04F5": 64
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Bowser",
+    "writes": {
+     "04F5": 176
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Ending",
+    "writes": {
+     "04F5": 15
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Time Warning",
+    "writes": {
+     "04F4": 64
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Course Clear",
+    "writes": {
+     "04F4": 32
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Bowser Falls",
+    "writes": {
+     "04F4": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "World Victory",
+    "writes": {
+     "04F4": 8
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Boss Victory",
+    "writes": {
+     "04F4": 4
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Game Over",
+    "writes": {
+     "04F4": 2
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Player Death",
+    "writes": {
+     "04F4": 1
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "song"
+   },
+   {
+    "name": "Denied",
+    "writes": {
+     "04F6": 128
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Bonus Appears",
+    "writes": {
+     "04F6": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Inventory Flip",
+    "writes": {
+     "04F6": 8
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Enter Level",
+    "writes": {
+     "04F6": 4
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Path Move",
+    "writes": {
+     "04F6": 2
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "World Begins",
+    "writes": {
+     "04F6": 1
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Pause",
+    "writes": {
+     "04F7": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Frog Hop",
+    "writes": {
+     "04F1": 128
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Fireball",
+    "writes": {
+     "04F1": 32
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Pipe / Shrink",
+    "writes": {
+     "04F1": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Kick",
+    "writes": {
+     "04F1": 8
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Swim / Squish",
+    "writes": {
+     "04F1": 4
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Bump",
+    "writes": {
+     "04F1": 2
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Jump",
+    "writes": {
+     "04F1": 1
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Lost Suit / Wand Shot",
+    "writes": {
+     "04F2": 128
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "1-Up",
+    "writes": {
+     "04F2": 64
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Power-up",
+    "writes": {
+     "04F2": 32
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Text Blip",
+    "writes": {
+     "04F2": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Cannon",
+    "writes": {
+     "04F2": 8
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Vine",
+    "writes": {
+     "04F2": 4
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Power-up Rises",
+    "writes": {
+     "04F2": 2
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Coin",
+    "writes": {
+     "04F2": 1
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Skid",
+    "writes": {
+     "04F3": 128
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Hammer Bros. March",
+    "writes": {
+     "04F3": 16
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Airship Flies",
+    "writes": {
+     "04F3": 8
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Boomerang",
+    "writes": {
+     "04F3": 4
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Flame Jet",
+    "writes": {
+     "04F3": 2
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   },
+   {
+    "name": "Crumbling Brick",
+    "writes": {
+     "04F3": 1
+    },
+    "banks": {
+     "C000": "1ffa96e45b6a0744"
+    },
+    "kind": "sfx"
+   }
+  ],
+  "sfx": [],
+  "slots": {
+   "A000": "engine",
+   "E000": "last"
+  }
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "sample_001": {
+  "ds_rate": 16012,
+  "ds_sample": "Synth Bass 2",
+  "ds_wave": 815,
+  "name": "Synth Bass 2",
+  "score": 0.981
+ },
+ "sample_008": {
+  "ds_rate": 32000,
+  "ds_sample": "Xylophone",
+  "ds_wave": 326,
+  "name": "Xylophone",
+  "score": 0.997
+ },
+ "sample_010": {
+  "dev": [
+   "SE_LIVE_KETTEI"
+  ],
+  "ds_rate": 16003,
+  "ds_wave": 814,
+  "name": "SE_LIVE_KETTEI",
+  "score": 0.98
+ },
+ "sample_013": {
+  "dev": [
+   "SE_IAI_PHRASE1",
+   "SE_IAI_PHRASE2"
+  ],
+  "ds_rate": 23100,
+  "ds_sample": "Koto 2",
+  "ds_wave": 264,
+  "name": "Koto 2",
+  "score": 0.998
+ },
+ "sample_014": {
+  "ds_rate": 22082,
+  "ds_sample": "Flute 2",
+  "ds_wave": 263,
+  "name": "Flute 2",
+  "score": 0.913
+ },
+ "sample_015": {
+  "ds_rate": 44103,
+  "ds_sample": "Synth Pad 4",
+  "ds_wave": 666,
+  "name": "Synth Pad 4",
+  "score": 0.971
+ },
+ "sample_016": {
+  "ds_rate": 32065,
+  "ds_sample": "Clean Guitar",
+  "ds_wave": 315,
+  "name": "Clean Guitar",
+  "score": 0.784
+ },
+ "sample_017": {
+  "ds_rate": 32087,
+  "ds_sample": "Sample107",
+  "ds_wave": 130,
+  "name": "Vibes 2",
+  "score": 0.996
+ },
+ "sample_018": {
+  "ds_rate": 22340,
+  "ds_sample": "Flute 1",
+  "ds_wave": 780,
+  "name": "Flute 1",
+  "score": 0.982
+ },
+ "sample_021": {
+  "dev": [
+   "SE_IAI_SWING",
+   "SE_NINJA_SWING",
+   "SE_NINJA_THROW_TAIYA"
+  ],
+  "ds_rate": 22050,
+  "ds_sample": "Record Scratch",
+  "ds_wave": 253,
+  "name": "Record Scratch",
+  "score": 1.0
+ },
+ "sample_025": {
+  "dev": [
+   "SE_IAI_SWORD_HO"
+  ],
+  "ds_rate": 44100,
+  "ds_wave": 268,
+  "name": "SE_IAI_SWORD_HO",
+  "score": 0.949
+ },
+ "sample_028": {
+  "ds_rate": 22108,
+  "ds_sample": "Trumpet 2",
+  "ds_wave": 774,
+  "name": "Trumpet 2",
+  "score": 0.999
+ },
+ "sample_030": {
+  "dev": [
+   "SE_MISS1"
+  ],
+  "ds_rate": 22050,
+  "ds_wave": 408,
+  "name": "SE_MISS1",
+  "score": 0.964
+ },
+ "sample_034": {
+  "dev": [
+   "SE_MENU_CANCEL3"
+  ],
+  "ds_rate": 32000,
+  "ds_wave": 79,
+  "name": "SE_MENU_CANCEL3",
+  "score": 0.991
+ },
+ "sample_041": {
+  "ds_rate": 22963,
+  "ds_sample": "Vibes 1",
+  "ds_wave": 316,
+  "name": "Vibes 1",
+  "score": 1.0
+ },
+ "sample_059": {
+  "dev": [
+   "SE_ORGAN",
+   "SE_SHOOTING_SHOT1_TR"
+  ],
+  "ds_rate": 32047,
+  "ds_sample": "Percussive Organ 1",
+  "ds_wave": 460,
+  "name": "Percussive Organ 1",
+  "score": 0.704
+ },
+ "sample_060": {
+  "ds_rate": 22082,
+  "ds_sample": "Trombone 2",
+  "ds_wave": 775,
+  "name": "Trombone 2",
+  "score": 0.965
+ },
+ "sample_108": {
+  "ds_rate": 44230,
+  "ds_sample": "Acoustic Bass",
+  "ds_wave": 47,
+  "name": "Acoustic Bass",
+  "score": 0.995
+ },
+ "sample_112": {
+  "ds_rate": 32039,
+  "ds_sample": "Oboe",
+  "ds_wave": 306,
+  "name": "Oboe",
+  "score": 0.979
+ },
+ "sample_121": {
+  "dev": [
+   "SE_CANCEL",
+   "SE_TITLE_TOUCH_OFF",
+   "SE_IAI_ENEMY",
+   "SE_TEL_IAI_TALK"
+  ],
+  "ds_rate": 22050,
+  "ds_wave": 259,
+  "name": "SE_CANCEL",
+  "score": 0.766
+ },
+ "sample_125": {
+  "ds_rate": 22071,
+  "ds_sample": "Trance Synth 3",
+  "ds_wave": 537,
+  "name": "Trance Synth 3",
+  "score": 0.711
+ },
+ "sample_189": {
+  "dev": [
+   "SE_LIVE_RANK4"
+  ],
+  "ds_rate": 16000,
+  "ds_wave": 813,
+  "name": "SE_LIVE_RANK4",
+  "score": 0.994
+ },
+ "sample_190": {
+  "dev": [
+   "SE_COWBELL"
+  ],
+  "ds_rate": 32000,
+  "ds_sample": "SE_COWBELL",
+  "ds_wave": 145,
+  "name": "Cowbell",
+  "score": 0.995
+ },
+ "sample_192": {
+  "dev": [
+   "SE_TEST_WATER"
+  ],
+  "ds_rate": 44100,
+  "ds_wave": 754,
+  "name": "SE_TEST_WATER",
+  "score": 0.861
+ },
+ "sample_195": {
+  "ds_rate": 32000,
+  "ds_sample": "Flute Puff",
+  "ds_wave": 128,
+  "name": "Flute Puff",
+  "score": 1.0
+ },
+ "sample_200": {
+  "ds_rate": 44230,
+  "ds_sample": "Acoustic Bass",
+  "ds_wave": 47,
+  "name": "Acoustic Bass",
+  "score": 0.712
+ },
+ "sample_203": {
+  "ds_rate": 22246,
+  "ds_sample": "Wah Synth 2",
+  "ds_wave": 235,
+  "name": "Wah Synth 2",
+  "score": 0.936
+ },
+ "sample_208": {
+  "ds_rate": 13574,
+  "ds_sample": "Koto 3",
+  "ds_wave": 534,
+  "name": "Koto 3",
+  "score": 0.791
+ },
+ "sample_210": {
+  "ds_rate": 22050,
+  "ds_sample": "Orchestra Hit 3",
+  "ds_wave": 539,
+  "name": "Orchestra Hit 3",
+  "score": 0.972
+ },
+ "sample_211": {
+  "dev": [
+   "SE_MENU_KETTEI2"
+  ],
+  "ds_rate": 13379,
+  "ds_sample": "Bass Pluck",
+  "ds_wave": 38,
+  "name": "Bass Pluck",
+  "score": 1.0
+ },
+ "sample_214": {
+  "dev": [
+   "SE_KANSEI_L"
+  ],
+  "ds_rate": 22057,
+  "ds_sample": "Clapping 1",
+  "ds_wave": 106,
+  "name": "Clapping 1",
+  "score": 0.844
+ },
+ "sample_217": {
+  "ds_rate": 22050,
+  "ds_sample": "Crowd Cheer",
+  "ds_wave": 108,
+  "name": "Crowd Cheer",
+  "score": 0.747
+ },
+ "sample_226": {
+  "ds_rate": 22077,
+  "ds_sample": "Trance Synth 1",
+  "ds_wave": 496,
+  "name": "Trance Synth 1",
+  "score": 0.87
+ },
+ "sample_227": {
+  "dev": [
+   "SE_MENU_CURSOR_ON",
+   "SE_MENU_CURSOR_OFF"
+  ],
+  "ds_rate": 13379,
+  "ds_sample": "Trance Bass",
+  "ds_wave": 37,
+  "name": "Trance Bass",
+  "score": 0.997
+ },
+ "sample_229": {
+  "ds_rate": 22077,
+  "ds_sample": "Picked Bass 2",
+  "ds_wave": 232,
+  "name": "Picked Bass 2",
+  "score": 0.925
+ },
+ "sample_231": {
+  "dev": [
+   "SE_MENU_ERROR"
+  ],
+  "ds_rate": 13379,
+  "ds_sample": "Pizzicato",
+  "ds_wave": 39,
+  "name": "Pizzicato",
+  "score": 1.0
+ },
+ "sample_232": {
+  "ds_rate": 32065,
+  "ds_sample": "Clean Guitar",
+  "ds_wave": 315,
+  "name": "Clean Guitar",
+  "score": 0.932
+ },
+ "sample_237": {
+  "dev": [
+   "SE_TEST_SCRATCH"
+  ],
+  "ds_rate": 32004,
+  "ds_wave": 747,
+  "name": "SE_TEST_SCRATCH",
+  "score": 0.985
+ },
+ "sample_238": {
+  "ds_rate": 22963,
+  "ds_sample": "Vibes 1",
+  "ds_wave": 316,
+  "name": "Vibes 1",
+  "score": 0.824
+ },
+ "sample_240": {
+  "dev": [
+   "SE_BASS"
+  ],
+  "ds_rate": 32005,
+  "ds_wave": 464,
+  "name": "SE_BASS",
+  "score": 0.973
+ },
+ "sample_260": {
+  "ds_rate": 22050,
+  "ds_sample": "Brass Hit",
+  "ds_wave": 308,
+  "name": "Brass Hit",
+  "score": 0.972
+ },
+ "sample_289": {
+  "ds_rate": 22050,
+  "ds_sample": "Piano Slide",
+  "ds_wave": 505,
+  "name": "Piano Slide",
+  "score": 0.969
+ },
+ "sample_298": {
+  "dev": [
+   "SE_DOREMI_DOREMI"
+  ],
+  "ds_rate": 22059,
+  "ds_sample": "Piano Section 1",
+  "ds_wave": 195,
+  "name": "Piano Section 1",
+  "score": 0.727
+ },
+ "sample_304": {
+  "ds_rate": 13379,
+  "ds_sample": "Computer Beep",
+  "ds_wave": 120,
+  "name": "Computer Beep",
+  "score": 0.803
+ },
+ "sample_330": {
+  "ds_rate": 22153,
+  "ds_sample": "Picked Bass 1",
+  "ds_wave": 477,
+  "name": "Picked Bass 1",
+  "score": 0.772
+ },
+ "sample_331": {
+  "ds_rate": 22077,
+  "ds_sample": "Picked Bass 2",
+  "ds_wave": 232,
+  "name": "Picked Bass 2",
+  "score": 0.74
+ },
+ "sample_343": {
+  "dev": [
+   "SE_MENU_KETTEI2"
+  ],
+  "ds_rate": 13379,
+  "ds_sample": "Bass Pluck",
+  "ds_wave": 38,
+  "name": "Bass Pluck",
+  "score": 0.706
+ },
+ "sample_346": {
+  "ds_rate": 22050,
+  "ds_sample": "WOOF",
+  "ds_wave": 132,
+  "name": "WOOF",
+  "score": 0.984
+ },
+ "sample_355": {
+  "ds_rate": 32000,
+  "ds_sample": "Grand Piano 3 D",
+  "ds_wave": 141,
+  "name": "Grand Piano 3",
+  "score": 0.762
+ },
+ "sample_366": {
+  "ds_rate": 22050,
+  "ds_sample": "Synth Hit 2",
+  "ds_wave": 601,
+  "name": "Synth Hit",
+  "score": 0.99
+ },
+ "sample_382": {
+  "ds_rate": 44230,
+  "ds_sample": "Acoustic Bass",
+  "ds_wave": 47,
+  "name": "Acoustic Bass",
+  "score": 0.759
+ },
+ "sample_392": {
+  "ds_rate": 32032,
+  "ds_sample": "Grand Piano 2",
+  "ds_wave": 462,
+  "name": "Grand Piano 2",
+  "score": 0.867
+ },
+ "sample_400": {
+  "ds_rate": 13379,
+  "ds_sample": "Slap Bass",
+  "ds_wave": 485,
+  "name": "Slap Bass",
+  "score": 0.993
+ },
+ "sample_405": {
+  "ds_rate": 13379,
+  "ds_sample": "Slap Bass",
+  "ds_wave": 485,
+  "name": "Slap Bass",
+  "score": 0.748
+ },
+ "sample_420": {
+  "ds_rate": 13722,
+  "ds_sample": "E. Guitar Strum",
+  "ds_wave": 495,
+  "name": "E. Guitar Strum",
+  "score": 0.994
+ },
+ "sample_435": {
+  "dev": [
+   "SE_HC",
+   "SE_IDOL_SARU_HC_OTHER"
+  ],
+  "ds_rate": 44100,
+  "ds_sample": "SE_HC",
+  "ds_wave": 205,
+  "name": "Clap",
+  "score": 0.949
+ },
+ "sample_440": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick 4",
+  "ds_wave": 594,
+  "name": "Drumkit 11",
+  "score": 0.812
+ },
+ "sample_442": {
+  "ds_rate": 32000,
+  "ds_sample": "Snare 3",
+  "ds_wave": 207,
+  "name": "Drumkit 1",
+  "score": 0.735
+ },
+ "sample_449": {
+  "dev": [
+   "SE_CH"
+  ],
+  "ds_rate": 44100,
+  "ds_sample": "SE_CH",
+  "ds_wave": 210,
+  "name": "Drumkit 1",
+  "score": 0.955
+ },
+ "sample_453": {
+  "ds_rate": 44100,
+  "ds_sample": "Muted Crash",
+  "ds_wave": 202,
+  "name": "Drumkit 13",
+  "score": 0.769
+ },
+ "sample_454": {
+  "ds_rate": 13491,
+  "ds_sample": "Drum",
+  "ds_wave": 258,
+  "name": "Drum",
+  "score": 0.974
+ },
+ "sample_456": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 6",
+  "ds_wave": 234,
+  "name": "Drumkit 3",
+  "score": 0.996
+ },
+ "sample_458": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick",
+  "ds_wave": 472,
+  "name": "Drumkit 2",
+  "score": 0.998
+ },
+ "sample_460": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 1",
+  "ds_wave": 475,
+  "name": "Drumkit 2",
+  "score": 0.919
+ },
+ "sample_469": {
+  "ds_rate": 22050,
+  "ds_sample": "China Cymbal",
+  "ds_wave": 151,
+  "name": "Drumkit 1",
+  "score": 0.914
+ },
+ "sample_470": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 2",
+  "ds_wave": 476,
+  "name": "Drumkit 2",
+  "score": 0.963
+ },
+ "sample_471": {
+  "ds_rate": 22050,
+  "ds_sample": "Ride",
+  "ds_wave": 532,
+  "name": "Drumkit 12",
+  "score": 0.914
+ },
+ "sample_478": {
+  "dev": [
+   "SE_NINJA_THROW_YASAI"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 269,
+  "name": "SE_NINJA_THROW_YASAI",
+  "score": 0.994
+ },
+ "sample_484": {
+  "ds_rate": 22050,
+  "ds_sample": "Closed Hat",
+  "ds_wave": 473,
+  "name": "Drumkit 2",
+  "score": 0.872
+ },
+ "sample_489": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick 2",
+  "ds_wave": 544,
+  "name": "Drumkit 1",
+  "score": 0.931
+ },
+ "sample_491": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 6",
+  "ds_wave": 545,
+  "name": "Drumkit 1",
+  "score": 0.997
+ },
+ "sample_493": {
+  "ds_rate": 32000,
+  "ds_sample": "Snare 3",
+  "ds_wave": 207,
+  "name": "Drumkit 1",
+  "score": 0.848
+ },
+ "sample_499": {
+  "dev": [
+   "SE_BD"
+  ],
+  "ds_rate": 22050,
+  "ds_sample": "SE_BD",
+  "ds_wave": 209,
+  "name": "Drumkit 11",
+  "score": 0.788
+ },
+ "sample_507": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick 4",
+  "ds_wave": 594,
+  "name": "Drumkit 11",
+  "score": 0.806
+ },
+ "sample_513": {
+  "ds_rate": 32018,
+  "ds_sample": "Snare Roll",
+  "ds_wave": 208,
+  "name": "Drumkit 1",
+  "score": 0.993
+ },
+ "sample_515": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 5",
+  "ds_wave": 541,
+  "name": "Drumkit 1",
+  "score": 0.994
+ },
+ "sample_517": {
+  "ds_rate": 22050,
+  "ds_sample": "Snare 4",
+  "ds_wave": 312,
+  "name": "Drumkit 1",
+  "score": 0.994
+ },
+ "sample_530": {
+  "ds_rate": 22050,
+  "ds_sample": "Tom 2",
+  "ds_wave": 314,
+  "name": "Drumkit 11",
+  "score": 0.993
+ },
+ "sample_542": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick",
+  "ds_wave": 502,
+  "name": "Drumkit 5",
+  "score": 0.718
+ },
+ "sample_566": {
+  "ds_rate": 22050,
+  "ds_sample": "Synth Drop",
+  "ds_wave": 321,
+  "name": "Synth Drop",
+  "score": 0.999
+ },
+ "sample_568": {
+  "ds_rate": 22050,
+  "ds_sample": "Kick",
+  "ds_wave": 502,
+  "name": "Drumkit 5",
+  "score": 0.725
+ },
+ "sample_590": {
+  "ds_rate": 22050,
+  "ds_sample": "Bongo 2",
+  "ds_wave": 309,
+  "name": "Drumkit 11",
+  "score": 1.0
+ },
+ "sample_592": {
+  "dev": [
+   "SE_GUIRO_L"
+  ],
+  "ds_rate": 32000,
+  "ds_sample": "SE_GUIRO_L",
+  "ds_wave": 203,
+  "name": "Drumkit 13",
+  "score": 0.971
+ },
+ "sample_593": {
+  "dev": [
+   "SE_GUIRO_S",
+   "SE_GUIRO_ATTACK"
+  ],
+  "ds_rate": 32000,
+  "ds_sample": "SE_GUIRO_S",
+  "ds_wave": 204,
+  "name": "Drumkit 13",
+  "score": 0.974
+ },
+ "sample_594": {
+  "ds_rate": 22050,
+  "ds_sample": "Tam 2",
+  "ds_wave": 588,
+  "name": "Drumkit 11",
+  "score": 0.999
+ },
+ "sample_600": {
+  "ds_rate": 44100,
+  "ds_sample": "Rim Tap 2",
+  "ds_wave": 665,
+  "name": "Drumkit 11",
+  "score": 0.964
+ },
+ "sample_796": {
+  "dev": [
+   "SE_MISS_OSII",
+   "SE_MENU_MOVE1"
+  ],
+  "ds_rate": 22050,
+  "ds_sample": "Sine Hit 1",
+  "ds_wave": 118,
+  "name": "Sine Hit 1",
+  "score": 0.99
+ },
+ "sample_802": {
+  "dev": [
+   "SE_LIVE_RANK4"
+  ],
+  "ds_rate": 16000,
+  "ds_wave": 813,
+  "name": "SE_LIVE_RANK4",
+  "score": 0.993
+ },
+ "sample_818": {
+  "dev": [
+   "SE_SHOOTING_COUNT"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 406,
+  "name": "SE_SHOOTING_COUNT",
+  "score": 0.99
+ },
+ "sample_819": {
+  "dev": [
+   "SE_SHUGYO_HIT",
+   "SE_KARATE_PUNCH_HIT2",
+   "SE_IAI_SISO_ATTACK"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 122,
+  "name": "SE_SHUGYO_HIT",
+  "score": 0.997
+ },
+ "sample_822": {
+  "dev": [
+   "SE_LIFTING_MISS"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 404,
+  "name": "SE_LIFTING_MISS",
+  "score": 0.995
+ },
+ "sample_824": {
+  "dev": [
+   "SE_TEST_KARATE_PUNCH",
+   "SE_KARATE_PUNCH_SUBURI"
+  ],
+  "ds_rate": 44100,
+  "ds_wave": 353,
+  "name": "SE_TEST_KARATE_PUNCH",
+  "score": 0.768
+ },
+ "sample_834": {
+  "ds_rate": 13379,
+  "ds_sample": "Woodblock 2",
+  "ds_wave": 124,
+  "name": "Woodblock 2",
+  "score": 0.996
+ },
+ "sample_840": {
+  "dev": [
+   "SE_JIKKEN_FRASCO",
+   "SE_KARATE_HATI_BREAK",
+   "SE_KARATE_LIGHT_BREAK"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 360,
+  "name": "SE_JIKKEN_FRASCO",
+  "score": 0.984
+ },
+ "sample_856": {
+  "dev": [
+   "SE_ORGAN",
+   "SE_SHOOTING_SHOT1_TR"
+  ],
+  "ds_rate": 32047,
+  "ds_sample": "Percussive Organ 1",
+  "ds_wave": 460,
+  "name": "Percussive Organ 1",
+  "score": 0.723
+ },
+ "sample_859": {
+  "dev": [
+   "SE_MENU_CANCEL2"
+  ],
+  "ds_rate": 13398,
+  "ds_sample": "Harp 2",
+  "ds_wave": 125,
+  "name": "Harp 2",
+  "score": 0.959
+ },
+ "sample_860": {
+  "ds_rate": 32000,
+  "ds_sample": "Flute 3",
+  "ds_wave": 318,
+  "name": "Flute 3",
+  "score": 0.715
+ },
+ "sample_890": {
+  "ds_rate": 13402,
+  "ds_sample": "Trumpet 1",
+  "ds_wave": 578,
+  "name": "Trumpet 1",
+  "score": 0.713
+ },
+ "sample_891": {
+  "ds_rate": 13379,
+  "ds_sample": "Computer Beep",
+  "ds_wave": 120,
+  "name": "Computer Beep",
+  "score": 0.997
+ },
+ "sample_892": {
+  "dev": [
+   "SE_CAMPAIGN_NOTICE"
+  ],
+  "ds_rate": 13379,
+  "ds_sample": "Vibes 3",
+  "ds_wave": 45,
+  "name": "Vibes 3",
+  "score": 0.987
+ },
+ "sample_896": {
+  "dev": [
+   "SE_DATA_CLEAR"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 44,
+  "name": "SE_DATA_CLEAR",
+  "score": 0.992
+ },
+ "sample_898": {
+  "ds_rate": 13379,
+  "ds_sample": "Slide 2",
+  "ds_wave": 127,
+  "name": "Slide 2",
+  "score": 1.0
+ },
+ "sample_899": {
+  "ds_rate": 13379,
+  "ds_sample": "Slide 1",
+  "ds_wave": 126,
+  "name": "Slide 1",
+  "score": 0.999
+ },
+ "sample_900": {
+  "dev": [
+   "SE_SEND_MES_ON",
+   "SE_SEND_MES_OFF"
+  ],
+  "ds_rate": 13379,
+  "ds_wave": 121,
+  "name": "SE_SEND_MES_ON",
+  "score": 0.996
+ }
+}

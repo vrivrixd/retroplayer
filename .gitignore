@@ -1,0 +1,24 @@
+# ROMs, discs and game files are never part of the repository
+src/roms/
+*.zip
+*.xci
+*.nsp
+*.iso
+*.gcm
+
+# personal settings (paths, the keys file's location) and caches
+retro_player_config.json
+retro_player_cache.json
+*.keys
+
+# the earlier Python version (kept locally only)
+python_backup/
+
+# build output
+src/cpp/build/
+*.exe
+*.o
+*.d
+src/native/adpcm/*.dll
+src/native/nescore/*.dll
+README.txt

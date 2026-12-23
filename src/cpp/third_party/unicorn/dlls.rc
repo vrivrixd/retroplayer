@@ -1,0 +1,4 @@
+// unicorn.dll and the Visual C++ runtime it was built against, carried inside the program
+// (consoles/gba_arm.cpp writes them to a folder of their own the first time a game needs them).
+UNICORN_DLL RCDATA "unicorn.dll"
+VCRUNTIME140_DLL RCDATA "vcruntime140.dll"

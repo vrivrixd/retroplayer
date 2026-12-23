@@ -1,0 +1,45 @@
+{
+ "games": [
+  {
+   "title": "BurgerTime",
+   "sha1": [
+    "98d432fb86fc1dac95c80180fc3ae51198569091"
+   ],
+   "source": "names from the Zophar NSF set's playlist, matched to the songs by their sound",
+   "songs": {
+    "1:C026:3": "Start",
+    "1:C026:4": "Game Music",
+    "1:C026:5": "Level End"
+   }
+  },
+  {
+   "title": "Duck Hunt",
+   "sha1": [
+    "8e18068823635a115e2fc0925ff3bda209ec6a42",
+    "34cc76e21cc631b38b17acdf5266fed5c7f506df",
+    "639288fa545594d742ce7acb251ff4f5990c6134"
+   ],
+   "source": "names from the Zophar NSF set's playlist, matched to the songs by their sound",
+   "songs": {
+    "2:F0:34": "Flying Disc 1",
+    "2:F0:36": "Flying Disc 2",
+    "2:F0:40": "Flying Disc 3",
+    "2:F1:1": "Clay Shooting Intro",
+    "2:F1:2": "Title",
+    "2:F1:4": "Game Over",
+    "2:F1:16": "Duck Hunt Intro",
+    "2:F1:64": "Round Clear"
+   }
+  },
+  {
+   "title": "Xevious",
+   "sha1": [
+    "529de99af5d6812672fc6418a7318c0d2ad10745"
+   ],
+   "source": "from the game's code: it sets the three bytes together when a game starts",
+   "songs": {
+    "3:600:1": "Game Start"
+   }
+  }
+ ]
+}
