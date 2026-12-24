@@ -70,7 +70,7 @@ const Column COLUMNS[] = {{L"Number", 70}, {L"Name", 240}, {L"Stored at", 110}, 
                           {L"Tracks", 60}, {L"Tempo", 60},  {L"Bank", 50},       {L"Plays on", 90}};
 
 struct ExportResult {
-    int written = 0, total = 0;
+    int written = 0, total = 0, silent = 0;   // silent: tracks with no sound, not written
     bool cancelled = false;
     std::string folder;
     std::vector<std::pair<std::string, std::string>> failed;
@@ -623,6 +623,21 @@ void choose_rom() {
 
 // ------------------------------------------------------------------ export
 
+// No sound at all: each channel stays at one level (to within two steps of 16-bit audio). A
+// silent channel is not always 0: the Mega Drive's FM channels sit at a level of their own.
+bool is_silent(const std::vector<float>& audio) {
+    const float step = 2.5f / 32768;
+    for (int c = 0; c < 2; c++) {
+        float lo = 1e9f, hi = -1e9f;
+        for (size_t i = c; i < audio.size(); i += 2) {
+            lo = std::min(lo, audio[i]);
+            hi = std::max(hi, audio[i]);
+            if (hi - lo > step) return false;
+        }
+    }
+    return true;
+}
+
 void export_wav() {
     Song* song = selected();
     if (!song) return;
@@ -637,6 +652,15 @@ void export_wav() {
         o.tempo = song == tempo_song && data->can_tempo(*song) ? tempo : 1.0;
         auto r = make_renderer(*data, *song, o);
         std::vector<float> audio = render_all(*r, o.channels);
+        if (is_silent(audio)) {
+            SetCursor(old);
+            message(muted_parts ? "Nothing was saved: with the tracks that are on, this song makes no sound at all "
+                                  "(those tracks are empty in this song). Turn other tracks on and export again."
+                                : "Nothing was saved: this song makes no sound at all.",
+                    MB_ICONWARNING);
+            set_status("Not saved: no sound");
+            return;
+        }
         if (!write_wav(path, audio, r->rate)) throw Error("Could not write " + path);
         SetCursor(old);
         set_status(fmt("Wrote %s: %.0f seconds at %d Hz", path_name(path).c_str(), audio.size() / 2.0 / r->rate, r->rate));
@@ -714,6 +738,10 @@ void export_tracks() {
                 o.mute = all & ~(1u << i);   // this track alone
                 auto r = make_renderer(*set, *chosen, o);
                 std::vector<float> audio = render_all(*r, o.channels);
+                if (is_silent(audio)) {   // a track this song does not use: no file
+                    result->silent++;
+                    continue;
+                }
                 if (!write_wav(path_join(folder, file), audio, r->rate)) throw Error("could not write the file");
                 result->written++;
             } catch (const std::exception& e) {
@@ -1334,6 +1362,8 @@ LRESULT CALLBACK window_proc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
             std::unique_ptr<ExportResult> r((ExportResult*)lp);
             exporting = false;
             std::string done = fmt("Wrote %d of %d WAV files to %s", r->written, r->total, r->folder.c_str());
+            if (r->silent)
+                done += fmt(" (%d empty track%s with no sound not saved)", r->silent, r->silent == 1 ? "" : "s");
             set_status(done + (r->cancelled ? " (cancelled)" : ""));
             if (!r->failed.empty()) {
                 std::string listed;
