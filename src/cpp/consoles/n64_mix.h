@@ -42,6 +42,7 @@ struct MixNote {
     long long cur_l = 0, cur_r = 0, cur_reverb = 0, vol_l = 0, vol_r = 0, reverb_vol = 0;
     int reverb_index = 0;
     long long start_sample = 0;
+    double wet = -1, cur_wet = 0;          // >= 0: the reverb send as a share of the dry sound (instead of reverb_vol)
     const Sample* wave = nullptr;          // a synthetic wave
     const TunedSample* tuned = nullptr;
     std::shared_ptr<Voice> voice;
@@ -76,6 +77,8 @@ protected:
     virtual long long loop_count() = 0;
     virtual bool finished() = 0;
     virtual int note_part(MixNote&) { return -1; }   // the sequence channel a note plays for
+    // Adds reverb r's output (from what the notes sent it) to the dry sound; a delay line by default.
+    virtual void process_reverb(size_t r, const std::vector<double>& send, std::vector<double>& dry) { apply_reverb(reverbs[r], send, dry); }
 
     Options options_;
     std::vector<Reverb> reverbs;

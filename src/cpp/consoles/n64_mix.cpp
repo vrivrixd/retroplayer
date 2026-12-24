@@ -64,6 +64,7 @@ void MixRenderer::note(MixNote& n, long long offset, long long count, double ste
         n.pos = (double)n.start_sample;
         n.cur_l = n.cur_r = 0;
         n.cur_reverb = n.reverb_vol;
+        n.cur_wet = n.wet;
         n.finished = false;
         n.voice.reset();
     }
@@ -76,8 +77,10 @@ void MixRenderer::note(MixNote& n, long long offset, long long count, double ste
     Voice& voice = *n.voice;
     double step = n.freq * step_scale;
     int rv = n.reverb_index < (int)reverbs.size() ? n.reverb_index : -1;
-    voice.segments.push_back({offset, count, n.pos, step, (double)n.cur_l, (double)n.vol_l, (double)n.cur_r, (double)n.vol_r,
-                              (n.cur_reverb & 0x7F) * 2 / 256.0, (n.reverb_vol & 0x7F) * 2 / 256.0, rv});
+    double wet0 = (n.cur_reverb & 0x7F) * 2 / 256.0, wet1 = (n.reverb_vol & 0x7F) * 2 / 256.0;
+    if (n.wet >= 0) wet0 = n.cur_wet, wet1 = n.wet;
+    n.cur_wet = n.wet;
+    voice.segments.push_back({offset, count, n.pos, step, (double)n.cur_l, (double)n.vol_l, (double)n.cur_r, (double)n.vol_r, wet0, wet1, rv});
     n.cur_l = n.vol_l;
     n.cur_r = n.vol_r;
     n.cur_reverb = n.reverb_vol;
@@ -194,7 +197,7 @@ void MixRenderer::frame(std::vector<double>& dry) {
     dry.assign((size_t)offset * 2, 0.0);
     std::vector<std::vector<double>> sends(reverbs.size(), std::vector<double>((size_t)offset * 2, 0.0));
     for (auto& v : voices) mix(*v, dry, sends);
-    for (size_t r = 0; r < reverbs.size(); r++) apply_reverb(reverbs[r], sends[r], dry);
+    for (size_t r = 0; r < reverbs.size(); r++) process_reverb(r, sends[r], dry);
 }
 
 bool MixRenderer::next(std::vector<float>& out) {

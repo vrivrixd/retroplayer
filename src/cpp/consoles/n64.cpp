@@ -17,6 +17,8 @@ namespace n64 {
 std::unique_ptr<SoundSet> open_sm64(const std::string& path, Bytes rom);   // sm64.cpp
 bool is_sm64(const Bytes& rom);
 bool has_sm64_sound(const Bytes& rom);
+std::unique_ptr<SoundSet> open_libmus(const std::string& path, Bytes rom);   // libmus.cpp
+bool has_libmus_sound(const Bytes& rom);
 
 namespace {
 
@@ -2746,8 +2748,11 @@ std::unique_ptr<SoundSet> open_n64(const std::string& path) {
     } catch (const Error&) {
         // not a Zelda: a game with Super Mario 64's sound engine?
         if (has_sm64_sound(rom)) return open_sm64(path, std::move(rom));
+        // Software Creations' libmus player (Harvest Moon 64)
+        if (has_libmus_sound(rom)) return open_libmus(path, std::move(rom));
         throw Error("this Nintendo 64 game's sound is not in a form the program knows (it plays the two Zelda games, games with "
-                    "their sound engine such as Pokemon Stadium 2, and games with Super Mario 64's, such as Mario Kart 64)");
+                    "their sound engine such as Pokemon Stadium 2, games with Super Mario 64's, such as Mario Kart 64, and "
+                    "games with Software Creations' libmus player, such as Harvest Moon 64)");
     }
 }
 
