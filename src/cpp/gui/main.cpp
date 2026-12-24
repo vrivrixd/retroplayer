@@ -35,7 +35,7 @@ enum : UINT {
 };
 
 enum Command : int {
-    ID_OPEN = 100, ID_EXPORT_WAV, ID_EXPORT_ALL, ID_SETTINGS, ID_EXIT, ID_SWITCH_KEYS,
+    ID_OPEN = 100, ID_EXPORT_WAV, ID_EXPORT_ALL, ID_EXPORT_TRACKS, ID_SETTINGS, ID_EXIT, ID_SWITCH_KEYS,
     ID_PLAY, ID_STOP, ID_FILTER_FOCUS, ID_LOOP, ID_LOOP_COUNT, ID_PLAY_NEXT,
     ID_CONSOLE_MIXER, ID_HQ_MIXER, ID_REVERB, ID_TEMPO, ID_PARTS_ALL,
     ID_CHANNEL_FIRST = 200,   // + index of CHANNEL_MODES
@@ -646,6 +646,89 @@ void export_wav() {
     }
 }
 
+// A name as a file or folder name: characters Windows does not allow become _.
+std::string file_name_for(const std::string& name) {
+    std::string base;
+    for (char c : name) base += (c > 0 && c < 32) || strchr("\\/:*?\"<>|", c) ? '_' : c;
+    base = trim(base);
+    while (!base.empty() && (base.back() == '.' || base.back() == ' ')) base.pop_back();
+    return base.empty() ? "song" : base;
+}
+
+// The selected song's tracks, one WAV file each (that track alone), into a folder named after the
+// song inside the chosen folder. Same start, same tempo: they line up when played together.
+void export_tracks() {
+    Song* song = selected();
+    if (!song || !data || exporting) return;
+    std::vector<std::string> names = data->parts(*song);
+    if (names.size() < 2) {
+        message("This song has only one track (or sound channel), so there is nothing to split: use Export WAV.");
+        return;
+    }
+    std::string parent = choose_folder(W(fmt("Choose the folder for the %zu tracks of %s (a folder named after the song is made in it)",
+                                             names.size(), song->name.c_str())),
+                                       config["tracks_folder"].str(config["wav_folder"].str("")));
+    if (parent.empty()) return;
+    config.set("tracks_folder", parent);
+    std::string folder = path_join(parent, file_name_for(song->name));
+    CreateDirectoryW(W(folder).c_str(), nullptr);
+    DWORD attr = GetFileAttributesW(W(folder).c_str());
+    if (attr == INVALID_FILE_ATTRIBUTES || !(attr & FILE_ATTRIBUTE_DIRECTORY)) {
+        message("Could not make the folder " + folder);
+        return;
+    }
+    stop();
+    Options options = sound_settings();
+    ending(options, false);
+    options.tempo = song == tempo_song && data->can_tempo(*song) ? tempo : 1.0;
+    exporting = true;
+    std::shared_ptr<SoundSet> set = data;
+    const Song* chosen = song;
+    std::thread([chosen, names, folder, options, set] {
+        CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED);
+        IProgressDialog* progress = nullptr;
+        CoCreateInstance(CLSID_ProgressDialog, nullptr, CLSCTX_INPROC_SERVER, IID_IProgressDialog, (void**)&progress);
+        if (progress) {
+            progress->SetTitle(APP);
+            progress->SetLine(1, W(fmt("Exporting the %zu tracks of %s...", names.size(), chosen->name.c_str())).c_str(),
+                              FALSE, nullptr);
+            progress->StartProgressDialog(window, nullptr, PROGDLG_NORMAL | PROGDLG_AUTOTIME, nullptr);
+        }
+        auto* result = new ExportResult;
+        result->total = (int)names.size();
+        result->folder = folder;
+        u32 all = names.size() >= 32 ? 0xFFFFFFFFu : (1u << names.size()) - 1;
+        for (size_t i = 0; i < names.size(); i++) {
+            if (progress && progress->HasUserCancelled()) {
+                result->cancelled = true;
+                break;
+            }
+            if (progress) {
+                progress->SetProgress((DWORD)i, (DWORD)names.size());
+                progress->SetLine(2, W(fmt("%zu of %zu: %s", i + 1, names.size(), names[i].c_str())).c_str(), FALSE,
+                                  nullptr);
+            }
+            std::string file = fmt("%02zu ", i + 1) + file_name_for(names[i]) + ".wav";
+            try {
+                Options o = options;
+                o.mute = all & ~(1u << i);   // this track alone
+                auto r = make_renderer(*set, *chosen, o);
+                std::vector<float> audio = render_all(*r, o.channels);
+                if (!write_wav(path_join(folder, file), audio, r->rate)) throw Error("could not write the file");
+                result->written++;
+            } catch (const std::exception& e) {
+                result->failed.push_back({names[i], e.what()});
+            }
+        }
+        if (progress) {
+            progress->StopProgressDialog();
+            progress->Release();
+        }
+        CoUninitialize();
+        PostMessageW(window, WM_EXPORT_DONE, 0, (LPARAM)result);
+    }).detach();
+}
+
 // Every song in the list (as filtered), one WAV file each, into a folder. Rendering runs on a
 // thread; the progress window can cancel it between songs.
 void export_all_wav() {
@@ -694,12 +777,7 @@ void export_all_wav() {
                 progress->SetLine(2, W(fmt("%zu of %zu: %s", i + 1, songs.size(), song->name.c_str())).c_str(), FALSE,
                                   nullptr);
             }
-            // the game's own name for it (characters Windows does not allow become _)
-            std::string base;
-            for (char c : song->name) base += (c > 0 && c < 32) || strchr("\\/:*?\"<>|", c) ? '_' : c;
-            base = trim(base);
-            while (!base.empty() && (base.back() == '.' || base.back() == ' ')) base.pop_back();
-            if (base.empty()) base = "song";
+            std::string base = file_name_for(song->name);
             if (naming.numbers && song->number >= 0) base = std::to_string(song->number) + " " + base;
             std::string where = folder;
             if (naming.split) {
@@ -940,6 +1018,7 @@ void context_menu(int x, int y) {
     AppendMenuW(m, MF_STRING | (playback ? 0 : MF_GRAYED), ID_STOP, L"&Stop");
     AppendMenuW(m, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(m, MF_STRING, ID_EXPORT_WAV, L"Export &WAV...");
+    AppendMenuW(m, MF_STRING, ID_EXPORT_TRACKS, L"Export each &track as WAV to a folder...");
     AppendMenuW(m, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(m, MF_STRING | (song->address ? 0 : MF_GRAYED), ID_COPY_ADDRESS, L"Copy &address");
     AppendMenuW(m, MF_STRING, ID_COPY_NAME, L"Copy &name");
@@ -955,6 +1034,7 @@ void build_menu() {
     AppendMenuW(file, MF_STRING, ID_OPEN, L"&Open ROM...\tCtrl+O");
     AppendMenuW(file, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(file, MF_STRING, ID_EXPORT_WAV, L"Export &WAV...\tCtrl+E");
+    AppendMenuW(file, MF_STRING, ID_EXPORT_TRACKS, L"Export each &track of the selected song as WAV to a folder...");
     AppendMenuW(file, MF_STRING, ID_EXPORT_ALL, L"Export a&ll listed songs as WAV to a folder...\tCtrl+Shift+E");
     AppendMenuW(file, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(file, MF_STRING, ID_SETTINGS, L"&Settings...");
@@ -1097,8 +1177,8 @@ void create_controls() {
         c.cx = MulDiv(COLUMNS[i].width, GetDpiForWindow(window), 96);
         ListView_InsertColumn(list, i, &c);
     }
-    play_button = make(L"BUTTON", L"Play", WS_TABSTOP | BS_PUSHBUTTON, IDC_PLAY);
-    stop_button = make(L"BUTTON", L"Stop", WS_TABSTOP | BS_PUSHBUTTON, IDC_STOP);
+    play_button = make(L"BUTTON", L"&Play", WS_TABSTOP | BS_PUSHBUTTON, IDC_PLAY);
+    stop_button = make(L"BUTTON", L"S&top", WS_TABSTOP | BS_PUSHBUTTON, IDC_STOP);
     volume_label = make(L"STATIC", L"&Volume:", 0, IDC_VOLUME_LABEL);
     volume = make(TRACKBAR_CLASSW, L"", WS_TABSTOP | TBS_HORZ | TBS_NOTICKS, IDC_VOLUME);
     SendMessageW(volume, TBM_SETRANGE, TRUE, MAKELPARAM(0, 100));
@@ -1134,6 +1214,7 @@ void on_command(int id, int code, HWND from) {
         case ID_PARTS_ALL: all_parts_on(); break;
         case ID_EXPORT_WAV: export_wav(); break;
         case ID_EXPORT_ALL: export_all_wav(); break;
+        case ID_EXPORT_TRACKS: export_tracks(); break;
         case ID_EXIT: SendMessageW(window, WM_CLOSE, 0, 0); break;
         case ID_PLAY: case IDC_PLAY: play(); break;
         case ID_STOP: case IDC_STOP: stop(); break;

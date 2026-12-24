@@ -10,7 +10,7 @@
 //
 // Sound: Rhythm Heaven Groove's CWV files (as cwvtool by conhlee reads them): one byte a sample
 // and channel, a step from a 256-value table added to the last sample; a 0x100-byte footer with
-// the flags (bit 0: stereo), rate, sample count, loop start and end, volume, pitch and the
+// the flags (bit 0: stereo), rate, sample count, loop start and length, volume, pitch and the
 // sound's own name.
 #include <algorithm>
 #include <cmath>
@@ -320,8 +320,13 @@ public:
             s->channels = (foot[0] & 1) ? 2 : 1;
             s->rate = le32(&foot[4]);
             s->count = le32(&foot[8]);
+            // The second loop field is the loop's length (in 109 of Groove's 138 looping songs the
+            // start plus it is exactly the file's end); an end point is taken only if a length
+            // cannot be.
             s->loop_start = le32(&foot[16]);
-            s->loop_end = le32(&foot[20]);
+            u32 loop_field = le32(&foot[20]);
+            if (loop_field && (u64)s->loop_start + loop_field <= s->count) s->loop_end = s->loop_start + loop_field;
+            else s->loop_end = loop_field;
             u32 v = le32(&foot[24]), pt = le32(&foot[28]);
             memcpy(&s->volume, &v, 4);
             memcpy(&s->pitch, &pt, 4);

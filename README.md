@@ -31,6 +31,7 @@ Download `RetroPlayer.exe` from the Releases page (a single file, Windows 64-bit
 | Enter / Ctrl+P | Play the selected song |
 | Escape / Ctrl+S | Stop |
 | Ctrl+E / Ctrl+Shift+E | Export WAV / export every listed song |
+| File menu or right click | Export each track of a song as its own WAV, into a folder named after the song |
 | Ctrl+1…9, Ctrl+F1…F12 | Turn track 1…21 off or on (add Shift to solo it) |
 | Ctrl+T, Ctrl+L | Tempo, loop count and fade |
 
