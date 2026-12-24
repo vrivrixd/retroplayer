@@ -210,6 +210,8 @@ public:
         for (auto& [off, size] : seq_rows) end = std::max(end, off + size);
         size_t sets = seq + ((end + 15) & ~15LL);
         size_t count = seq_rows.size();
+        // Mario Kart 64 pads it with zeros to the next 16 bytes or so
+        for (int pad = 0; pad < 16 && sets + 2 <= rom.size() && be16(&rom[sets]) == 0; pad++) sets += 16;
         if (sets + 2 > rom.size() || be16(&rom[sets]) != 2 * count) throw Error("the list of the sequences' banks was not found");
         bank_sets = sets;
         for (size_t n = 0; n < count; n++) {
@@ -1259,6 +1261,7 @@ void Engine::channel_command(Channel& c, int cmd) {
             c.vib_rate_delay = u8(st) * 16;
             break;
         case 0xE3: c.vib_delay = u8(st) * 16; break;
+        case 0xE9: c.priority = u8(st); break;   // the later engine (Mario Kart 64): the notes' priority
         case 0xD6: u8(st); break;
         case 0xD4: c.reverb = u8(st); break;
         case 0xC6: {
@@ -1861,6 +1864,8 @@ public:
     std::unique_ptr<Sm64Audio> audio;
     std::string game_code;
     bool us = false;
+    bool mario = true;   // Super Mario 64 itself (names, sound effects); else a game with the same sound engine
+    std::vector<std::string> names;   // the other games' sequence names, when known
 
     Sm64Set(const std::string& p, Bytes r) : rom(std::move(r)) {
         path = p;
@@ -1869,10 +1874,17 @@ public:
         game_code = ascii_replace(rom.data() + 0x3B, 4);
         audio = std::make_unique<Sm64Audio>(rom);
         us = game_code.size() >= 4 && game_code[3] == 'E';
+        mario = upper(title) == "SUPER MARIO 64";
+        if (!mario) {
+            const Json& known = resource_json("n64_names.json")["sm64_engine_games"][upper(title)];
+            for (auto& e : known.items()) names.push_back(e.str(""));
+        }
         int count = 0;
         for (size_t index = 0; index < audio->seq_rows.size(); index++) {
             if (!audio->seq_rows[index].second || audio->seq_banks[index].empty()) continue;
-            std::string name = index < NUM_SEQUENCES ? fmt("%02zX ", index) + SEQUENCES[index][1] : fmt("sequence_%02zX", index);
+            std::string name = mario && index < NUM_SEQUENCES ? fmt("%02zX ", index) + SEQUENCES[index][1]
+                               : !mario && index < names.size() && !names[index].empty() ? fmt("%02zX ", index) + names[index]
+                               : index == 0 ? "00 Sound effects" : fmt("sequence_%02zX", index);
             auto s = std::make_unique<Sm64Song>();
             s->number = (int)index;
             s->index = (int)index;
@@ -1889,9 +1901,14 @@ public:
             count += s->kind == "song";
             put(std::move(s));
         }
-        int effects = add_effects();
+        int effects = mario ? add_effects() : 0;
         std::string version = us ? "" : " (made for the US version; this cartridge is another)";
-        log.push_back(fmt("Super Mario 64 - %d sequences (and the sound-effect program) and %d sound effects, %zu instrument banks - the "
+        if (!mario)
+            log.push_back(fmt("%s - %d sequences (and the sound-effect program), %zu instrument banks - Super Mario 64's sound "
+                              "engine (decompiled by n64decomp), which this game uses too%s",
+                              title.c_str(), count, audio->ctl_rows.size(),
+                              names.empty() ? "" : "; names from the n64decomp/mk64 decompilation"));
+        else log.push_back(fmt("Super Mario 64 - %d sequences (and the sound-effect program) and %d sound effects, %zu instrument banks - the "
                           "game's own sound engine (decompiled by n64decomp)",
                           count, effects, audio->ctl_rows.size()) +
                       version);
@@ -1954,7 +1971,7 @@ public:
                     "", "Names from the n64decomp/sm64 decompilation's include/sounds.h."};
         auto [off, size] = audio->seq_rows[s.index];
         const auto& banks = audio->seq_banks[s.index];
-        std::string ident = (size_t)s.index < NUM_SEQUENCES ? SEQUENCES[s.index][0] : "-";
+        std::string ident = mario && (size_t)s.index < NUM_SEQUENCES ? SEQUENCES[s.index][0] : fmt("%02X", s.index);
         std::string list;
         for (size_t i = 0; i < banks.size(); i++) list += (i ? ", " : "") + fmt("0x%02X", banks[i]);
         Lines lines{s.name, "",
@@ -1965,13 +1982,14 @@ public:
             Bank* b = audio->bank(banks.back());
             if (b) lines.push_back(fmt("Bank 0x%02X: %lld instruments, %lld drums", banks.back(), b->num_instruments, b->num_drums));
         }
-        if ((size_t)s.index < NUM_VOLUMES) lines.push_back(fmt("The game starts it at volume %d of 127.", DEFAULT_VOLUMES[s.index]));
+        if (mario && (size_t)s.index < NUM_VOLUMES) lines.push_back(fmt("The game starts it at volume %d of 127.", DEFAULT_VOLUMES[s.index]));
         if (s.kind != "song")
             lines.push_back("This sequence is the program the game steers to play its sound effects; left alone it plays nothing.");
         lines.push_back("");
         lines.push_back(fmt("Banks at ROM 0x%llX, samples at 0x%llX, sequences at 0x%llX, the banks each sequence loads at 0x%llX. Played "
-                            "by a port of the game's own sound engine (n64decomp/sm64 decompilation, US version).",
-                            audio->ctl, audio->tbl, audio->seq, audio->bank_sets));
+                            "by a port of Super Mario 64's sound engine (n64decomp/sm64 decompilation, US version)%s.",
+                            audio->ctl, audio->tbl, audio->seq, audio->bank_sets,
+                            mario ? "" : ", which this game's sound data is made for too"));
         return lines;
     }
 
@@ -1993,7 +2011,13 @@ Sm64Renderer::Sm64Renderer(Sm64Set& set, const Sm64Song& song, const Options& op
         c->io[0] = 1;
     }
     double scale = (double)rate / RATE;
-    reverbs.emplace_back((size_t)(REVERB_WINDOW * scale), REVERB_GAIN / 32768.0, 1.0);
+    if (set.mario) {
+        reverbs.emplace_back((size_t)(REVERB_WINDOW * scale), REVERB_GAIN / 32768.0, 1.0);
+    } else {
+        // Mario Kart 64's later engine (n64decomp/mk64, audio_session_presets.c): a 0x28 x 64-sample
+        // window at its 26800 Hz, gain 0x4FFF
+        reverbs.emplace_back((size_t)(0x28 * 64 * (double)rate / 26800), 0x4FFF / 32768.0, 1.0);
+    }
 }
 
 }  // namespace
@@ -2001,6 +2025,17 @@ Sm64Renderer::Sm64Renderer(Sm64Set& set, const Sm64Song& song, const Options& op
 bool is_sm64(const Bytes& rom) {
     if (rom.size() < 0x34) return false;
     return upper(trim(ascii_replace(rom.data() + 0x20, 0x14))) == "SUPER MARIO 64";
+}
+
+// Another game with Super Mario 64's sound engine and data layout (Mario Kart 64 and its hacks):
+// its three sound files are there, one after another.
+bool has_sm64_sound(const Bytes& rom) {
+    try {
+        Sm64Audio audio(rom);
+        return audio.seq_rows.size() >= 2;
+    } catch (const std::exception&) {
+        return false;
+    }
 }
 
 std::unique_ptr<SoundSet> open_sm64(const std::string& path, Bytes rom) { return std::make_unique<Sm64Set>(path, std::move(rom)); }

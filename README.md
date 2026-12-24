@@ -13,11 +13,11 @@ No ROM, BIOS or console key is included. You need your own files.
 - **NES**: most games, found by running the game; NSF files
 - **SNES**: Nintendo's N-SPC driver, Capcom's, Square's (Chrono Trigger) and Rare's (Donkey Kong Country); SPC files
 - **Mega Drive / Master System**: Sonic the Hedgehog and games with the same SMPS build
-- **Nintendo 64**: Ocarina of Time, Majora's Mask, Super Mario 64
+- **Nintendo 64**: Ocarina of Time, Majora's Mask, Super Mario 64, Mario Kart 64 (and hacks of it), Pokémon Stadium 2
 - **GameCube**: The Wind Waker (JAudio)
 - **Nintendo DS**: games with Nintendo's sound library, SDAT files
 - **Wii**: BRSAR sound archives (for example Rhythm Heaven Fever)
-- **Nintendo 3DS**: decrypted ROMs (for example Rhythm Heaven Megamix)
+- **Nintendo 3DS**: decrypted ROMs (for example Rhythm Heaven Megamix, Ocarina of Time 3D)
 - **Nintendo Switch**: Rhythm Heaven Groove (XCI/NSP), with **your own** `prod.keys` (the program asks for it the first time; nothing is built in)
 - **Arcade (MAME sets)**: Rhythm Tengoku (Sega NAOMI) and Xevious (Namco, 1982)
 

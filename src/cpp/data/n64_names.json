@@ -20046,5 +20046,6 @@
 107,
 "OBJ2_MRI_SPINNING"
 ]
-]
+],
+ "sm64_engine_games": {"MARIOKART64": ["Sound effects", "Title Screen", "Main Menu", "Track: Raceway", "Track: Farm", "Track: Mountain", "Track: Beach", "Track: Scary", "Track: Snow", "Track: Castle", "Track: Desert", "Race Starting", "Final Lap", "Race Finish: First", "Race Finish: Other Places", "Race Finish: Lose", "Results Screen: Win", "Star Power-Up", "Track: Rainbow", "Track: Jungle", "Ceremony: Trophy (Lose)", "Track: Turnpike", "Race Starting (VS)", "Results Screen: Win (VS)", "Results Screen: Lose", "Battle", "Ceremony: Presentation, Part 1", "Ceremony: Presentation, Part 2 (Win)", "Ceremony: Trophy and Credits", "Ceremony: Presentation, Part 2 (Lose)"], "POKEMONKART": ["Sound effects", "Title Screen", "Main Menu", "Track: Raceway", "Track: Farm", "Track: Mountain", "Track: Beach", "Track: Scary", "Track: Snow", "Track: Castle", "Track: Desert", "Race Starting", "Final Lap", "Race Finish: First", "Race Finish: Other Places", "Race Finish: Lose", "Results Screen: Win", "Star Power-Up", "Track: Rainbow", "Track: Jungle", "Ceremony: Trophy (Lose)", "Track: Turnpike", "Race Starting (VS)", "Results Screen: Win (VS)", "Results Screen: Lose", "Battle", "Ceremony: Presentation, Part 1", "Ceremony: Presentation, Part 2 (Win)", "Ceremony: Trophy and Credits", "Ceremony: Presentation, Part 2 (Lose)"]}
 }

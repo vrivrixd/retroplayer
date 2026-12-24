@@ -146,9 +146,13 @@ Files romfs_files(const Raw& rom) {
     if (!rom.starts(0x100, "NCSD")) throw Error("not a 3DS ROM image (NCSD)");
     size_t ncch = (size_t)rom.u32_at(0x120) * 0x200;
     if (!rom.starts(ncch + 0x100, "NCCH")) throw Error("the ROM's first partition is not an NCCH");
-    if (!(rom.at(ncch + 0x18F) & 4)) throw Error("this 3DS ROM is encrypted; open a decrypted copy (as Citra/Azahar use)");
     size_t romfs = ncch + (size_t)rom.u32_at(ncch + 0x1B0) * 0x200;
-    if (!rom.starts(romfs, "IVFC")) throw Error("the ROM has no RomFS");
+    // Decrypted copies usually say so (NoCrypto, flag 0x04); some decrypting tools leave the flag
+    // as it was, so a RomFS that reads plainly counts as decrypted too.
+    if (!rom.starts(romfs, "IVFC")) {
+        if (!(rom.at(ncch + 0x18F) & 4)) throw Error("this 3DS ROM is encrypted; open a decrypted copy (as Citra/Azahar use)");
+        throw Error("the ROM has no RomFS");
+    }
     size_t blk = (size_t)1 << rom.u32_at(romfs + 0x4C);
     size_t lv3 = romfs + ((0x60 + blk - 1) & ~(blk - 1));
     size_t dirs = lv3 + rom.u32_at(lv3 + 0x0C), metas = lv3 + rom.u32_at(lv3 + 0x1C), data = lv3 + rom.u32_at(lv3 + 0x24);

@@ -16,6 +16,7 @@ namespace n64 {
 
 std::unique_ptr<SoundSet> open_sm64(const std::string& path, Bytes rom);   // sm64.cpp
 bool is_sm64(const Bytes& rom);
+bool has_sm64_sound(const Bytes& rom);
 
 namespace {
 
@@ -191,9 +192,14 @@ public:
     std::vector<Row> fonts, sequences, banks;
     std::vector<std::vector<int>> seq_fonts;
     int code_file = 0;
+    // Games without the Zelda file system (Pokemon Stadium 2): the sound tables lie in the code as
+    // it is stored, and the three sound files in the cartridge, found by what they hold.
+    bool loose = false;
+    long long font_at = -1, sample_at = -1, tables_at = -1;
 
     explicit ZeldaAudio(const Bytes& r) : rom(r) {
         long long table = find_file_table();
+        if (table < 0 && find_loose()) return;
         if (table < 0) throw Error("no Nintendo 64 Zelda file table found");
         file_table = (size_t)table;
         std::vector<std::array<u32, 4>> rows;
@@ -264,6 +270,129 @@ public:
 
 private:
     std::map<int, std::unique_ptr<SoundFont>> fonts_;
+
+    struct Table {
+        size_t at;
+        std::vector<Row> rows;
+    };
+
+    // A table as the sound code keeps them: a count, 14 zero bytes, then 16-byte rows (address, size,
+    // medium, cache policy, three numbers); a row of size 0 points at another row.
+    bool loose_table(size_t at, Table& t) const {
+        int count = (s16)be16(&rom[at]);
+        if (count < 1 || count > 1024 || at + 16 + 16 * (size_t)count > rom.size()) return false;
+        for (int k = 2; k < 16; k++)
+            if (rom[at + k]) return false;
+        t.at = at;
+        t.rows.clear();
+        for (int i = 0; i < count; i++) {
+            size_t r = at + 16 + 16 * i;
+            long long address = be32(&rom[r]), size = be32(&rom[r + 4]);
+            if (rom[r + 8] > 5 || rom[r + 9] > 4) return false;
+            if (size == 0) {
+                if (address >= count) return false;
+            } else if (address % 16 || size > 0x2000000 || address > 0x4000000) {
+                return false;
+            }
+            t.rows.push_back({address, size, be16(&rom[r + 10]), be16(&rom[r + 12]), be16(&rom[r + 14])});
+        }
+        return t.rows[0].address == 0 && t.rows[0].size > 0;
+    }
+
+    static long long span(const std::vector<Row>& rows) {
+        long long end = 0;
+        for (auto& r : rows) end = std::max(end, r.size ? r.address + r.size : 0);
+        return end;
+    }
+
+    bool find_loose() {
+        // the sequence table: followed by the list of each sequence's sound fonts (offsets from 2 x count)
+        std::vector<Table> found;
+        for (size_t at = 0; at + 32 <= rom.size() && found.size() < 256; at += 16) {
+            if (rom[at] > 4 || rom[at + 2] || rom[at + 3]) continue;
+            Table t;
+            if (loose_table(at, t)) found.push_back(t);
+        }
+        for (auto& sq : found) {
+            size_t count = sq.rows.size(), mapping = sq.at + 16 + 16 * count;
+            if (count < 2 || mapping + 2 * count > rom.size() || be16(&rom[mapping]) != 2 * count) continue;
+            const Table *ft = nullptr, *st = nullptr;
+            for (auto& t : found) {
+                if (&t == &sq || (t.at > sq.at ? t.at - sq.at : sq.at - t.at) > 0x8000) continue;
+                bool numbers = false;
+                for (auto& r : t.rows) numbers |= r.a || r.b || r.c;
+                if (numbers && !ft) ft = &t;
+                else if (!numbers && !st) st = &t;
+            }
+            if (!ft || !st) continue;
+            long long fspan = span(ft->rows), sspan = span(sq.rows), bspan = span(st->rows);
+            // the sound fonts: each starts with two offsets inside itself (drums, sound effects)
+            long long fonts_file = -1;
+            for (size_t x = 0; x + fspan <= rom.size(); x += 16) {
+                bool ok = true;
+                int tested = 0;
+                for (auto& r : ft->rows) {
+                    if (!r.size) continue;
+                    u32 d = be32(&rom[x + r.address]), e = be32(&rom[x + r.address + 4]);
+                    if (d >= r.size || e >= r.size || d % 4 || e % 4) {
+                        ok = false;
+                        break;
+                    }
+                    if (++tested == 24) break;
+                }
+                if (ok) {
+                    fonts_file = (long long)x;
+                    break;
+                }
+            }
+            // the sequences: each starts with one of the commands that open a sequence
+            long long seq_file = -1;
+            for (size_t x = 0; x + sspan <= rom.size(); x += 16) {
+                int good = 0, all = 0;
+                for (auto& r : sq.rows) {
+                    if (!r.size) continue;
+                    all++;
+                    int b = rom[x + r.address];
+                    if (b == 0xD3 || b == 0xD5 || b == 0xD7 || b == 0xDB || b == 0xDD || b == 0xD6 || b == 0xD0 ||
+                        b == 0xCC || b == 0xFE || b == 0xC6 || b == 0xF1 || b == 0xF2)
+                        good++;
+                    else if (all - good > all / 10 + 1)
+                        break;
+                }
+                if (all && good * 10 >= all * 9) {
+                    seq_file = (long long)x;
+                    break;
+                }
+            }
+            if (fonts_file < 0 || seq_file < 0) continue;
+            // the samples: between the two (Pokemon Stadium 2 keeps them right after the fonts)
+            long long samples = -1;
+            if (seq_file - bspan >= fonts_file + fspan) samples = seq_file - bspan;
+            else if (fonts_file + fspan + bspan <= (long long)rom.size()) samples = (fonts_file + fspan + 15) & ~15LL;
+            if (samples < 0) continue;
+            font_data.assign(rom.begin() + fonts_file, rom.begin() + fonts_file + fspan);
+            seq_data.assign(rom.begin() + seq_file, rom.begin() + seq_file + sspan);
+            sample_data.assign(rom.begin() + samples, rom.begin() + std::min<long long>(rom.size(), samples + bspan));
+            seq_offset = seq_file;
+            font_at = fonts_file;
+            sample_at = samples;
+            tables_at = (long long)std::min({sq.at, ft->at, st->at});
+            fonts = ft->rows;
+            sequences = sq.rows;
+            banks = st->rows;
+            seq_fonts.clear();
+            for (size_t n = 0; n < count; n++) {
+                size_t lst = mapping + be16(&rom[mapping + 2 * n]);
+                int k = lst < rom.size() ? rom[lst] : 0;
+                std::vector<int> list;
+                for (int j = 0; j < k && lst + 1 + j < rom.size(); j++) list.push_back(rom[lst + 1 + j]);
+                seq_fonts.push_back(list);
+            }
+            loose = true;
+            return true;
+        }
+        return false;
+    }
 
     long long find_file_table() const {
         size_t start = 0;
@@ -454,7 +583,8 @@ const Sample* SoundFont::sample(size_t at) {
 
 struct N64Song : Song {
     int index = 0;
-    std::string kind;   // song, program, sfx
+    std::string kind;   // song, program, sfx, sample (a sound font's sound effect, played as it is stored)
+    int font = -1, font_sound = -1;   // sample
     bool alias = false;
     bool has_sfx = false;
     int sfx_channel = 0, sfx_low = 0, sfx_high = -1;   // -1: None
@@ -2317,8 +2447,10 @@ public:
         game_code = ascii_replace(rom.data() + 0x3B, 4);
         audio = std::make_unique<ZeldaAudio>(rom);
         later = game_code.find("ZS") != std::string::npos || upper(title).find("MAJORA") != std::string::npos;
+        // Pokemon Stadium 2 plays the same with either engine's commands; Ocarina of Time's are used
+        if (audio->loose) later = false;
         const Json& names = resource_json("n64_names.json");
-        const Json& titles_all = names[later ? "mm" : "oot"];
+        const Json& titles_all = audio->loose ? names["none"] : names[later ? "mm" : "oot"];
         bool titled = titles_all.size() == audio->sequences.size();
         int count_song = 0, count_program = 0;
         for (size_t index = 0; index < audio->sequences.size(); index++) {
@@ -2330,6 +2462,11 @@ public:
             s->index = (int)index;
             s->name = name;
             s->kind = index < 2 ? "program" : "song";
+            if (audio->loose && !audio->seq_fonts[index].empty()) {
+                // a sequence on a font with no instruments or drums steers sound effects for the game
+                SoundFont* f = audio->font(audio->seq_fonts[index].back());
+                if (f && f->num_instruments == 0 && f->num_drums == 0 && f->num_sfx > 0) s->kind = "program";
+            }
             s->is_music = s->kind == "song";
             const auto& row = audio->sequences[index];
             const auto& real = audio->real(audio->sequences, index);
@@ -2344,9 +2481,15 @@ public:
             (s->kind == "song" ? count_song : count_program)++;
             put(std::move(s));
         }
-        int effects = add_effects(names[std::string(later ? "mm" : "oot") + "_sfx"]);
+        if (audio->loose) mark_programs(count_song, count_program);
+        int effects = audio->loose ? add_font_sounds() : add_effects(names[std::string(later ? "mm" : "oot") + "_sfx"]);
         std::string game = later ? "Majora's Mask" : "Ocarina of Time";
-        log.push_back("The Legend of Zelda: " + game + fmt(" - %d sequences (and %d sound-effect programs) and %d sound effects, %zu "
+        if (audio->loose)
+            log.push_back(title + fmt(" - %d sequences (and %d sound-effect programs), %d sound effects, %zu sound fonts - the "
+                                      "sound engine of Ocarina of Time and Majora's Mask (decompiled by zeldaret), which this "
+                                      "game uses too",
+                                      count_song, count_program, effects, audio->fonts.size()));
+        else log.push_back("The Legend of Zelda: " + game + fmt(" - %d sequences (and %d sound-effect programs) and %d sound effects, %zu "
                                                            "sound fonts - the game's own sound engine (decompiled by zeldaret)",
                                                            count_song, count_program, effects, audio->fonts.size()));
     }
@@ -2370,6 +2513,64 @@ public:
                 }
         }
         add(std::move(s));
+    }
+
+    // Pokemon Stadium 2's sound-effect programs read a number the game writes, then play: left alone
+    // they make no sound. A sequence silent through its first 3 seconds is one of them.
+    void mark_programs(int& count_song, int& count_program) {
+        for (auto& up : songs) {
+            auto& s = static_cast<N64Song&>(*up);
+            if (s.kind != "song") continue;
+            Options o;
+            o.max_seconds = 3;
+            o.loops = 1;
+            N64Renderer r(*this, s, o);
+            std::vector<float> out;
+            bool heard = false;
+            for (int blocks = 0; blocks < 1000 && !heard; blocks++) {
+                bool more = r.next(out);
+                for (float v : out)
+                    if (std::fabs(v) > 1e-4f) {
+                        heard = true;
+                        break;
+                    }
+                if (!more) break;
+            }
+            if (heard) continue;
+            s.kind = "program";
+            s.is_music = false;
+            s.loops = false;
+            count_song--;
+            count_program++;
+        }
+    }
+
+    // Each sound effect a sound font holds (the game plays them through its sound-effect
+    // programs: a cry, a voice, a noise), as the sample it is, at the font's tuning.
+    int add_font_sounds() {
+        int k = 0;
+        for (size_t f = 0; f < audio->fonts.size(); f++) {
+            if (audio->fonts[f].size == 0 || audio->fonts[f].c == 0) continue;
+            SoundFont* font = audio->font((int)f);
+            if (!font) continue;
+            for (size_t i = 0; i < font->sfx.size(); i++) {
+                if (!font->sfx[i] || !font->sfx[i]->sample) continue;
+                auto s = std::make_unique<N64Song>();
+                s->name = fmt("font_%02zu_sound_%03zu", f, i);
+                s->kind = "sample";
+                s->is_music = false;
+                s->number = 0x20000 + k;
+                s->index = 0;
+                s->tracks = 1;
+                s->font = (int)f;
+                s->font_sound = (int)i;
+                s->bank = std::to_string(f);
+                s->size = (long long)font->sfx[i]->sample->pcm.size() * 9 / 16;
+                put(std::move(s));
+                k++;
+            }
+        }
+        return k;
     }
 
     int add_effects(const Json& table) {
@@ -2409,11 +2610,24 @@ public:
     }
 
     std::string player_name(const Song& song) override {
-        return static_cast<const N64Song&>(song).kind == "song" ? "Music" : "Sound program";
+        const std::string& kind = static_cast<const N64Song&>(song).kind;
+        return kind == "song" ? "Music" : kind == "sample" ? "Sound font" : "Sound program";
     }
 
     Lines describe(const Song& song) override {
         auto& s = static_cast<const N64Song&>(song);
+        if (s.kind == "sample") {
+            SoundFont* f = audio->font(s.font);
+            const TunedSample* t = f && s.font_sound < (int)f->sfx.size() ? f->sfx[s.font_sound].get() : nullptr;
+            Lines l{s.name, "", fmt("Sound effect %d of sound font %d", s.font_sound, s.font)};
+            if (t && t->sample)
+                l.push_back(fmt("%.2f seconds at %d Hz (the font's tuning: %.4f)%s", t->sample->pcm.size() / (RATE * t->tuning),
+                                (int)std::lround(RATE * t->tuning), t->tuning, t->sample->loop_count ? ", looping" : ""));
+            l.push_back("");
+            l.push_back("The game plays it through one of its sound-effect programs; here it is the sample itself, at its "
+                        "tuning, once.");
+            return l;
+        }
         if (s.kind == "sfx") {
             int number = s.sfx_low | ((s.sfx_high < 0 ? 0 : s.sfx_high) << 8);
             return {s.name, "",
@@ -2442,6 +2656,12 @@ public:
             lines.push_back("This sequence is a program the game steers (sound effects or background noises); left alone it plays little "
                             "or nothing.");
         lines.push_back("");
+        if (audio->loose) {
+            lines.push_back(fmt("Sound tables at ROM 0x%llX; sound fonts at 0x%llX, samples at 0x%llX, sequences at 0x%llX. Played by a port of "
+                                "Ocarina of Time's sound engine (zeldaret decompilations), the same library this game uses.",
+                                audio->tables_at, audio->font_at, audio->sample_at, audio->seq_offset));
+            return lines;
+        }
         lines.push_back(fmt("The cartridge's file table is at 0x%zX; files 3, 4 and 5 are the sound fonts, sequences and samples, and their "
                             "tables are in file %d (the game's code, packed). Played by a port of the game's own sound engine (zeldaret "
                             "decompilations). Titles from the decompilations' sequence lists.",
@@ -2451,9 +2671,7 @@ public:
 
     std::vector<std::string> parts(const Song& s) override { return s.is_music ? numbered_parts("Channel", 16) : std::vector<std::string>{}; }
     bool can_tempo(const Song& s) override { return s.is_music; }
-    std::unique_ptr<Renderer> render(const Song& song, const Options& options) override {
-        return std::make_unique<N64Renderer>(*this, static_cast<const N64Song&>(song), options);
-    }
+    std::unique_ptr<Renderer> render(const Song& song, const Options& options) override;
 };
 
 N64Renderer::N64Renderer(N64Set& set, const N64Song& song, const Options& options)
@@ -2485,10 +2703,52 @@ bool is_n64(const std::string& path, const Bytes& head) {
     return ext == ".z64" || ext == ".n64" || ext == ".v64";
 }
 
+// A sound font's sound effect, once, at its tuning.
+class FontSoundRenderer : public Renderer {
+public:
+    FontSoundRenderer(const TunedSample& t, const Options& o) : t_(t), options_(o) {
+        rate = (int)std::lround(RATE * t.tuning);
+        rate = std::max(4000, std::min(192000, rate));
+    }
+    bool next(std::vector<float>& out) override {
+        out.clear();
+        const auto& pcm = t_.sample->pcm;
+        size_t end = std::min(pos_ + 2048, pcm.size());
+        float gain = (mute & 1) ? 0.0f : 1.0f;
+        for (; pos_ < end; pos_++) {
+            out.push_back(pcm[pos_] * gain);
+            out.push_back(pcm[pos_] * gain);
+        }
+        return pos_ < pcm.size() && pos_ < (size_t)(options_.max_seconds * rate);
+    }
+
+private:
+    TunedSample t_;
+    Options options_;
+    size_t pos_ = 0;
+};
+
+std::unique_ptr<Renderer> N64Set::render(const Song& song, const Options& options) {
+    auto& s = static_cast<const N64Song&>(song);
+    if (s.kind == "sample") {
+        SoundFont* f = audio->font(s.font);
+        if (!f || s.font_sound >= (int)f->sfx.size() || !f->sfx[s.font_sound]) throw Error("the sound is not in its font");
+        return std::make_unique<FontSoundRenderer>(*f->sfx[s.font_sound], options);
+    }
+    return std::make_unique<N64Renderer>(*this, s, options);
+}
+
 std::unique_ptr<SoundSet> open_n64(const std::string& path) {
     Bytes rom = byte_order(read_file(path));
     if (is_sm64(rom)) return open_sm64(path, std::move(rom));
-    return std::make_unique<N64Set>(path, std::move(rom));
+    try {
+        return std::make_unique<N64Set>(path, rom);
+    } catch (const Error&) {
+        // not a Zelda: a game with Super Mario 64's sound engine?
+        if (has_sm64_sound(rom)) return open_sm64(path, std::move(rom));
+        throw Error("this Nintendo 64 game's sound is not in a form the program knows (it plays the two Zelda games, games with "
+                    "their sound engine such as Pokemon Stadium 2, and games with Super Mario 64's, such as Mario Kart 64)");
+    }
 }
 
 }  // namespace n64

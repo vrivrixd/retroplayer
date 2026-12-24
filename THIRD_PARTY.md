@@ -24,7 +24,7 @@ Retro Player builds in, or is based on, the work below. Each keeps its own licen
 - **Game Boy / NES processors**: written for this program, checked with Blargg's cpu_instrs test ROMs and the nestest ROM.
 - **NES and SNES song names**: the zophar.net rips' playlists and tags.
 - **Link's Awakening** names from the zladx disassembly.
-- **Nintendo 64**: the sound engine, tables and VADPCM codec as the zeldaret decompilations of Ocarina of Time and Majora's Mask have them; Super Mario 64's as n64decomp/sm64 has it.
+- **Nintendo 64**: the sound engine, tables and VADPCM codec as the zeldaret decompilations of Ocarina of Time and Majora's Mask have them; Super Mario 64's as n64decomp/sm64 has it; Mario Kart 64's sequence names and its engine's differences (the 0xE9 command, the reverb) as n64decomp/mk64 has them.
 - **GameCube**: the JAudio engine as the zeldaret/tww decompilation has it.
 - **Nintendo DS**: the SDAT format as VGMTrans and the Nitro Composer specification document it; driver behaviour and tables from the FeOS Sound System (fincs) and SSEQ Player (Naram Qashat), corrected after the DS driver decompiled by pret/pokediamond.
 - **Wii**: the sound library as the Wii Sports decompilation (ogws: kiwi515 and contributors) has it; newer sequence commands as Citric Composer (Gota7) documents them. **3DS**: the file formats as Citric Composer reads them.
