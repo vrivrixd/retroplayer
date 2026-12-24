@@ -1034,7 +1034,7 @@ void build_menu() {
     AppendMenuW(file, MF_STRING, ID_OPEN, L"&Open ROM...\tCtrl+O");
     AppendMenuW(file, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(file, MF_STRING, ID_EXPORT_WAV, L"Export &WAV...\tCtrl+E");
-    AppendMenuW(file, MF_STRING, ID_EXPORT_TRACKS, L"Export each &track of the selected song as WAV to a folder...");
+    AppendMenuW(file, MF_STRING, ID_EXPORT_TRACKS, L"Export each &track of the selected song as WAV to a folder...\tCtrl+Shift+T");
     AppendMenuW(file, MF_STRING, ID_EXPORT_ALL, L"Export a&ll listed songs as WAV to a folder...\tCtrl+Shift+E");
     AppendMenuW(file, MF_SEPARATOR, 0, nullptr);
     AppendMenuW(file, MF_STRING, ID_SETTINGS, L"&Settings...");
@@ -1092,6 +1092,7 @@ void build_menu() {
         {FVIRTKEY | FCONTROL, 'F', ID_FILTER_FOCUS},
         {FVIRTKEY, VK_ESCAPE, ID_STOP},
         {FVIRTKEY | FCONTROL, 'T', ID_TEMPO},
+        {FVIRTKEY | FCONTROL | FSHIFT, 'T', ID_EXPORT_TRACKS},
         {FVIRTKEY | FCONTROL, 'L', ID_LOOP_COUNT},
         {FVIRTKEY | FCONTROL | FSHIFT, 'A', ID_PARTS_ALL},
     };
